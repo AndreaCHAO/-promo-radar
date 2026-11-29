@@ -532,6 +532,10 @@ cpaid
 cxd
 user country
 Next
+Thank you for your interest in Moneta Global Financial Services.
+To continue your registration, click below, and you will be redirected
+Cancel
+Register Now
 Popular Products
 Apple
 Google

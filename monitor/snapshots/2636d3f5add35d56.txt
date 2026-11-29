@@ -36,23 +36,23 @@ Receive the following rebates when your friend signs up, funds their account and
 Your friend deposits
 (USD) Your friend trades You and your friend will receive (USD)*
 $500 Forex CFDs
-13 lots/Volume USD 3,000,000
+13 lots/Volume(round trip) USD 3,000,000
 Commodity CFDs
-5 lots/Volume USD 4,300,000
+5 lots/Volume(round trip) USD 4,300,000
 Index CFDs²
-111 lots/Volume USD 6,500,000 $50
+111 lots/Volume(round trip) USD 6,500,000 $50
 $1000 Forex CFDs
-26 lots/Volume USD 6,000,000
+26 lots/Volume(round trip) USD 6,000,000
 Commodity CFDs
-10 lots/Volume USD 8,600,000
+10 lots/Volume(round trip) USD 8,600,000
 Index CFDs²
-205 lots/USD 12,000,000 $100
+205 lots/Volume(round trip) USD 12,000,000 $100
 $5000 Forex CFDs
-216 lots/Volume USD 50,000,000
+216 lots/Volume(round trip) USD 50,000,000
 Commodity CFDs
-95 lots/ Volume USD 87,000,000
+95 lots/ Volume(round trip) USD 87,000,000
 Index CFDs²
-2,134 lots/USD 125,000,000 $1000
+2,134 lots/Volume(round trip) USD 125,000,000 $1000
 *We’ll deposit the rebates into both your accounts within 30 days.
 Got questions about the program?
 Find the answers in our refer-a-friend FAQs and understand how the program works.
