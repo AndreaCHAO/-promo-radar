@@ -1,50 +1,26 @@
 Affiliate agreement - Investizo
-العربية‏
+en العربية
 Español
 فارسی
 한국어
 Bahasa Melayu
-Portuguese
+Português
 Русский
 ไทย
 Tiếng Việt
-Try free demo
-Open account
-Login
-Login
-Try free demo
-Open account
-Trading & Accounts
-Main
-MetaTrader
-Account types
-Markets
-Leverage
-Financial Services
+Try free demo Open account Login
+Login Try free demo Open account Trading & Accounts
+Main MetaTrader Account Types Markets Leverage Financial Services
 Deposit & withdrawal
 Investments
-Investments
-Partnership
-Partnership
-Opportunities
-Lucky Post
-Contests
-Free VPS
+Investments Partnership
+Partnership Opportunities
+Lucky Post Contests Free VPS
 Resources & Guides
-Blog
-Academy
-FAQ
-Company & Support
-About company
-Company history
-Contacts
+Blog Academy FAQ Company & Support
+About company Company history Contacts
 Documents
-Terms of Use
-Risks Disclosure
-AML Policy
-Privacy Policy
-Deposit and Withdrawal Policy
-Affiliate agreement
+Terms of Use Risks Disclosure AML Policy Privacy Policy Deposit and Withdrawal Policy Affiliate agreement
 Company
 Investizo LTD. Business company number 25432 BC 2019
 Suite 305, Griffith Corporate Centre,
@@ -243,4 +219,4 @@ Risk Warning: CFDs are complex financial products traded on margin. Trading CFDs
 Investizo LTD. does not provide service to residents of the EEA countries, Australia, Israel, Japan, United Arab Emirates, United States and some other countries.
 © 2019-2026 Investizo 18+ All rights reserved
 We use cookies to make Investizo website a better place. Cookies help to provide a more personalized experience. To learn more check out our Privacy Policy .
-Allow cookies
+Allow Cookies
