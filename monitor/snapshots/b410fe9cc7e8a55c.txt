@@ -59,8 +59,7 @@ Cashback from AMarkets
 Switch your broker bonus
 Double Your Starting Capital
 GOLD status
-Promotions Black Friday at AMarkets
-0% commission
+Promotions 0% commission
 Trade on Demo, Earn Real Cash
 Account transfer to AMarkets
 FOR CLIENTS Analytics Main trade ideas
@@ -180,7 +179,7 @@ The referral must be reachable through one of the communication channels (email,
 The client has funded their account and completed the full verification procedure, including verification of a payment method.
 The client has generated the required trading turnover as specified on the company’s website or in the partner’s Personal Area.
 7.1.2.1 Payments for deposits are made upon fulfilling all specified conditions. The maximum verification period is 180 days from the date when a deposit was made. Payment will be automatically declined if the conditions are not met within this maximum verification period.
-7.2 The affiliate reward amount is determined based on the remuneration rate assigned to the Partner. Remuneration rates can be found on the company’s website or in the designated section of the Partner’s Personal Area. The commission for client account activation depends on the total net deposit amount at the time of payment. The “net deposit” metric is calculated as follows: all client deposits during the verification period minus withdrawals made during the same period. The withdrawal of profits by the Client does not impact the net deposit amount or the Partner’s commission.
+7.2 The affiliate reward amount is determined based on the remuneration rate assigned to the Partner. Remuneration rates can be found on the company’s website or in the designated section of the Partner’s Personal Area. The commission for client account activation depends on the total net deposit amount at the time of payment. The “net deposit” metric is calculated as follows: all client deposits during the verification period minus withdrawals made during the same period.
 7.3 If any of the Partner’s registration data matches the registration data of a client assigned to the affiliate group, the Company reserves the right not to pay remuneration to the Partner and remove such client from the affiliate group.
 7.4 Remuneration shall be paid to the Partner’s wallet registered with the Company immediately after the clients referred by the Partner successfully pass the moderation and verification by the Company.
 7.5 When calculating commissions, the Company reserves the right not to pay partner commission for the bonus funds.
@@ -203,7 +202,7 @@ there are no circumstances which may hinder acceptance thereof.
 8.6 The Company shall have the absolute discretion to amend and supplement any of the terms and conditions stipulated in the present Agreement and shall give 3 calendar days’ prior notice.
 8.7 Either Party may terminate the present Agreement unilaterally by giving at least 3 calendar days’ prior notice to the other Party.
 info@amarkets.com
-Date of Last Revision 10/12/2024
+Date of Last Revision 30/11/2026
 AMarkets LLC registered in the Cook Islands with registration number LLC14486/2023
 Trading
 Open a Standard account

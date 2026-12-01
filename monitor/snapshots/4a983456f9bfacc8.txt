@@ -60,6 +60,8 @@ Economic Calendar
 Dividend Forecast Schedule
 Futures CFD Contract Rollover
 Trading Holidays Calendar
+Getting started with Axi
+Learn how to open a trading account, verify your identity, choose a platform, deposit funds and place your first trade
 Axi Academy
 Learn trading with free tutorials and resources
 Free eBooks
@@ -244,7 +246,7 @@ App Store
 Get it on
 Google Play
 Essentials
-Open Account Payment Methods Download MT4 Download MT5 Download Axi App
+How to open an account Payment Methods Download MT4 Download MT5 Download Axi App
 Trading
 Markets Account Types Platforms Tools
 Education

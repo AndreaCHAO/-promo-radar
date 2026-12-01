@@ -128,7 +128,7 @@ Open Account MetaTrader 4 | MetaTrader 5
 R StocksTrader
 12,000+ instruments including Stocks, Indices, ETFs, and Currencies
 Leverage up to 1:500
-Spread Floating from 0 points
+Spread floating from 0 points
 Cashback
 Free Withdrawals 0% commission on withdrawals three times a month
 Swap-Free Trade with no overnight fees

@@ -124,7 +124,8 @@ Contact details Affiliate department contact details
 Promotions 20th Anniversary Challenge Highlights Challenge and 20th Anniversary Recap
 Trade Smart Challenge We credit 50% of investments for smart trading!
 Return of commission with ZERO Fees Return of payment system commissions when replenishing the account
-Contests Trader Contests 20th Anniversary Challenge Highlights Challenge and 20th Anniversary Recap
+Contests Trader Contests New Year Promo 2027 Gifts from LiteFinance
+20th Anniversary Challenge Highlights Challenge and 20th Anniversary Recap
 Demo contests Best of the best Win up to $4,000
 Winners' interviews Victorious stories of LiteFinance’s most successful traders and partners
 Partner contests Successful Partner Become the best partner of the month
@@ -203,7 +204,7 @@ The Company corrects fixed negative balances in trading accounts once a negative
 Accounts on which the Iran100 promo code has been activated when making a deposit cannot be used to provide trades for copying under the copy trading program. The Iran100 promo code cannot be activated for accounts from which trades can be copied.
 LiteFinance reserves the right to amend the terms of this offer at any time without prior notice.
 This promotion conditions will be considered as accepted by the client from the moment of activating a promo code.
-When calculating lot size, please consider the following: If a trading asset's one point cost differs from the EURUSD's one point cost, the volumes traded in such assets will be converted to EURUSD volumes. For example, one point cost per 1 lot in EURUSD is $1. One point cost per 1 lot in EURCHF is $1.1934. As a result, the EURCHF trading volume will be multiplied by 1.1934. It means 1 lot traded in EURCHF will be considered as 1.1934 lots. The following formula is applied when calculating the cryptocurrency real trade volume: volume × contract size / 100,000 × market price.
+When calculating lot size, please consider the following: If a trading asset's one point cost differs from the EURUSD's one point cost, the volumes traded in such assets will be converted to EURUSD volumes. For example, one point cost per 1 lot in EURUSD is $1. One point cost per 1 lot in EURCHF is $1.1844. As a result, the EURCHF trading volume will be multiplied by 1.1844. It means 1 lot traded in EURCHF will be considered as 1.1844 lots. The following formula is applied when calculating the cryptocurrency real trade volume: volume × contract size / 100,000 × market price.
 The volume is 100 times more for Cent accounts.
 When adding the bonus funds to the account balance, only the trades conducted by use of the Client’s own funds will be considered (with deduction of credit funds).
 When calculating the total volume of closed transactions, we do not consider: deleted and cancelled pending orders;
@@ -234,6 +235,7 @@ AML/KYC Policy
 Feedback
 Blog
 Sitemap
+New Year Promo 2027
 20th Anniversary Challenge
 Forex Trading
 Copyright © 2005-2026 LiteFinance.org

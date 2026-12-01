@@ -186,14 +186,43 @@ c. If an eligible client has multiple eligible accounts, the qualifying deposits
 d. Aggregation of accounts does not increase the maximum cashback payable to an eligible client. The maximum cashback limit applies per eligible client as set out below, rather than per account or trading platform, for each Biweekly Cycle.
 5. Participation and Cashback requirements:
 a. The client must first successfully opt-in this Promotion through the designated Promotion page in the client portal or APP before any deposits or trading activity may qualify for the Promotion;
-b. After successfully opt-in, in each Biweekly Cycle throughout the Promotion Period, the eligible client must make qualifying new deposits totaling at least USD 200, or the equivalent in another currency (“ Qualifying Deposits ”).;
-c. The Qualifying Deposits apply separately to every Biweekly Cycle. Meeting the Qualifying Deposits requirement in one Biweekly Cycle does not satisfy the requirement for any subsequent Biweekly Cycle;
-d. For every $1,000,000 USD notional volume traded, the eligible client will earn up to USD $500 cashback depending on product type;
-e. Cashback will be credited for every USD $1,000 in notional trading volume completed; and
-f. Each eligible client is capped at USD $1,000 in cashback redemption for each biweekly cycle.
-g. Only qualifying deposits and eligible trading activity occurring after successful participation in the Promotion during the Promotion Period and within the applicable Biweekly Cycle will be taken into account, subject to these Terms and Conditions.
-h. Only newly opened and closed positions held for more than 5 minutes will qualify, provided that all other applicable eligibility requirements are met.
-i. PU Prime may, on its absolute discretion update the eligible products and applicable cashback rates for each future Biweekly Cycles. Clients are required to log in to the Client Portal/App to view the eligible product symbols for each biweekly cycle, as the selected product symbols and cashback amount may be updated.
+b. After successfully opt-in activation, in each cycle, for every $1,000,000 USD notional volume traded, the eligible client will earn up to USD $500 cashback depending on product type;
+c. Cashback will be credited for every USD $1,000 in notional trading volume completed; and
+d. Each eligible client is capped at USD $1,000 in cashback redemption for each cycle.
+e. Only qualifying deposits and eligible trading activity occurring after successful participation in the Promotion during the Promotion Period and within the applicable cycle will be taken into account, subject to these Terms and Conditions.
+f. Only newly opened and closed positions held for more than 5 minutes will qualify, provided that all other applicable eligibility requirements are met.
+g. PU Prime may, on its absolute discretion, update the eligible products and applicable cashback rates for each future cycle. Clients are required to log in to the Client Portal/App to view the eligible product symbols for each cycle, as the selected product symbols and cashback amount may be updated.
+h. Additional Weekend Cashback Bonus:
+i. Eligible clients will receive an additional 20% cashback bonus based on the Trading Reward earned from eligible trades executed during weekends within the Promotion Period.
+ii. Formula: Additional Weekend Cashback Bonus = Eligible Weekend Trading Reward × 20%
+iii. Total cashback rewards will be calculated based on eligible trading activity recorded during the Promotion Period using System Time.
+iv. The total Additional Weekend Cashback Bonus earned shall be credited to each eligible client’s Rewards Account within five (5) business days following the end of the Promotion Period.
+v. For the avoidance of doubt, eligible weekend Notional Volume is included in the calculation of the Trading Reward. The Additional Weekend Cashback Bonus is calculated only on the Trading Reward earned from eligible weekend trades and not directly on the underlying Notional Volume.
+Examples of how much total eligible cashback reward the client will receive based on their notional volume (NV) traded on eligible products during the promotion period.
+Example ($150 cashback per million)
+Account A
+Account B
+Weekday Notional Volume (USD)
+$2,000,000
+$6,000,000
+Weekend Notional Volume (USD)
+$1,000,000
+$3,000,000
+Weekend Notional Volume (USD)
+$3,000,000
+$9,000,000
+Total Notional Volume (USD)
+$300
+$900
+Weekday Trading Reward (USD)
+$150
+$450
+Weekend Trading Reward (USD)
+$30
+$90
+Additional Weekend Cashback Bonus (20%)
+$480
+$1,000 (capped)
 6. For the purposes of this promotion, all amounts are denominated in U.S. Dollars (or the equivalent in local currency) and will be settled based on the end-of-day (EOD) exchange rate, as determined by PU Prime’s server time.
 7. The Client may select any of their eligible trading accounts to receive the cashback reward. Once the receiving account has been selected and confirmed, the selection shall be final and cannot be changed to another account for the relevant Biweekly Cycle. The cashback reward shall be credited to the selected eligible trading account within a reasonable period of time, subject to verification of eligibility and compliance with these Terms and Conditions.
 8. Participation in this Promotion does not guarantee that a client will receive cashback. Cashback is payable only where the applicable minimum deposit, eligible trading-volume thresholds and all other requirements have been satisfied. PU Prime reserves the right to verify eligibility and reject claims that do not meet these requirements.
