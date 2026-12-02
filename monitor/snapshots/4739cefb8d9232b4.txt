@@ -9,12 +9,15 @@ Turkish - Türkçe
 Malay - Melayu
 Help Center
 General Information
+How to unsubscribe from newsletters
+How to change the language
+How to contact FBS Support
+Welcome to FBS
 How to protect my account
-What is FBS
-Can I trade with FBS if I'm underage?
+See all 6 articles →
 Trader Area
-I want to open a new account in FBS Trader Area
 How many accounts can I open?
+I want to open a new account in FBS Trader Area
 When will my Trader Area be verified?
 How do I change my country in FBS – Stocks & Forex Trading app?
 I forgot my Trader Area password
@@ -27,12 +30,12 @@ When will my deposit be accepted?
 What is Quick Access Wallet Verification?
 See all 14 articles →
 Trading
+Can I use an Expert Advisor (EA)?
+Holiday schedule changes
+Trading and Quoting Sessions
 How to log in to my trading account?
 What is leverage?
-Margin Requirement and Free Margin
-Trading and Quoting Sessions
-What is Stop Out?
-See all 22 articles →
+See all 24 articles →
 FBS Partnership Program
 How is the IB commission calculated?
 Where can I find my Partner link?

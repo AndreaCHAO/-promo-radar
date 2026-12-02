@@ -2,6 +2,8 @@ Programa de bróker introductorio | Tickmill
 It looks like you are based in the
 Click proceed to be taken to .
 Continuar
+Aplicación Tickmill
+Descargar
 Seleccionar idioma
 English
 Deutsch
@@ -20,8 +22,6 @@ Tiếng Việt
 Portuguese
 日本語
 close
-Aplicación Tickmill
-Descargar
 Entidades autorizadas y reguladas:
 Tickmill Ltd Seychelles |
 Tickmill UK |

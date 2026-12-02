@@ -13,7 +13,6 @@ Forex CFDs
 Precious Metals CFDs
 Commodity CFDs
 Crypto CFDs
-Bonds CFDs
 Spreads & margins
 Historical spreads
 GSLOs
@@ -62,7 +61,6 @@ Forex CFDs
 Precious Metals CFDs
 Commodity CFDs
 Crypto CFDs
-Bonds CFDs
 Spreads & margins
 Historical spreads
 GSLOs
@@ -168,7 +166,6 @@ Share CFDs
 Indices CFDs
 Commodities CFDs
 Crypto CFDs
-Bonds CFDs
 Platforms
 expand_more
 OANDA Mobile
@@ -207,7 +204,6 @@ Share CFDs
 Indices CFDs
 Commodities CFDs
 Crypto CFDs
-Bonds CFDs
 Platforms
 OANDA Mobile
 OANDA Web
