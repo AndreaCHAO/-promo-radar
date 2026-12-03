@@ -1,12 +1,13 @@
 {
-"generated": "2026-12-03",
-"generated_at": "2026-12-02T19:58:57+00:00",
+"generated": "2026-12-04",
+"generated_at": "2026-12-03T23:34:22+00:00",
 "ai_enabled": false,
-"candidates": 509,
+"candidates": 578,
 "new_today": [
-"auto-exness-72397e7f"
+"auto-cmc-markets-cc30bbb4",
+"auto-startrader-da119271"
 ],
-"total_auto": 31,
+"total_auto": 33,
 "sources": [
 {
 "source": "Google 新闻：\"D Prime\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -26,7 +27,7 @@
 {
 "source": "Google 新闻：\"IC Markets\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
 "ok": true,
-"items": 1
+"items": 2
 },
 {
 "source": "Google 新闻：\"Exness\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -36,7 +37,7 @@
 {
 "source": "Google 新闻：\"Bybit\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
 "ok": true,
-"items": 24
+"items": 19
 },
 {
 "source": "Google 新闻：\"XM.com\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -46,7 +47,7 @@
 {
 "source": "Google 新闻：\"Pepperstone\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
 "ok": true,
-"items": 4
+"items": 3
 },
 {
 "source": "Google 新闻：\"FxPro\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -55,8 +56,8 @@
 },
 {
 "source": "Google 新闻：\"AxiTrader\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
-"ok": true,
-"items": 0
+"ok": false,
+"error": "HTTPError"
 },
 {
 "source": "Google 新闻：\"WeTrade\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -96,7 +97,7 @@
 {
 "source": "Google 新闻：\"TMGM\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
 "ok": true,
-"items": 28
+"items": 48
 },
 {
 "source": "Google 新闻：\"Ultima Markets\" (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -111,7 +112,7 @@
 {
 "source": "Google 新闻：\"EC Markets\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
 "ok": true,
-"items": 17
+"items": 19
 },
 {
 "source": "Google 新闻：\"EBC Financial\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
@@ -120,8 +121,8 @@
 },
 {
 "source": "Google 新闻：\"IC Markets\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
-"ok": true,
-"items": 0
+"ok": false,
+"error": "HTTPError"
 },
 {
 "source": "Google 新闻：\"Exness\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
@@ -161,7 +162,7 @@
 {
 "source": "Google 新闻：\"ATFX\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
 "ok": true,
-"items": 2
+"items": 3
 },
 {
 "source": "Google 新闻：\"Tickmill\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
@@ -181,12 +182,12 @@
 {
 "source": "Google 新闻：\"FOREX.com\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
 "ok": true,
-"items": 20
+"items": 54
 },
 {
 "source": "Google 新闻：\"TMGM\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
 "ok": true,
-"items": 4
+"items": 6
 },
 {
 "source": "Google 新闻：\"Ultima Markets\" (expo OR summit OR sponsor OR \"official partner\" OR booth)",
@@ -351,22 +352,22 @@
 {
 "source": "Google 新闻：\"FOREX.com\" (交易大赛 OR 活动 OR 赠金 OR 抽奖 OR 奖金 OR 奖池)",
 "ok": true,
-"items": 5
+"items": 4
 },
 {
 "source": "Google 新闻：\"TMGM\" (交易大賽 OR 活動 OR 贈金 OR 抽獎 OR 獎金 OR 獎池)",
 "ok": true,
-"items": 6
+"items": 10
 },
 {
 "source": "Google 新闻：\"TMGM\" (交易大赛 OR 活动 OR 赠金 OR 抽奖 OR 奖金 OR 奖池)",
 "ok": true,
-"items": 30
+"items": 48
 },
 {
 "source": "Google 新闻：\"Ultima Markets\" (交易大賽 OR 活動 OR 贈金 OR 抽獎 OR 獎金 OR 獎池)",
 "ok": true,
-"items": 0
+"items": 1
 },
 {
 "source": "Google 新闻：\"Ultima Markets\" (交易大赛 OR 活动 OR 赠金 OR 抽奖 OR 奖金 OR 奖池)",
@@ -386,7 +387,7 @@
 {
 "source": "Google 新闻：\"TMGM\" (交易大賽 OR 活動 OR 講座 OR 博覽會)",
 "ok": true,
-"items": 11
+"items": 8
 },
 {
 "source": "Google 新闻：\"ATFX\" (交易大賽 OR 活動 OR 講座 OR 博覽會)",
@@ -396,7 +397,7 @@
 {
 "source": "Google 新闻：\"Ultima Markets\" (交易大賽 OR 活動 OR 講座 OR 博覽會)",
 "ok": true,
-"items": 0
+"items": 1
 },
 {
 "source": "Google 新闻：\"Hantec\" (交易大賽 OR 活動 OR 講座 OR 博覽會)",
@@ -426,7 +427,7 @@
 {
 "source": "Google 新闻：\"TMGM\" (Singapore OR Malaysia OR \"Kuala Lumpur\") (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
 "ok": true,
-"items": 13
+"items": 19
 },
 {
 "source": "Google 新闻：\"ATFX\" (Singapore OR Malaysia OR \"Kuala Lumpur\") (promotion OR competition OR contest OR \"trading cup\" OR bonus OR cashback OR giveaway OR \"lucky draw\" OR \"prize pool\")",
@@ -461,7 +462,7 @@
 {
 "source": "Google 新闻：forex broker \"trading competition\"",
 "ok": true,
-"items": 14
+"items": 8
 },
 {
 "source": "Google 新闻：CFD broker \"trading contest\" prize",
@@ -471,7 +472,7 @@
 {
 "source": "Google 新闻：forex broker \"deposit bonus\" launch",
 "ok": true,
-"items": 26
+"items": 24
 },
 {
 "source": "Google 新闻：broker \"lucky draw\" trading",
@@ -481,7 +482,7 @@
 {
 "source": "Google 新闻：外汇 交易大赛 奖金",
 "ok": true,
-"items": 3
+"items": 2
 },
 {
 "source": "Google 新闻：外匯 交易大賽 獎金",
@@ -496,7 +497,7 @@
 {
 "source": "Google 新闻：外汇 模拟交易大赛",
 "ok": true,
-"items": 8
+"items": 7
 },
 {
 "source": "Google 新闻：外匯 券商 贈金 活動",
@@ -511,7 +512,7 @@
 {
 "source": "Google 新闻：外汇 券商 马来西亚 活动 奖金",
 "ok": true,
-"items": 3
+"items": 2
 },
 {
 "source": "Google 新闻：外匯 博覽會 台北 OR 香港 券商",
@@ -521,12 +522,12 @@
 {
 "source": "Google 新闻：forex broker \"trading competition\" Malaysia OR Singapore",
 "ok": true,
-"items": 3
+"items": 6
 },
 {
 "source": "Google 新闻：forex \"trading competition\" Malaysia OR Thailand OR Indonesia OR Vietnam",
 "ok": true,
-"items": 3
+"items": 5
 },
 {
 "source": "Google 新闻：pertandingan dagangan forex hadiah",
@@ -536,27 +537,27 @@
 {
 "source": "Google 新闻：forex broker sponsor expo 2026 OR 2027",
 "ok": true,
-"items": 17
+"items": 15
 },
 {
 "source": "Google 新闻：\"iFX EXPO\" sponsor broker",
 "ok": true,
-"items": 1
+"items": 2
 },
 {
 "source": "Google 新闻：\"Traders Fair\" broker sponsor",
 "ok": true,
-"items": 1
+"items": 0
 },
 {
 "source": "Google 新闻：\"Money Expo\" broker sponsor",
 "ok": true,
-"items": 2
+"items": 1
 },
 {
 "source": "Google 新闻：外汇 券商 赞助 OR 展会",
 "ok": true,
-"items": 10
+"items": 8
 },
 {
 "source": "Google 新闻：外匯 券商 贊助 OR 展會",
@@ -849,9 +850,12 @@
 "c726956a6339",
 "c927d97faaf6",
 "cb7bd7bc8225",
+"cc30bbb4e8e5",
 "cdf9652d350f",
 "d4509fc0b7fd",
+"d51267cb3d27",
 "d958c764b517",
+"da119271b411",
 "dab1a90081a7",
 "de9dd23cac9a",
 "e06a493f89a7",
@@ -878,6 +882,7 @@
 "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNamtpZENuTHZHZDVTSVphdEhlRl9QODFLY294RkRZdUdnQWpfMW9oQXpiUzJ3Y1l3RHVGZl9VNTJLY05USXprZ3hRdWpKRWhyNnY4TFJRSFp5V1FJUGtkUmVLdXNydlhpNktUVG9DZFRpMUdWcXNLbkswZGMyMVEwRnJYSjhzd1VKRThTS2tYbl9MQkpsNjVhU2E1cXVTTUVkQlZWQmVxalN6bnhGYW8wR05McjdZdkV4aWhDd3JYRHk2NXRuQklrbGdFSXNUREFOMHhnTXNVbEx6cFJndnhVQ29CTQ",
 "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaFlvZVpPa05sWXRTQnJIalItOUh2MDhXS254RDQ5S0l6R2dhU0dTamREb184ZDNLeFVUYjIwYnM4U2dtbzFxdjZFWXNFXzUxYUROcnRjRGdlS3ZubEZqREhGOFlnVGRqS1NHT01oazNScGg0aE1DS0lxcHE3VVJHQ0pqUWNFazNaNVliRkE0QlZEQmVCVnRlMnN4bFZFYXQ1ZFJ2QVZPREVza0hBckhIWUFpMTE5MXg5M2Mybl95X0l4dE1YOFpLR2dlYmVDd1FmRXJCb2VOd3ZzSGRVYm41b3pMcHY",
 "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRmt6b05YeEt4TFpUWkl4WnJGQS1tY3ctRlVxQXlJeDh5UTVuYTZiT3ppUC0wMXlKUjZadXY2ajhJeVZGNmZfajNuSzlxVnZJWlNwV2xBNXFSNjNFV1N4TlVBalpYblR4VVhORGFocDdQZ0NiU1lRdmU0Q3dqOUVSLVQxZ3lTckdMT2s1bnpUSjVfU1NSMmJaOGgzT0U1RDdockFUNnBwX2N4UjNoWE1JbFBiUDd3SDBaRjJBUGsyVlZyZk9jWWt0R3RHY0VfaFR2eDFqcTROaU8zNmtneXVYaU1HTzZMUQ",
+"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeGhTZFE3Rzdod1R2LWl0cTAtQmlseDRydmVSSnVwR1BYYzRIMU53ZU50Vk9VdmhtbXJmT1VGT2pTcjZkNHJGdTZFVGlMYmhMYldJU1ZnOE96eEI4ZTJJNVdfXzVlakZGZEtaVnRQbzRNOE5QNmp1STVhVXBxMkRiYXYxQUw1bWlhUjFlZXdDbGQwdkNXdlk4cDRHVzZ0SHVtUnd5VGl0aklDeWd5aVNKLVZNaVZ6VUFjMGxyVkd2OWpJNXZ4dUVUX0VhSV9BTG03Qm9tVF9FbmNqTE05M0xNUURVSjNvQUhja0E",
 "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZnliTUxYMWg4UWtMUlo0dzJxaFdJWW1hQVotQnhZU0VmM3R4a2NrSkxuUzIwczZ0eGRnYW5vbjRkdU8wYzBZV3ZjTU1xblVZcVJOTmpBS2lBaFZHcVVLRERleU5jUWxORVJJUk1TeVpwMFBOTjA1TDVKMXNOVFlaYmJyRkcycFUtSS13eE9Qa2FLSTJmZHY4YlBQRXN6SVh6VFl4THhPQk02NnE0ZEE3UTFieGNrZVIyVmRVMVdGZjdIWURYSi1uTGtJOXlybWoxNHI3d3F0MjFxQUpJUUZGRlJDVWx2YzRnc2dMcWhKaHY",
 "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41d2prcXZleFFRM1d0azh4eGdPdkduZ1ZERjQ2VDVLVDIzOHdfc1ZFbllvSUJwZ1JkcnpMYnFuZUtKXy1mcHhvXzlWVDRzTnY1VTBTdU5tONIBV0FVX3lxTE41d2prcXZleFFRM1d0azh4eGdPdkduZ1ZERjQ2VDVLVDIzOHdfc1ZFbllvSUJwZ1JkcnpMYnFuZUtKXy1mcHhvXzlWVDRzTnY1VTBTdU5tOA",
 "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YXzA5QWhnMlN3LUhxQXVpaHlOLTNfdW9RVlYzaUtaaTVrc3hCcVpnNDAwNEk3WUJkM3l2MmlWX2dmNlVYY3dkOHJRM0FOd3piVUFRdg",
@@ -928,6 +933,7 @@
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzV4V2hlRTdiR3lVNV90TUQ3X0tjYUJwSG1WSWhpenVQTmdiaW15QU82Wm9SOTEyQ1dRaGtfX1NZTTM4WkJxWWVvWVV1dUwzdDFpNG83Y3JCcFVKaE0zaldoQ1JidEFWaHFFQmZhVk1zNDVSeC1rLXhnQmlwOXBkQzllSTBPY2hhMWhxU1dWQXJlNjdp",
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXNsZ29hNzk2ZTRoQU9Qa3M0djNXV1kwNW5aS0VSNjdLVkg3V1haWW9yNzBpOVNzSnhTQXBCcUFEcEpUaWJSZ0YzZEtpcW92ejZJV2dhSi1xWVJDdzFVSVJpY01xdGFDRXBISklON3M4Skc2cjVJenkyOUJua05kYkdwcW1lQkx2RU9BYU9mUW5TLVZ2",
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxPczV3X3NsbEFucmdEdEk4YU9sall0akQycHdWVGFWZHRUYzRFdV90NGdOZGFqelFpckpGcnNnYWhlQWVSbS1YeGxhakl0RHZWSE83MktTaVl0alpZVExfLVBwcTIxaVBMTGdHZkx1cmdVZVhhdnduTkxOT3I2TnNzQWo0WlFnd1BaQzVmdHZpdjlUR3hQ",
+"https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkdZci1ReUhLZ3Z0VlRTNjRmQ1JGbEhrSTZjOXJIVlFCaDhhUmhwSkpINTJvelViQ2lXWlJPaG9DejMyQWRFZ2J1UDJRYUx2X1JuYTM2clk2Znl2VWI5WDI5bWEzd3VBS1NFTXNvZnhvX2NqVGZJU3pVdzM0c1lMVFVvbGxtV2dFQVZQb0duVTh5c0t6",
 "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWpTS2w3Qk5WWERoRjdNb1RicC1mc2JuazlicGZ5NEg0OTRKVzJ5TVN2VEx5TWJzbWM5aGlmS0dFR0ZWSnpCZHg1Y1FJRDFLSjlYYmtlNUZGWFJadFZPMGJhRFhTbXNBSi1IaTZRekVJLUpYOGNMMlJuQU15bEJHQ256S19SV2hqVUF0eGtoMEFwY1N3",
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWx0bXpLQnlwdjJ2ZzFrc1phSGNpX0FNVHhMQ3hIQTVIOEJjeEZKaTlEcDR4bHNFSkVucVg2YWktRDlRRnlfWW9NcDdVWDFMeURwM2RvcDVlMVNtSlFQSld2NEdmMFJUNGhJM0JhSjJEV2JObVlkM0dsQ1V0OHJUNDFWSk5nSEh4TnBYdnU4bVBpa1RuQ3c",
 "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMW9HVHRreTdmQk5mN0ppTW04REpOUzVja1JmRzI1TFhiV181WkhfU2QzeDZidjRkQ2pzSWx1RzY0QmFTTFY2WWhua0lPMjA4ZEx3bXVzMDZVS1ZpNzdROEEybHUyd2xoQXlHR3JzdGgxdW1VamlDNHB2M1lNVkxjd0gwWHFGYkczb0FjMjdiZ2RZU1lEMHc",
@@ -991,6 +997,7 @@
 "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdUZaMTN4QUE0RlhHLUxsMjg4ZVdYWmtFV0JRODRDZzV3NVFrUFk4T3E1RTg4bXpXMU9HTHByZ1RWWGQ0MUN2Nm5oSmd2Y3hRYkxEMk1wUjc3dy1YVHN3Skg3d0pmYThuNmlJM2V6QkhtTzRDWXh1RmxmRVlTUlJBd0hwb2dCTDJHZkx0OVNCNnNoWl9XU3diYzc2d1BLZWJjQkZSWFJuVXNCVGhSS0VvaEx3VHpyMllMODVjVUhTVDlxRXNXaDdQNDh3",
 "https://news.google.com/rss/articles/CBMiywJBVV95cUxOWjNET2VITElTRzVsandETlo1RDdKWjdPMXpRTjhkdDJkWlZiTXlFLXhtNGo2R2gwQ09ZVkhiY1dpbnFfOWVBWDJ1T01RSDN0RldWMm5fdnlBckw0YzEzX3loME1vSDJWaGFsYnJTOWxtdDJVMzV6cDUySVZLMTIyekZIRU9jM0lLNTRPcWMwMTRFMXl2Q3hiSGs5MmxOV2NfbFh5XzIwVDZCOE8tRnpYcWJpVDl6dVFFUV9TNktDRlNUb3VwLVBIRm90TVh5U1hzVTd5NU5QRG5DdlZfNHAxZ0ZLYWJ0a2hncDlYWE83OUdHSXYtOGdxNEpjZ0tvVWlLdENHdEpmbnlNQk43bUhEZXZPZEstV2dCWjd1Slc5aFJVTVAxMlp5empxWE96SW1CS1BsU3BxQThFd2h5SnRITTdTSWlLczJVMkRR",
 "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUHdRWU53RWt2ajN5V1lyYWVIT24ySnVjSHpjTWFHdl9aUUd3ZWFVa0RxMW8zYzVONnpEc2RIaE9GOW5sczlPRnhlb3lNS1BIRFZtVFA4bEJuZllXdFhuYy1pSTFHMm14aGdUNWlMdWl4Zl8tSTJkTExWeVdTMXZYMjA5MVRXWndYeXlQNk5qR2d1cUhxeEpyMHNnUjd2Qm8zTVhNWG91by1QUGxVSHJnTEFZcTQxcXR5MkdpMldlU2RuVVExZV9NcHlESUo",
+"https://www.financemagnates.com/executives/interview/cmc-funded-and-match-trader-on-the-1-million-account-behind-its-prop-challenges",
 "https://www.financemagnates.com/fm-events/cmc-at-35-lord-peter-cruddas-in-conversation",
 "https://www.financemagnates.com/forex/analysis/zlatan-and-fury-arrive-xtbs-sign-ups-hold-steady",
 "https://www.financemagnates.com/forex/brokers/cmc-markets-signs-anthony-joshua-as-ambassador-before-his-fight-with-tyson-fury",

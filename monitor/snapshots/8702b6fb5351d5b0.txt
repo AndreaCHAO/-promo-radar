@@ -1,0 +1,572 @@
+CMC Funded and Match-Trader on the $1 Million Account Behind Its Prop Challenges
+ADVERTISEMENT
+News
+Retail FX
+Institutional FX
+Fintech
+Payments
+Cryptocurrency
+Executives
+Thought Leadership
+Webinars
+Trending
+Education
+Academy
+Forex Education
+Cryptocurrency Education
+Fintech Education
+Industry Terms
+Directory
+Events
+Intelligence
+Intelligence Portal
+Quarterly Intelligence Reports
+Buy Latest Report
+Custom Reports
+Market
+Live Market Prices
+Economic Calendar
+What are you looking for?
+What are you looking for?
+Subscribe to our News & Services
+All News
+Retail FX
+Institutional FX
+Fintech
+Payments
+Cryptocurrency
+Executives
+Thought Leadership
+Webinars
+Trending
+Education
+Academy
+Forex Education
+Cryptocurrency Education
+Fintech Education
+Industry Terms
+Directory
+Events
+Intelligence
+Intelligence Portal
+Quarterly Intelligence Reports
+Buy Latest Report
+Custom Reports
+About Us
+Contact us
+Terms of Use
+Privacy
+Market
+Live Market Prices
+Economic Calendar
+Market News by
+Subscribe to our News & Services
+FM ALL News
+FM Crypto
+Follow us on Twitter
+Follow us on Linkedin
+FM Home
+Executives
+Interviews
+CMC Funded and Match-Trader on the $1 Million Account Behind Its Prop Challenges
+CMC Funded and Match-Trader on the $1 Million Account Behind Its Prop Challenges
+2026-12-03T13:01:00.000+02:00
+T h u r s d a y , 0 3 / 1 2 / 2 0 2 6 | 1 1 : 0 1 G M T by
+Damian Chmiel
+Benjamin Charbonneau explains why the CMC-linked program pays for simulated results and refunds fees on a pass.
+Przemysław Wojtyna says Match-Trader was set up within days, while approvals took about six months.
+Interviews
+cmc
+CMC Funded, the prop program linked to CMC Markets, has a $1 million live account ready for its best traders, managing director Benjamin Charbonneau told FinanceMagnates.com. It opened on October 1, and the account goes live once about ten traders qualify.
+Charbonneau and Przemysław Wojtyna, chief commercial officer of Match-Trade Technologies, answered questions in a joint written interview.
+CMC Funded runs on Match-Trader, with AI analytics tracking every trade, order and execution , and has drawn nearly 1,000 challenge participants so far, according to Charbonneau.
+The live account adds real capital to a program presented in September as a simulated evaluation that would not hold client money or execute customer trades . The two executives discussed how that account will be funded, what the program gives back to traders and how the platform was put together.
+Paying for Simulated Performance
+"People understandably ask why a business would pay for simulated performance. Our answer is that good trading data has value," Charbonneau said.
+CMC Client Data Shows Brent Trade Counts Rose 1,193% in the Month of the Iran Strikes
+Breaking: CMC Markets’ CFO Albert Soleiman Steps Down
+CMC Invest Rolls Out ISA Options with 4.85% AER Savings Product
+CMC Funded assesses successful simulated trades and can copy selected signals into a separate live capital account, a practice its terms allow. Charbonneau called it "central to what we're building."
+AI scores each trader as results come in, and that score helps decide whose signals might be used.
+The target is a 20% to 40% annual return. Challenge revenue left after operating costs and trader payouts is meant to be reinvested into the account, which CMC Funded wants to grow through the traders the program finds.
+Asked which single number would show in a year whether CMC Funded worked, Charbonneau pointed to the equity of that account rather than challenge sales. He described the arrangement as an exchange: traders earn rewards for good performance, and CMC Funded gets trading data it can put to work.
+Why CMC Moved Into Prop After 2024
+CMC Markets' recent headlines came mostly from business-to-business deals, among them supplying the infrastructure behind Revolut's CFD trading in 29 countries .
+Charbonneau said retail expansion continued alongside them, including a move into Bermuda to serve traders in Latin America, Africa and Southeast Asia.
+CMC Markets' own trading kept growing. Its average monthly volume rose from $255 billion in the first quarter of 2024 to $501 billion in the first quarter of 2026 , according to FM Intelligence's Broker Volumes data.
+Prop trading went the other way in 2024, when between 80 and 100 prop firms shut down, by FM Intelligence's estimate .
+"For me, the 2024 shakeout reinforced the opportunity. The demand for prop trading was there, but the industry needed stronger risk management, clearer rules and greater confidence around payouts," Charbonneau said. CMC Funded is run by Dubai-based True North Tech, with CMC Markets' Singapore unit named as brokerage partner but not as operator or guarantor . Charbonneau said True North built CMC Funded with CMC specialists in trading, payments, onboarding, risk and operations.
+Building it separately let the team move fast "without putting CMC's existing technology or infrastructure at risk," he said. The CMC relationship brings expertise and standards rather than a formal group guarantee, and the aim is to bring CMC Funded into CMC Group as it develops.
+Refunds, Flat Leverage and Daily Payouts
+CMC Funded refunds the challenge fee once a trader passes the final evaluation, before the identity and anti-money laundering checks for the reward stage. Challenges cost $99 to $549 depending on account size and route, according to its website.
+Any leverage from 1:10 to 1:500 carries the same price, and Charbonneau expects traders to notice that first. "It's not for us to tell you how to trade," he said. Loss limits apply at every level.
+Eligible traders can request a payout every 24 hours. Staff and AI systems then take 24 to 48 hours to check the trading against the terms, according to Charbonneau.
+He said refunds mean handing back fee revenue and faster reviews need people.
+"We accept those costs because we're looking for talent, not simply maximising challenge fees," Charbonneau said. Charbonneau named changing rules and doubts about getting paid as the two things prop traders are right to distrust. Verification runs before reward-stage trading starts, so it does not surface for the first time at withdrawal, and a trader who cannot complete it has already had the fee back.
+He aims for about 15% to 20% of participants to reach the reward stage. CMC Funded wants to publish pass rates, clearer payout figures and more detail on spreads and position limits, and is looking at independent certification through bodies such as the Financial Commission.
+A Setup in Days, a Launch in Six Months
+Wojtyna, who became chief commercial officer of Match-Trade in July , said CMC's review covered functionality, performance, security and how the platform would connect to existing systems.
+Match-Trader already met the core requirements, he said, so no major custom development was needed and CMC Funded had a working setup within days. The full project took about six months, which he put down to the procedures and approvals that come with an established financial group.
+Branding, account sizes, leverage and evaluation rules are settings CMC Funded changes itself. CMC Funded built the rest of the customer journey with Match-Trader's APIs and its own tools: a trader who buys a challenge lands in the platform already logged in, Wojtyna said.
+Charbonneau said the mobile experience, back-office configuration and existing integrations, including Sumsub and MT5, decided the choice. Match-Trader is one of nine platforms tracked in FM Intelligence's platform comparison .
+Charbonneau also wanted room to add products such as futures and perpetuals, as CMC Funded did with prediction markets, which Match-Trade released as a module in April .
+Staff pilots before launch and traders since then have praised the simple interface, the mobile app and even the sound alerts, he said.
+"In this relationship, we're the client. We need a provider that listens, improves and moves with us, and that has been our experience," Charbonneau said. Who Flags the Suspicious Trades
+Match-Trader supplies the trading infrastructure and the data, Wojtyna said. Connected AI systems pull platform information through its MCP server, and a FIX link sends order flow to CMC Connect, CMC Markets' institutional business.
+"The distinction is between providing the data and applying detection models to it," Wojtyna said. Spotting coordinated trading, unusual execution or opposing positions across accounts depends on the analytics connected to the platform, in this case CMC Funded's.
+The same loss limits cover the prediction-market contracts CMC Funded offers. Ten contracts bought at 14 cents that fall to 10 cents carry a 40-cent unrealized loss, which counts toward the limits before the contract settles, Charbonneau said.
+Asked what prop traders are right to distrust, Wojtyna listed unclear rules, unexplained account closures and payout refusals with little evidence.
+When a trader breaches a rule, a prop firm should be able to show what happened, when and how the rule was applied, he said, and the platform's job is consistent rule calculations and access to trading records.
+Platform Risk and US Traders
+Match-Trade was not targeting prop firms until 2024, when Funding Pips moved to Match-Trader within days after MetaQuotes cut ties with several prop firms. More than 150 prop companies have chosen Match-Trader since then, Wojtyna said.
+Platform risk returned this year, when Spotware restricted the onboarding of US-based traders on cTrader .
+"Platform dependency is a fair concern. Firms should understand who develops the technology, how they can access their data and what control they have over their setup," Wojtyna said. Match-Trade develops the platform itself and has worked with US law firms on a framework for clients serving US participants, he said.
+Wojtyna said firms choosing a platform tend to underestimate the cost of running it every day, from moving data between systems to waiting for developers to make routine changes.
+CMC Funded accepts traders from the UK and the European Union, as well as Asia-Pacific and Latin America, but keeps US residents out. Prices in its challenges come from CFD markets even though the trading is simulated, so it wants a specific legal opinion first, Charbonneau said.
+The First Four Weeks
+Most early participants came from Australia, the UK and Southeast Asia, and a UK prop trading event that CMC Funded sponsored brought a visible rise in sign-ups, Charbonneau said. The program has not yet switched on a broader paid marketing campaign.
+CMC Markets signed boxer Anthony Joshua as ambassador this month , with VIP tickets to his December fight with Tyson Fury offered through CMC Funded.
+Traders began earning reward payouts about four weeks after launch. "Those are exactly the traders we built this to find," Charbonneau said. He plans an academy run by CMC's own trading and dealing specialists, but said it is too early to say how many traders will open live CMC Markets accounts.
+Wojtyna said Match-Trade will judge its part of the project by trader feedback on how easily people get started, follow their account status and use the platform across devices.
+CMC Funded, the prop program linked to CMC Markets, has a $1 million live account ready for its best traders, managing director Benjamin Charbonneau told FinanceMagnates.com. It opened on October 1, and the account goes live once about ten traders qualify.
+Charbonneau and Przemysław Wojtyna, chief commercial officer of Match-Trade Technologies, answered questions in a joint written interview.
+CMC Funded runs on Match-Trader, with AI analytics tracking every trade, order and execution , and has drawn nearly 1,000 challenge participants so far, according to Charbonneau.
+The live account adds real capital to a program presented in September as a simulated evaluation that would not hold client money or execute customer trades . The two executives discussed how that account will be funded, what the program gives back to traders and how the platform was put together.
+Paying for Simulated Performance
+"People understandably ask why a business would pay for simulated performance. Our answer is that good trading data has value," Charbonneau said.
+CMC Client Data Shows Brent Trade Counts Rose 1,193% in the Month of the Iran Strikes
+Breaking: CMC Markets’ CFO Albert Soleiman Steps Down
+CMC Invest Rolls Out ISA Options with 4.85% AER Savings Product
+CMC Funded assesses successful simulated trades and can copy selected signals into a separate live capital account, a practice its terms allow. Charbonneau called it "central to what we're building."
+AI scores each trader as results come in, and that score helps decide whose signals might be used.
+The target is a 20% to 40% annual return. Challenge revenue left after operating costs and trader payouts is meant to be reinvested into the account, which CMC Funded wants to grow through the traders the program finds.
+Asked which single number would show in a year whether CMC Funded worked, Charbonneau pointed to the equity of that account rather than challenge sales. He described the arrangement as an exchange: traders earn rewards for good performance, and CMC Funded gets trading data it can put to work.
+Why CMC Moved Into Prop After 2024
+CMC Markets' recent headlines came mostly from business-to-business deals, among them supplying the infrastructure behind Revolut's CFD trading in 29 countries .
+Charbonneau said retail expansion continued alongside them, including a move into Bermuda to serve traders in Latin America, Africa and Southeast Asia.
+CMC Markets' own trading kept growing. Its average monthly volume rose from $255 billion in the first quarter of 2024 to $501 billion in the first quarter of 2026 , according to FM Intelligence's Broker Volumes data.
+Prop trading went the other way in 2024, when between 80 and 100 prop firms shut down, by FM Intelligence's estimate .
+"For me, the 2024 shakeout reinforced the opportunity. The demand for prop trading was there, but the industry needed stronger risk management, clearer rules and greater confidence around payouts," Charbonneau said. CMC Funded is run by Dubai-based True North Tech, with CMC Markets' Singapore unit named as brokerage partner but not as operator or guarantor . Charbonneau said True North built CMC Funded with CMC specialists in trading, payments, onboarding, risk and operations.
+Building it separately let the team move fast "without putting CMC's existing technology or infrastructure at risk," he said. The CMC relationship brings expertise and standards rather than a formal group guarantee, and the aim is to bring CMC Funded into CMC Group as it develops.
+Refunds, Flat Leverage and Daily Payouts
+CMC Funded refunds the challenge fee once a trader passes the final evaluation, before the identity and anti-money laundering checks for the reward stage. Challenges cost $99 to $549 depending on account size and route, according to its website.
+Any leverage from 1:10 to 1:500 carries the same price, and Charbonneau expects traders to notice that first. "It's not for us to tell you how to trade," he said. Loss limits apply at every level.
+Eligible traders can request a payout every 24 hours. Staff and AI systems then take 24 to 48 hours to check the trading against the terms, according to Charbonneau.
+He said refunds mean handing back fee revenue and faster reviews need people.
+"We accept those costs because we're looking for talent, not simply maximising challenge fees," Charbonneau said. Charbonneau named changing rules and doubts about getting paid as the two things prop traders are right to distrust. Verification runs before reward-stage trading starts, so it does not surface for the first time at withdrawal, and a trader who cannot complete it has already had the fee back.
+He aims for about 15% to 20% of participants to reach the reward stage. CMC Funded wants to publish pass rates, clearer payout figures and more detail on spreads and position limits, and is looking at independent certification through bodies such as the Financial Commission.
+A Setup in Days, a Launch in Six Months
+Wojtyna, who became chief commercial officer of Match-Trade in July , said CMC's review covered functionality, performance, security and how the platform would connect to existing systems.
+Match-Trader already met the core requirements, he said, so no major custom development was needed and CMC Funded had a working setup within days. The full project took about six months, which he put down to the procedures and approvals that come with an established financial group.
+Branding, account sizes, leverage and evaluation rules are settings CMC Funded changes itself. CMC Funded built the rest of the customer journey with Match-Trader's APIs and its own tools: a trader who buys a challenge lands in the platform already logged in, Wojtyna said.
+Charbonneau said the mobile experience, back-office configuration and existing integrations, including Sumsub and MT5, decided the choice. Match-Trader is one of nine platforms tracked in FM Intelligence's platform comparison .
+Charbonneau also wanted room to add products such as futures and perpetuals, as CMC Funded did with prediction markets, which Match-Trade released as a module in April .
+Staff pilots before launch and traders since then have praised the simple interface, the mobile app and even the sound alerts, he said.
+"In this relationship, we're the client. We need a provider that listens, improves and moves with us, and that has been our experience," Charbonneau said. Who Flags the Suspicious Trades
+Match-Trader supplies the trading infrastructure and the data, Wojtyna said. Connected AI systems pull platform information through its MCP server, and a FIX link sends order flow to CMC Connect, CMC Markets' institutional business.
+"The distinction is between providing the data and applying detection models to it," Wojtyna said. Spotting coordinated trading, unusual execution or opposing positions across accounts depends on the analytics connected to the platform, in this case CMC Funded's.
+The same loss limits cover the prediction-market contracts CMC Funded offers. Ten contracts bought at 14 cents that fall to 10 cents carry a 40-cent unrealized loss, which counts toward the limits before the contract settles, Charbonneau said.
+Asked what prop traders are right to distrust, Wojtyna listed unclear rules, unexplained account closures and payout refusals with little evidence.
+When a trader breaches a rule, a prop firm should be able to show what happened, when and how the rule was applied, he said, and the platform's job is consistent rule calculations and access to trading records.
+Platform Risk and US Traders
+Match-Trade was not targeting prop firms until 2024, when Funding Pips moved to Match-Trader within days after MetaQuotes cut ties with several prop firms. More than 150 prop companies have chosen Match-Trader since then, Wojtyna said.
+Platform risk returned this year, when Spotware restricted the onboarding of US-based traders on cTrader .
+"Platform dependency is a fair concern. Firms should understand who develops the technology, how they can access their data and what control they have over their setup," Wojtyna said. Match-Trade develops the platform itself and has worked with US law firms on a framework for clients serving US participants, he said.
+Wojtyna said firms choosing a platform tend to underestimate the cost of running it every day, from moving data between systems to waiting for developers to make routine changes.
+CMC Funded accepts traders from the UK and the European Union, as well as Asia-Pacific and Latin America, but keeps US residents out. Prices in its challenges come from CFD markets even though the trading is simulated, so it wants a specific legal opinion first, Charbonneau said.
+The First Four Weeks
+Most early participants came from Australia, the UK and Southeast Asia, and a UK prop trading event that CMC Funded sponsored brought a visible rise in sign-ups, Charbonneau said. The program has not yet switched on a broader paid marketing campaign.
+CMC Markets signed boxer Anthony Joshua as ambassador this month , with VIP tickets to his December fight with Tyson Fury offered through CMC Funded.
+Traders began earning reward payouts about four weeks after launch. "Those are exactly the traders we built this to find," Charbonneau said. He plans an academy run by CMC's own trading and dealing specialists, but said it is too early to say how many traders will open live CMC Markets accounts.
+Wojtyna said Match-Trade will judge its part of the project by trader feedback on how easily people get started, follow their account status and use the platform across devices.
+Topics
+cmc
+Match-Trader
+Share this article
+Add as a preferred source on Google
+About the Author:
+Damian Chmiel
+4256 Articles
+120 Followers
+About the Author:
+Damian Chmiel
+Damian Chmiel is a Senior Analyst & Editor at Finance Magnates with more than 15 years of experience in the CFD and online trading industry. Active as both a trader and journalist since 2010, he focuses on broker coverage, fintech innovation, and regulatory developments across Europe, the Middle East, and Asia.
+His work includes interviews with C-level leaders at major brokerages and fintech platforms, as well as co-authoring Finance Magnates’ quarterly industry benchmarking reports. Damian’s reporting is data-driven, market-aware, and grounded in direct industry engagement. His analysis and commentary have also been cited by external media outlets, including Investing.com, Binance, The Asset, Stockhead, and Dispatch.
+Education:
+MA in Finance and Accounting, Cracow University of Economics
+4256 Articles
+120 Followers
+Follow
+Finance Magnates Daily Update
+Get all the top financial news delivered straight to your inbox. Stay informed, stay ahead.
+Email
+By subscribing, you agree to our Terms of Use and Privacy Policy . You may unsubscribe at any time.
+This site is protected by reCAPTCHA and the Google
+Privacy Policy
+and
+Terms of Service
+apply.
+SIGN UP
+Most Viewed
+The Acquisition Trap: Why Brokerage Growth Depends on What Happens After the First Deposit
+The Acquisition Trap: Why Brokerage Growth Depends on What Happens After the First Deposit
+Admirals Applies to Cancel UK License, Calling Unit "No Longer Commercially Viable"
+Admirals Applies to Cancel UK License, Calling Unit "No Longer Commercially Viable"
+Latest News
+MetaTrader 5 Gives Brokers New Tools to Track Dealer Actions and Benchmark Slow Liquidity Providers
+Thursday, 03/12/2026 | 20:35 GMT
+US Regulators Take down 1,300 Suspected Investment Scam Websites Within Days of Launch
+Thursday, 03/12/2026 | 18:44 GMT
+Prop Firm Match Appoints Kathy Lien as CEO After Affiliate Tracking Fallout
+Thursday, 03/12/2026 | 16:39 GMT
+Education Center
+Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
+Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
+Decarbonization and Climate Realities: Shaping the Future Investment Landscape
+Decarbonization and Climate Realities: Shaping the Future Investment Landscape
+Keep Reading
+"Pressure Test" Over Veto: How CFI’s Independent Chairman Defines His Job
+7 Things We Wish Someone Had Told Us Before We Started Trading
+Trending
+“Do Not Ignore This”: AI Security Warnings Rattle Bitcoin as It Falls Below $51,000
+Thursday, 03/12/2026 | 16:31 GMT
+ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
+Monday, 30/11/2026 | 16:39 GMT
+CMC Markets Profit More Than Doubles, but Shares Fall 11%
+Thursday, 26/11/2026 | 18:10 GMT
+More from the Author
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+AI Agents in MetaTrader 5 Can Now Check a Trade Before It Is Sent
+Thursday, 03/12/2026 | 13:17 GMT
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Polish Broker XTB Opens Options Trading at Home, 11 Months After Cyprus
+Thursday, 03/12/2026 | 13:11 GMT
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Revolut Moves 9 Million French Customers to Its New Local Bank in Six Hours
+Thursday, 03/12/2026 | 12:09 GMT
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+FX Platform ParFX Moves to Usage-Based Pricing After Five Banks Exit
+Thursday, 03/12/2026 | 09:43 GMT
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Japan's Gaitame.com Halts Demo Trading After Two Cyberattacks Hit Its FX Platform
+Thursday, 03/12/2026 | 09:28 GMT
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Australia Names Anti-Money Laundering Chief as ASIC Deputy Chairman
+Thursday, 03/12/2026 | 08:25 GMT
+Executives
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Thursday, 03/12/2026 | 12:02 GMT
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Wednesday, 02/12/2026 | 07:10 GMT
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Monday, 30/11/2026 | 06:50 GMT
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Friday, 27/11/2026 | 12:06 GMT
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Exclusive: Eyal Levy Has Become The5ers' Co-CEO Alongside Founder Gil Ben Hur
+Thursday, 26/11/2026 | 08:31 GMT
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Pepperstone Names Cross-Asset Lead to Link CFD and Spot Crypto Businesses
+Wednesday, 25/11/2026 | 14:41 GMT
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Former Crypto.com’s UAE President Joins MultiBank Group as Vice Chairman and MB.io CEO
+Thursday, 03/12/2026 | 12:02 GMT
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Pepperstone Hands Its UK Business to Group CFO Andrew Housden
+Wednesday, 02/12/2026 | 07:10 GMT
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Capital.com Hires Former Oanda Risk Chief Mark Chesterman
+Monday, 30/11/2026 | 06:50 GMT
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Match-Trade Appoints Michał Copiuk as CEO as Michał Karczewski Steps Down After Nearly 10 Years
+Friday, 27/11/2026 | 12:06 GMT
+Featured Videos
+Dukascopy Launches Live Prop Trading; Court Declines to Block IG's Underdog Deal
+Dukascopy Launches Live Prop Trading; Court Declines to Block IG's Underdog Deal
+Dukascopy Launches Live Prop Trading; Court Declines to Block IG's Underdog Deal
+Dukascopy Launches Live Prop Trading; Court Declines to Block IG's Underdog Deal
+Today’s financial news recap covers Dukascopy launches a live-account prop trading service, and denies sale rumours, IG's Underdog acquisition clears a legal hurdle, and Japan's Gaitame.com suspends demo trading after cyberattacks.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Dukascopy launches a live-account prop trading service, and denies sale rumours, IG's Underdog acquisition clears a legal hurdle, and Japan's Gaitame.com suspends demo trading after cyberattacks.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Dukascopy launches a live-account prop trading service, and denies sale rumours, IG's Underdog acquisition clears a legal hurdle, and Japan's Gaitame.com suspends demo trading after cyberattacks.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Dukascopy launches a live-account prop trading service, and denies sale rumours, IG's Underdog acquisition clears a legal hurdle, and Japan's Gaitame.com suspends demo trading after cyberattacks.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+More Videos
+FM Summit London 2026 | Highlights
+FM Summit London 2026 | Highlights
+FM Summit London 2026 | Highlights
+FM Summit London 2026 | Highlights
+FM Summit London 2026 | Highlights
+FM Summit London 2026 | Highlights
+15 years of FM Summit London. This is where the financial services industry comes together.
+From the Opening Networking Blitz at The Folly to packed stages, roundtable discussions and face-to-face meetings at Old Billingsgate, the 15th edition brought together leaders from across trading, fintech and payments to discuss what’s next for financial services.
+#FMLS2026 #FMSummitLondon #FinanceMagnates #FinancialServices #Fintech #OnlineTrading
+15 years of FM Summit London. This is where the financial services industry comes together.
+From the Opening Networking Blitz at The Folly to packed stages, roundtable discussions and face-to-face meetings at Old Billingsgate, the 15th edition brought together leaders from across trading, fintech and payments to discuss what’s next for financial services.
+#FMLS2026 #FMSummitLondon #FinanceMagnates #FinancialServices #Fintech #OnlineTrading
+15 years of FM Summit London. This is where the financial services industry comes together.
+From the Opening Networking Blitz at The Folly to packed stages, roundtable discussions and face-to-face meetings at Old Billingsgate, the 15th edition brought together leaders from across trading, fintech and payments to discuss what’s next for financial services.
+#FMLS2026 #FMSummitLondon #FinanceMagnates #FinancialServices #Fintech #OnlineTrading
+15 years of FM Summit London. This is where the financial services industry comes together.
+From the Opening Networking Blitz at The Folly to packed stages, roundtable discussions and face-to-face meetings at Old Billingsgate, the 15th edition brought together leaders from across trading, fintech and payments to discuss what’s next for financial services.
+#FMLS2026 #FMSummitLondon #FinanceMagnates #FinancialServices #Fintech #OnlineTrading
+15 years of FM Summit London. This is where the financial services industry comes together.
+From the Opening Networking Blitz at The Folly to packed stages, roundtable discussions and face-to-face meetings at Old Billingsgate, the 15th edition brought together leaders from across trading, fintech and payments to discuss what’s next for financial services.
+#FMLS2026 #FMSummitLondon #FinanceMagnates #FinancialServices #Fintech #OnlineTrading
+15 years of FM Summit London. This is where the financial services industry comes together.
+From the Opening Networking Blitz at The Folly to packed stages, roundtable discussions and face-to-face meetings at Old Billingsgate, the 15th edition brought together leaders from across trading, fintech and payments to discuss what’s next for financial services.
+#FMLS2026 #FMSummitLondon #FinanceMagnates #FinancialServices #Fintech #OnlineTrading
+Warren Buffett Dies at 96; Israel Warns of Stock Scam
+Warren Buffett Dies at 96; Israel Warns of Stock Scam
+Warren Buffett Dies at 96; Israel Warns of Stock Scam
+Warren Buffett Dies at 96; Israel Warns of Stock Scam
+Warren Buffett Dies at 96; Israel Warns of Stock Scam
+Warren Buffett Dies at 96; Israel Warns of Stock Scam
+Today’s financial news recap covers Warren Buffett dies at 96, Israeli investors face losses from a WhatsApp stock scam, Alpaca adds London-listed shares, and DXtrade brings in Caladan for crypto liquidity.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Warren Buffett dies at 96, Israeli investors face losses from a WhatsApp stock scam, Alpaca adds London-listed shares, and DXtrade brings in Caladan for crypto liquidity.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Warren Buffett dies at 96, Israeli investors face losses from a WhatsApp stock scam, Alpaca adds London-listed shares, and DXtrade brings in Caladan for crypto liquidity.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Warren Buffett dies at 96, Israeli investors face losses from a WhatsApp stock scam, Alpaca adds London-listed shares, and DXtrade brings in Caladan for crypto liquidity.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Warren Buffett dies at 96, Israeli investors face losses from a WhatsApp stock scam, Alpaca adds London-listed shares, and DXtrade brings in Caladan for crypto liquidity.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers Warren Buffett dies at 96, Israeli investors face losses from a WhatsApp stock scam, Alpaca adds London-listed shares, and DXtrade brings in Caladan for crypto liquidity.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+EU Regulators to Review How Firms Use AI; Admirals and Zeal Capital Do Not Want FCA License
+EU Regulators to Review How Firms Use AI; Admirals and Zeal Capital Do Not Want FCA License
+EU Regulators to Review How Firms Use AI; Admirals and Zeal Capital Do Not Want FCA License
+EU Regulators to Review How Firms Use AI; Admirals and Zeal Capital Do Not Want FCA License
+EU Regulators to Review How Firms Use AI; Admirals and Zeal Capital Do Not Want FCA License
+EU Regulators to Review How Firms Use AI; Admirals and Zeal Capital Do Not Want FCA License
+Today’s financial news recap covers EU regulators review AI advice to investors, Match-Trader joins Claude, Admirals and Zeal Capital move to drop UK licences, and Robinhood plans round-the-clock stock trading.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers EU regulators review AI advice to investors, Match-Trader joins Claude, Admirals and Zeal Capital move to drop UK licences, and Robinhood plans round-the-clock stock trading.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers EU regulators review AI advice to investors, Match-Trader joins Claude, Admirals and Zeal Capital move to drop UK licences, and Robinhood plans round-the-clock stock trading.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers EU regulators review AI advice to investors, Match-Trader joins Claude, Admirals and Zeal Capital move to drop UK licences, and Robinhood plans round-the-clock stock trading.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers EU regulators review AI advice to investors, Match-Trader joins Claude, Admirals and Zeal Capital move to drop UK licences, and Robinhood plans round-the-clock stock trading.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers EU regulators review AI advice to investors, Match-Trader joins Claude, Admirals and Zeal Capital move to drop UK licences, and Robinhood plans round-the-clock stock trading.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+CMC Signals Cyprus Licence Push; TradingView Reverses Paid-Script Restriction
+CMC Signals Cyprus Licence Push; TradingView Reverses Paid-Script Restriction
+CMC Signals Cyprus Licence Push; TradingView Reverses Paid-Script Restriction
+CMC Signals Cyprus Licence Push; TradingView Reverses Paid-Script Restriction
+CMC Signals Cyprus Licence Push; TradingView Reverses Paid-Script Restriction
+CMC Signals Cyprus Licence Push; TradingView Reverses Paid-Script Restriction
+Today’s financial news recap covers CMC Markets' Cyprus licensing plans, TradingView's revised rules for paid indicators, and a closer look at broker retention.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CMC Markets' Cyprus licensing plans, TradingView's revised rules for paid indicators, and a closer look at broker retention.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CMC Markets' Cyprus licensing plans, TradingView's revised rules for paid indicators, and a closer look at broker retention.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CMC Markets' Cyprus licensing plans, TradingView's revised rules for paid indicators, and a closer look at broker retention.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CMC Markets' Cyprus licensing plans, TradingView's revised rules for paid indicators, and a closer look at broker retention.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CMC Markets' Cyprus licensing plans, TradingView's revised rules for paid indicators, and a closer look at broker retention.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+See all videos
+ADVERTISEMENT
+About Us
+Advertise with Us
+Write for Us
+Daily Brief on Spotify
+RSS
+Contact Us
+Latest News
+Directory
+Academy
+Events
+Free Fintech Webinars
+Market News by investingLive.com
+Follow Us
+Looking for a Service?
+We can help
+Get our newsletter
+Looking for a Service?
+We can help
+Finance Magnates is a global B2B provider of multi-asset trading news,
+research and events with special focus on electronic trading, banking, and
+investing. Copyright © 2026 FINANCE MAGNATES CY LIMITED,
+registration number HE 433362, Apostolou Andrea 11, Hyper Tower, 3rd
+Floor, 4007 Mesa Geitonia, Limassol, Cyprus. All rights
+reserved.
+For more information, read our
+Terms, Cookies
+and
+Privacy Notice
+Manage Cookies
+! " # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 7 8 9 : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ! " # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 7 8 9 : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | }

@@ -166,16 +166,6 @@ Affiliate Program
 Introducing Broker Program
 Partnerships
 Introducing Broker Program
-Are there any costs or fees associated with becoming an IB?
-No, becoming an IB is completely free.
-That said, if you choose to run your own promotional activities or offer additional services you offer to your clients, those may involve associated costs.
-Do you offer a Multi-tier model?
-Yes, we offer a Multi-tier model. Please contact your Tickmill Partnership Manager or email us at support@tickmill.com, and we’ll guide you through the setup.
-Do you offer an IB Bonus Program? How can I join?
-Yes, Tickmill offers an IB Bonus Program designed to reward Introducing Brokers (IBs) for their referral efforts. To join, simply register as an IB using this link .
-How and when are IB commissions added to my account?
-Whenever your referred client makes a trade, the commission is automatically calculated and shown in your IB Room.
-IB commissions are credited to your IB balance every weekend and become available for withdrawal at that point.
 How can I unlock the “Claim Reward” button?
 The Get Prize button becomes available once the IB commission check is completed. This process can take up to 5 business days from the moment the commission is added to your wallet.
 How can I withdraw my IB commissions?
@@ -212,6 +202,16 @@ No limits on the duration, number, or volume of trades.
 No restrictions on the difference between open and close prices.
 No cap on the number of new clients you can refer.
 Thanks to Tickmill’s transparent tracking system, you can monitor every client and trade that generates commission for you, giving you full visibility and control over your performance.
+Are there any costs or fees associated with becoming an IB?
+No, becoming an IB is completely free.
+That said, if you choose to run your own promotional activities or offer additional services you offer to your clients, those may involve associated costs.
+Do you offer a Multi-tier model?
+Yes, we offer a Multi-tier model. Please contact your Tickmill Partnership Manager or email us at support@tickmill.com, and we’ll guide you through the setup.
+Do you offer an IB Bonus Program? How can I join?
+Yes, Tickmill offers an IB Bonus Program designed to reward Introducing Brokers (IBs) for their referral efforts. To join, simply register as an IB using this link .
+How and when are IB commissions added to my account?
+Whenever your referred client makes a trade, the commission is automatically calculated and shown in your IB Room.
+IB commissions are credited to your IB balance every weekend and become available for withdrawal at that point.
 TRADING INSTRUMENTS
 Forex
 Stock Indices

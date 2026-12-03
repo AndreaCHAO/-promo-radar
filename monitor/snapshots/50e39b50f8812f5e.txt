@@ -166,16 +166,6 @@ Asociaciones
 Programa de afiliados
 Programa de bróker introductorio
 Programa de bróker introductorio
-¿Hay costos o tarifas asociados con convertirse en un IB?
-No, convertirse en un IB es completamente gratuito.
-Dicho esto, si decides realizar tus propias actividades promocionales u ofrecer servicios adicionales a tus clientes, esos pueden implicar costos asociados.
-¿Ofrecen un modelo de varios niveles?
-Sí, ofrecemos un modelo de varios niveles. Por favor, contacte a su Gerente de Socios de Tickmill o envíe un correo a support@tickmill.com, y le guiaremos en la configuración.
-¿Ofrecen un programa de bonos para IB? ¿Cómo puedo participar?
-Sí, Tickmill ofrece un Programa de Bonificación para IB diseñado para recompensar a los Corredores Introducedores (IB) por sus esfuerzos de referencia. Para unirte, simplemente regístrate como IB usando este enlace .
-¿Cómo y cuándo se añaden las comisiones de IB a mi cuenta?
-Cada vez que su cliente referido realiza una operación, la comisión se calcula automáticamente y se muestra en su sala de IB.
-Las comisiones de IB se acreditan a su saldo de IB cada fin de semana y están disponibles para retiro en ese momento.
 ¿Cómo puedo desbloquear el botón “Reclamar recompensa”?
 El botón Obtener premio está disponible una vez que se haya completado la verificación de la comisión IB. Este proceso puede tardar hasta 5 días hábiles desde el momento en que la comisión se añada a su billetera.
 ¿Cómo puedo retirar mis comisiones de IB?
@@ -212,6 +202,16 @@ Sin límites en la duración, número o volumen de operaciones.
 Sin restricciones en la diferencia entre los precios de apertura y cierre.
 Sin límite en la cantidad de nuevos clientes que puedes referir.
 Gracias al sistema de seguimiento transparente de Tickmill, puedes monitorear cada cliente y operación que genere comisión para ti, brindándote total visibilidad y control sobre tu desempeño.
+¿Hay costos o tarifas asociados con convertirse en un IB?
+No, convertirse en un IB es completamente gratuito.
+Dicho esto, si decides realizar tus propias actividades promocionales u ofrecer servicios adicionales a tus clientes, esos pueden implicar costos asociados.
+¿Ofrecen un modelo de varios niveles?
+Sí, ofrecemos un modelo de varios niveles. Por favor, contacte a su Gerente de Socios de Tickmill o envíe un correo a support@tickmill.com, y le guiaremos en la configuración.
+¿Ofrecen un programa de bonos para IB? ¿Cómo puedo participar?
+Sí, Tickmill ofrece un Programa de Bonificación para IB diseñado para recompensar a los Corredores Introducedores (IB) por sus esfuerzos de referencia. Para unirte, simplemente regístrate como IB usando este enlace .
+¿Cómo y cuándo se añaden las comisiones de IB a mi cuenta?
+Cada vez que su cliente referido realiza una operación, la comisión se calcula automáticamente y se muestra en su sala de IB.
+Las comisiones de IB se acreditan a su saldo de IB cada fin de semana y están disponibles para retiro en ese momento.
 INSTRUMENTOS DE TRADING
 Forex
 Índices bursátiles

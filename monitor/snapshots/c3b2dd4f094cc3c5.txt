@@ -9,10 +9,10 @@ Turkish - Türkçe
 Malay - Melayu
 Help Center
 General Information
+Welcome to FBS
 How to unsubscribe from newsletters
 How to change the language
 How to contact FBS Support
-Welcome to FBS
 How to protect my account
 See all 6 articles →
 Trader Area
@@ -23,12 +23,12 @@ How do I change my country in FBS – Stocks & Forex Trading app?
 I forgot my Trader Area password
 See all 17 articles →
 Deposits and Withdrawals
+How to deposit via cryptocurrency
 Why was my withdrawal request rejected?
 Why was my withdrawal amount reduced?
 Why was my deposit rejected?
 When will my deposit be accepted?
-What is Quick Access Wallet Verification?
-See all 14 articles →
+See all 15 articles →
 Trading
 Can I use an Expert Advisor (EA)?
 Holiday schedule changes
