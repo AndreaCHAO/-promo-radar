@@ -24,6 +24,7 @@ Inside View
 Opinion
 Podcasts
 Women of the Industry
+Newsletter
 Traders
 Traders Portal
 Education Portal
@@ -64,6 +65,7 @@ Inside View
 Opinion
 Podcasts
 Women of the Industry
+Newsletter
 Traders
 Traders Portal
 Education Portal
@@ -162,16 +164,16 @@ Email address Subscribe
 Sent weekdays at 08:00 UTC. Unsubscribe anytime. Privacy Policy
 Latest edition
 Most Recent
-Saylor and CZ Push Back Against Quantum Fears as Bitcoin Falls Toward $50,000
+Hardware Wallet Implants Likely Trace to One Attacker, Karpelès Says
 December 4, 2026
-Zcash Developers Unveil Bonsai Quantum-Resistant Signature Scheme With Rollout Planned Within Weeks
+Bitcoin Tests $50,000 as ETF Outflows Hit $716 Million and Quantum Fears Deepen
 December 4, 2026
-CFTC Proposes Stricter Marketing and Clearing Rules for Prediction Markets
-December 3, 2026
-IonQ Stock Surges Nearly 18% as NSA Encryption Warning Lifts Quantum Shares
-December 3, 2026
-Dormant Bitcoin Wallets Move $118 Million as Quantum Security Concerns Intensify
-December 3, 2026
+OpenTrade Hires Anchorage Finance Executive as Stablecoin Yield Balances Reach $300 Million
+December 4, 2026
+SGX FX Secures Two European MTF Licences, Adding Venue Operation to BidFX and MaxxTrader
+December 4, 2026
+Sumsub and CipherOwl Target 45 Minutes of Analyst Work per Suspicious Activity Report
+December 4, 2026
 The world’s premier news source for the online trading industry.
 CONTACT US
 +1 (855) 341 7701

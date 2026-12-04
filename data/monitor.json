@@ -1,15 +1,15 @@
 {
  "generated": "2026-12-04",
- "generated_at": "2026-12-03T23:36:52+00:00",
+ "generated_at": "2026-12-04T12:52:49+00:00",
  "ai_enabled": false,
  "summary": {
-  "records": 264,
-  "urls": 420,
-  "changed": 43,
-  "unreachable": 55,
+  "records": 265,
+  "urls": 421,
+  "changed": 44,
+  "unreachable": 57,
   "ended_hint": 3,
-  "new": 1,
-  "discoveries": 115
+  "new": 2,
+  "discoveries": 116
  },
  "records": {
   "ir-litefinance-iran100": {
@@ -19,7 +19,7 @@
     "https://www.litefinance.org/promo/codes/?code=Iran100"
    ],
    "errors": [
-    "访问被拒绝或出错（522）"
+    "无法访问：TimeoutError"
    ],
    "ended_hint": "",
    "added": [
@@ -338,9 +338,11 @@
    "unreachable": [],
    "errors": [],
    "ended_hint": "",
-   "added": [],
+   "added": [
+    "Crypto · Bitcoin Crypto market falls below $2 trillion as bitcoin extends encryption slide 4 December 2026"
+   ],
    "removed": [
-    "Crypto · Bitcoin Bitcoin back above $60,000 as crypto rebounds despite ETF outflows 26 November 2026"
+    "Commodities · Strait of Hormuz US military denies $2.5 million Hormuz ship fee: what it means for oil 28 November 2026"
    ],
    "sources_ok": 2,
    "sources_total": 2
@@ -908,12 +910,8 @@
   "latam-vantage-cpa": {
    "checked": "2026-12-04",
    "changed": "2026-12-03",
-   "unreachable": [
-    "https://partners.vantagemarkets.com/es/cpa-affiliates/"
-   ],
-   "errors": [
-    "访问被拒绝或出错（403）"
-   ],
+   "unreachable": [],
+   "errors": [],
    "ended_hint": "",
    "added": [
     "Forex CPA: programa de afiliados, hasta $1,200 | Vantage"
@@ -921,18 +919,14 @@
    "removed": [
     "Vantage Forex CPA Affiliate Program | Únase a un CPA Affiliate Program de primer nivel"
    ],
-   "sources_ok": 0,
+   "sources_ok": 1,
    "sources_total": 1
   },
   "latam-vantage-ib": {
    "checked": "2026-12-04",
    "changed": "2026-12-03",
-   "unreachable": [
-    "https://partners.vantagemarkets.com/es/ib-introducing-brokers/"
-   ],
-   "errors": [
-    "访问被拒绝或出错（403）"
-   ],
+   "unreachable": [],
+   "errors": [],
    "ended_hint": "",
    "added": [
     "Introducing broker (IB): programa para socios | Vantage"
@@ -940,22 +934,18 @@
    "removed": [
     "Introducing Broker (IB) Program | Broker para la IB partner | Vantage"
    ],
-   "sources_ok": 0,
+   "sources_ok": 1,
    "sources_total": 1
   },
   "latam-vantage-peru-sponsorship": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [
-    "https://latam.vantagemarkets.com/pt/market-analysis/vantage-markets-e-liga1-te-apuesto-se-conectam-por-meio-do-espirito-do-futebol/"
-   ],
-   "errors": [
-    "访问被拒绝或出错（403）"
-   ],
+   "unreachable": [],
+   "errors": [],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 1,
+   "sources_ok": 2,
    "sources_total": 2
   },
   "latam-vt-deposit": {
@@ -997,45 +987,63 @@
   "latam-ultima-cpa": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://partners.ultimamarkets.com/pdf/Ultima_Markets_CPA_Affiliate_Agreement.pdf?v=8"
+   ],
+   "errors": [
+    "访问被拒绝或出错（403）"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 1,
+   "sources_ok": 0,
    "sources_total": 1
   },
   "latam-ultima-deposit-expired": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://www.ultimamarkets.com/pdf/UM_50_credit_bonus_ENG.pdf?v=3"
+   ],
+   "errors": [
+    "访问被拒绝或出错（403）"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 1,
+   "sources_ok": 0,
    "sources_total": 1
   },
   "latam-ultima-champion": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://www.ultimamarkets.com/promotions/champion-journey-nextlevel/",
+    "https://www.ultimamarkets.com/promotions/champion-journey-nextlevel-tnc/"
+   ],
+   "errors": [
+    "访问被拒绝或出错（403）"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 2,
+   "sources_ok": 0,
    "sources_total": 2
   },
   "latam-ultima-brazil-event": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://www.ultimamarkets.com/company-news/",
+    "https://www.ultimamarkets.com/company-news/ultima-markets-hosts-exclusive-networking-gathering-in-brazil/"
+   ],
+   "errors": [
+    "访问被拒绝或出错（403）"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 2,
+   "sources_ok": 0,
    "sources_total": 2
   },
   "latam-pu-deposit": {
@@ -1532,17 +1540,8 @@
   "sea-vantage-cpa": {
    "checked": "2026-12-04",
    "changed": "2026-12-03",
-   "unreachable": [
-    "https://partners.vantagemarkets.com/cpa-affiliates/",
-    "https://partners.vantagemarkets.com/ib-introducing-brokers/",
-    "https://partners.vantagemarkets.com/affiliate-success-stories/cbfx/",
-    "https://partners.vantagemarkets.com/affiliate-success-stories/financial-markets-online/",
-    "https://partners.vantagemarkets.com/pdf/The-Insider%E2%80%99s-Guide-to-CPA-Marketing-in-the-CFD-Industry.pdf",
-    "https://partners.vantagemarkets.com/pdf/Vantage_Partner_Compliance_Guidelines_2024.pdf"
-   ],
-   "errors": [
-    "访问被拒绝或出错（403）"
-   ],
+   "unreachable": [],
+   "errors": [],
    "ended_hint": "",
    "added": [
     "Forex Affiliate Program: Earn up to $1,200 CPA | Vantage"
@@ -1550,7 +1549,7 @@
    "removed": [
     "Vantage Forex CPA Affiliate Program | Partner with a Top Referral Broker"
    ],
-   "sources_ok": 0,
+   "sources_ok": 6,
    "sources_total": 6
   },
   "sea-vantage-expired": {
@@ -1753,7 +1752,7 @@
     "https://www.octafx.com/promotions/forex-ringgit-fixed-rate-terms/"
    ],
    "errors": [
-    "访问被拒绝或出错（403）"
+    "页面不存在（410）"
    ],
    "ended_hint": "",
    "added": [],
@@ -2353,13 +2352,8 @@
   "sea-vantage-switch-bonus": {
    "checked": "2026-12-04",
    "changed": "2026-11-06",
-   "unreachable": [
-    "https://partners.vantagemarkets.com/promotions/switch-bonus/",
-    "https://partners.vantagemarkets.com/promotions/switch-bonus-tnc/"
-   ],
-   "errors": [
-    "访问被拒绝或出错（403）"
-   ],
+   "unreachable": [],
+   "errors": [],
    "ended_hint": "",
    "added": [
     "Vantage Partners: Award-Winning Forex Partner Programs | Vantage"
@@ -2367,7 +2361,7 @@
    "removed": [
     "Switch Bonus Test | Vantage | Vantage"
    ],
-   "sources_ok": 0,
+   "sources_ok": 2,
    "sources_total": 2
   },
   "sea-pu-partner-marketing-support": {
@@ -2675,12 +2669,16 @@
   "xm-partner-ladder": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://invezz.com/news/2026/07/03/xm-launches-new-promotion-for-partners-with-up-to-40000-in-cash-rewards/"
+   ],
+   "errors": [
+    "访问被拒绝或出错（403）"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 1,
+   "sources_ok": 0,
    "sources_total": 1
   },
   "xm-uae-football": {
@@ -2896,12 +2894,21 @@
   },
   "tmgm-12th-comp-2026": {
    "checked": "2026-12-04",
-   "changed": "",
+   "changed": "2026-12-04",
    "unreachable": [],
    "errors": [],
    "ended_hint": "",
-   "added": [],
-   "removed": [],
+   "added": [
+    "每月獎勵",
+    "每月每位獲獎者",
+    "fitCertificateText($el))\">最高盈利率獎 : 2026.11.23-2026.11.29",
+    "fitCertificateText($el))\">最多交易量獎 : 2026.11.23-2026.11.29"
+   ],
+   "removed": [
+    "每週每位獲獎者",
+    "最高盈利率獎 : 2026.11.23-2026.11.29",
+    "最多交易量獎 : 2026.11.23-2026.11.29"
+   ],
    "sources_ok": 2,
    "sources_total": 2
   },
@@ -2919,12 +2926,16 @@
   "ebc-ifx-expo-hk-2026": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://bernama.com/man/news.php?id=2616907"
+   ],
+   "errors": [
+    "无法访问：URLError"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 2,
+   "sources_ok": 1,
    "sources_total": 2
   },
   "ultima-taipei-expo-2025": {
@@ -3032,7 +3043,7 @@
   },
   "vt-traders-fair-th-2026": {
    "checked": "2026-12-04",
-   "changed": "2026-11-20",
+   "changed": "2026-12-04",
    "unreachable": [
     "https://tradersunion.com/news/brokers-news/show/2095896-valetax-diamond-sponsor-at-thailand/"
    ],
@@ -3040,11 +3051,11 @@
     "访问被拒绝或出错（403）"
    ],
    "ended_hint": "",
-   "added": [],
-   "removed": [
-    "Bayar RM50 juta untuk Najib bakal undang kekalahan kedua BN",
-    "Bayar RM50 juta untuk Najib bakal undang kekalahan kedua BN"
+   "added": [
+    "PN mahu layan permohonan dengan cermat, tertib – Ahmad Samsuri",
+    "PN mahu layan permohonan dengan cermat, tertib – Ahmad Samsuri"
    ],
+   "removed": [],
    "sources_ok": 1,
    "sources_total": 2
   },
@@ -3415,6 +3426,17 @@
    "sources_ok": 1,
    "sources_total": 1
   },
+  "auto-ic-markets-ic-255b731c": {
+   "checked": "2026-12-04",
+   "changed": "",
+   "unreachable": [],
+   "errors": [],
+   "ended_hint": "",
+   "added": [],
+   "removed": [],
+   "sources_ok": 1,
+   "sources_total": 1
+  },
   "evt-fmls-2026": {
    "checked": "2026-12-04",
    "changed": "",
@@ -3451,25 +3473,33 @@
   "evt-ifx-asia-2026": {
    "checked": "2026-12-04",
    "changed": "",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://bernama.com/man/news.php?id=2616907"
+   ],
+   "errors": [
+    "无法访问：URLError"
+   ],
    "ended_hint": "",
    "added": [],
    "removed": [],
-   "sources_ok": 2,
+   "sources_ok": 1,
    "sources_total": 2
   },
   "evt-forex-expo-dubai-2026": {
    "checked": "2026-12-04",
    "changed": "2026-12-04",
-   "unreachable": [],
-   "errors": [],
+   "unreachable": [
+    "https://www.khaleejtimes.com/kt-network/200-brands-100-speakers-confirmed-for-forex-expo-dubai-2026"
+   ],
+   "errors": [
+    "访问被拒绝或出错（502）"
+   ],
    "ended_hint": "",
    "added": [
     "UAE withdraws from Sudan Quad with immediate effect"
    ],
    "removed": [],
-   "sources_ok": 1,
+   "sources_ok": 0,
    "sources_total": 1
   },
   "evt-money-expo-colombia-2026": {
@@ -3485,15 +3515,15 @@
   },
   "evt-traders-fair-th-2026": {
    "checked": "2026-12-04",
-   "changed": "2026-11-20",
+   "changed": "2026-12-04",
    "unreachable": [],
    "errors": [],
    "ended_hint": "",
-   "added": [],
-   "removed": [
-    "Bayar RM50 juta untuk Najib bakal undang kekalahan kedua BN",
-    "Bayar RM50 juta untuk Najib bakal undang kekalahan kedua BN"
+   "added": [
+    "PN mahu layan permohonan dengan cermat, tertib – Ahmad Samsuri",
+    "PN mahu layan permohonan dengan cermat, tertib – Ahmad Samsuri"
    ],
+   "removed": [],
    "sources_ok": 2,
    "sources_total": 2
   },
@@ -3717,22 +3747,18 @@
   "https://bernama.com/man/news.php?id=2616907": {
    "url": "https://bernama.com/man/news.php?id=2616907",
    "checked": "2026-12-04",
-   "http": 200,
+   "error": "无法访问：URLError",
    "hash": "00e7eb54abafe218dde948a291045fd046b43ebf",
    "sig": "39a6248550f6af73500520393352bbdbf9f01788",
-   "final_url": "",
-   "changed": "",
    "minor": "2026-12-04",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://businessfocus.io/article/361579/": {
    "url": "https://businessfocus.io/article/361579/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "af8c4c441ddc782bbe9f86ba6d97f34a7f85a820",
-   "sig": "112f7ef761c099169a6824e42ebec23680c1a474",
+   "hash": "c0e373946fce7f5ff858a91612d8169ebc98f34d",
+   "sig": "ec5b6a986e84f90bb776161db6b0cd60561d157f",
    "final_url": "https://businessfocus.io/article/361579/atfx%E4%B8%96%E7%95%8C%E4%BA%A4%E6%98%93%E5%A4%A7%E8%B3%BD%E6%9D%AF%E6%8C%81%E7%BA%8C%E5%8D%87%E6%BA%AB-%E5%85%A8%E7%90%83%E4%BA%A4%E6%98%93%E8%80%85%E8%A7%92%E9%80%9021%E8%90%AC%E7%BE%8E%E5%85%83%E7%8D%8E%E9%87%91",
    "changed": "",
    "minor": "2026-12-04",
@@ -3806,11 +3832,22 @@
    "url": "https://competition.tmgmcompete.com/zh-Hans",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "f8678329c4fa7635ec5f4e3068bb7a558f7539a9",
-   "sig": "d5326e96e676ab98efce9043a666eb0394cecc95",
+   "hash": "21b24df0ba637eb05d4fe48b63c63b14c1d1c6fa",
+   "sig": "4a284ddda37327eb2e77722194eb3153b53b16d9",
    "final_url": "",
-   "changed": "",
+   "changed": "2026-12-04",
    "minor": "2026-12-04",
+   "added": [
+    "每月奖励",
+    "每月每位获奖者",
+    "fitCertificateText($el))\">最高盈利率奖 : 2026.11.23-2026.11.29",
+    "fitCertificateText($el))\">最多交易量奖 : 2026.11.23-2026.11.29"
+   ],
+   "removed": [
+    "每周每位获奖者",
+    "最高盈利率奖 : 2026.11.23-2026.11.29",
+    "最多交易量奖 : 2026.11.23-2026.11.29"
+   ],
    "ended_hint": "",
    "error": "",
    "last_ok": "2026-12-04"
@@ -3819,11 +3856,22 @@
    "url": "https://competition.tmgmcompete.com/zh-Hant",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "6ccc60989e64440d2c2fd4108e8e788972bf410f",
-   "sig": "a7571e1252875f53c952da0e6c94baed838aef6c",
+   "hash": "9752d8f0fd95c3e10b5731b06442e0fed7ed38ab",
+   "sig": "107441691f880a6a0fa95d23b94dd50be9e3bb76",
    "final_url": "",
-   "changed": "",
+   "changed": "2026-12-04",
    "minor": "2026-12-04",
+   "added": [
+    "每月獎勵",
+    "每月每位獲獎者",
+    "fitCertificateText($el))\">最高盈利率獎 : 2026.11.23-2026.11.29",
+    "fitCertificateText($el))\">最多交易量獎 : 2026.11.23-2026.11.29"
+   ],
+   "removed": [
+    "每週每位獲獎者",
+    "最高盈利率獎 : 2026.11.23-2026.11.29",
+    "最多交易量獎 : 2026.11.23-2026.11.29"
+   ],
    "ended_hint": "",
    "error": "",
    "last_ok": "2026-12-04"
@@ -3872,8 +3920,8 @@
    "url": "https://en.prnasia.com/releases/apac/atfx-ignites-football-passion-and-trading-ambition-with-road-to-goals-promotions-521036.shtml",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "0ef101e7d6e827f5fe3316191b12788abfee08b8",
-   "sig": "81de5a8584c39a12d52790c594318565569b195c",
+   "hash": "2cb2c7d3e4c32accc222c1f467e29931af155a4e",
+   "sig": "fed635f96379bb402775c378c54010e34e2c9efa",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -4075,8 +4123,8 @@
    "url": "https://fbs.com/helpcenter/ib_program/what-is-ib-grade",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "53d2310c9666883903f1fec0db294654c39338f5",
-   "sig": "6a82ab92d4150b3cfb7d5704cafea01da9035994",
+   "hash": "ec0d2ab360621b4e9fb2a51bb2c4dc8b989fc8a8",
+   "sig": "043a6ed74deebc0403cbd6f548dcc94ae21f809f",
    "final_url": "https://fbs.helpcenter.io/",
    "changed": "",
    "minor": "2026-12-04",
@@ -4088,8 +4136,8 @@
    "url": "https://fbs.com/helpcenter/ib_program/what-is-rebate",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "53d2310c9666883903f1fec0db294654c39338f5",
-   "sig": "6a82ab92d4150b3cfb7d5704cafea01da9035994",
+   "hash": "ec0d2ab360621b4e9fb2a51bb2c4dc8b989fc8a8",
+   "sig": "043a6ed74deebc0403cbd6f548dcc94ae21f809f",
    "final_url": "https://fbs.helpcenter.io/",
    "changed": "",
    "minor": "2026-12-04",
@@ -4183,8 +4231,8 @@
    "url": "https://fbs.com/th/hc/What-is-IB-Grade",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "53d2310c9666883903f1fec0db294654c39338f5",
-   "sig": "6a82ab92d4150b3cfb7d5704cafea01da9035994",
+   "hash": "ec0d2ab360621b4e9fb2a51bb2c4dc8b989fc8a8",
+   "sig": "043a6ed74deebc0403cbd6f548dcc94ae21f809f",
    "final_url": "https://fbs.helpcenter.io/",
    "changed": "",
    "minor": "2026-12-04",
@@ -4196,8 +4244,8 @@
    "url": "https://financefeeds.com/startrader-expands-star-copy-with-new-promoter-features-in-2-0-update/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "dd486f677c1aca4d5dd08753a431db82d7fd399f",
-   "sig": "8b1fd4d6360170fd3d0dd11a686bbd6cc97ac9ae",
+   "hash": "0c54691006592110817ea6481905c8b82046fc7f",
+   "sig": "dfbba0661bdb5750fae107d355ef32d1497e8826",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -4432,8 +4480,8 @@
    "url": "https://investinglive.com/forex/ifx-expo-asia-2026-begins-tomorrow-as-the-global-trading-industry-gathers-in-hong-kong/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "07d26262f5019850f9d89cf0a295f40cb93bfcad",
-   "sig": "8618441fb3f75ab380bf608cea4ae902104ef6f4",
+   "hash": "173954a4c56d840c0ea090db64fd9645b78c4854",
+   "sig": "0061c5a3572ceb862b00bb6a80d8ab763d35416f",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -4445,8 +4493,8 @@
    "url": "https://investinglive.com/news/ic-markets-showcases-global-presence-at-ifx-expo-dubai-2026-20260210",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "2c5755a81891506d6cfeebd9fb2f859649083473",
-   "sig": "783f161fb5a5abf81a60afe5ffb941341804b6aa",
+   "hash": "742c6a3e02c5c61007e571d9247799511e0a2ad0",
+   "sig": "1476d3e4cb84c0799926c1884293a3e188fc370b",
    "final_url": "https://investinglive.com/news/ic-markets-showcases-global-presence-at-ifx-expo-dubai-2026-20260210/",
    "changed": "",
    "minor": "2026-12-04",
@@ -4502,14 +4550,11 @@
   "https://invezz.com/news/2026/07/03/xm-launches-new-promotion-for-partners-with-up-to-40000-in-cash-rewards/": {
    "url": "https://invezz.com/news/2026/07/03/xm-launches-new-promotion-for-partners-with-up-to-40000-in-cash-rewards/",
    "checked": "2026-12-04",
-   "http": 200,
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
    "hash": "c637cf789fc052679317f3bcee17f199301ca657",
    "sig": "3922fcd6363015dfb068109cf551d05c39c5858b",
-   "final_url": "",
-   "changed": "",
    "minor": "2026-12-03",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://iuxaffiliates.com/en/": {
@@ -4617,12 +4662,15 @@
   "https://latam.vantagemarkets.com/pt/market-analysis/vantage-markets-e-liga1-te-apuesto-se-conectam-por-meio-do-espirito-do-futebol/": {
    "url": "https://latam.vantagemarkets.com/pt/market-analysis/vantage-markets-e-liga1-te-apuesto-se-conectam-por-meio-do-espirito-do-futebol/",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "771276a4d68ad97038d405ec3abff4c3ce2ab517",
-   "sig": "367385629dc1ec5c6bf2fc44fafe4881a90f1381",
-   "minor": "2026-12-03",
-   "last_ok": "2026-12-03"
+   "http": 200,
+   "hash": "b3bc64f3156185031fdc1c246699a64ae84fbcf8",
+   "sig": "f53890ed25d413dc5dac470769df9ee3e14fe1ea",
+   "final_url": "",
+   "changed": "",
+   "minor": "2026-12-04",
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
   },
   "https://liga1.pe/vantage-markets-fortalece-su-presencia-en-peru-de-la-mano-de-la-liga1-te-apuesto/": {
    "url": "https://liga1.pe/vantage-markets-fortalece-su-presencia-en-peru-de-la-mano-de-la-liga1-te-apuesto/",
@@ -4647,8 +4695,8 @@
    "url": "https://macaubusiness.com/bybit-tradfi-trading-tools-arena-new-100000-usdt-prize-pool-amidst-earnings-season-16/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "1effa0b66e58367b91e00e18b3fc99c3413e9726",
-   "sig": "244721d1ee96d80300fb494c72856783050577a0",
+   "hash": "54938c7ad3df3201de79f4b18721ab7c52f0a991",
+   "sig": "bafdbe5d2d538e55d54594d8f66553eb67b5ef7f",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -4660,8 +4708,8 @@
    "url": "https://macaubusiness.com/elevate-your-strategy-global-trading-competition-launch-with-major-cash-prizes/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "f8aff98cc38522d9d9221f60601cfa0d58459445",
-   "sig": "74178f3b8fbb040587ea9ec5a94d43bb995c96f5",
+   "hash": "7387e4bcbea0f37ced7ae352b66591c52cf43203",
+   "sig": "83429389e482d03a5b5e96a210df85bf8f4cfa57",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -5368,6 +5416,19 @@
    "error": "",
    "last_ok": "2026-12-04"
   },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVJRQ2RwamwyRFpuODV3cnBCM0hGOWFwclZFamh2Qzd6N2pUYXpVSG1vdWZGQTFGYnFNcG1TYmxhTjdMSVUwdEI2LUxUUDBUNEd3MzFKdU9ZdUxCcmpkWUZkYXZUb05DbzhPV1JQcmh5M0pFd0xnZk15Umt6RW1DaFlWeDRjMUQ3WUxHc294YmlQN3pTelNaN0RIc3NGZy02UVo2Tw?oc=5": {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVJRQ2RwamwyRFpuODV3cnBCM0hGOWFwclZFamh2Qzd6N2pUYXpVSG1vdWZGQTFGYnFNcG1TYmxhTjdMSVUwdEI2LUxUUDBUNEd3MzFKdU9ZdUxCcmpkWUZkYXZUb05DbzhPV1JQcmh5M0pFd0xnZk15Umt6RW1DaFlWeDRjMUQ3WUxHc294YmlQN3pTelNaN0RIc3NGZy02UVo2Tw?oc=5",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "cfd024695de99a2148fddabe89a6b70993f3a9ce",
+   "sig": "e95f6e71baf7970a277d2118c7d1aee81cc4ab26",
+   "final_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVJRQ2RwamwyRFpuODV3cnBCM0hGOWFwclZFamh2Qzd6N2pUYXpVSG1vdWZGQTFGYnFNcG1TYmxhTjdMSVUwdEI2LUxUUDBUNEd3MzFKdU9ZdUxCcmpkWUZkYXZUb05DbzhPV1JQcmh5M0pFd0xnZk15Umt6RW1DaFlWeDRjMUQ3WUxHc294YmlQN3pTelNaN0RIc3NGZy02UVo2Tw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "changed": "",
+   "minor": "",
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxtSUp2dzhQclJsX2F4cHhTdlZUaC1DdlNzZG9JeHVmY1JYQlZiQURKQkwySWhkekhRYVQ0ellpX2hYX0h3Y3dyZWVkVEt4M1FhYWxqekE5QWtNNXdBUDhtYVJYLUg3cWdpUEpkOGtPVi0ycHlmSWp6RmJXNnVpX2Z4X1NERXpzbnE5dUkxajJ2RUtRc0p1MlVRYjdFUGYwRWExMXdaZw?oc=5": {
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWxtSUp2dzhQclJsX2F4cHhTdlZUaC1DdlNzZG9JeHVmY1JYQlZiQURKQkwySWhkekhRYVQ0ellpX2hYX0h3Y3dyZWVkVEt4M1FhYWxqekE5QWtNNXdBUDhtYVJYLUg3cWdpUEpkOGtPVi0ycHlmSWp6RmJXNnVpX2Z4X1NERXpzbnE5dUkxajJ2RUtRc0p1MlVRYjdFUGYwRWExMXdaZw?oc=5",
    "checked": "2026-12-04",
@@ -5450,8 +5511,8 @@
    "url": "https://news.sina.cn/sx/2026-08-25/detail-inipprnk9640748.d.html",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "0d599239d5d5baaf1cc2323b3b6e23770d17ff33",
-   "sig": "1fa6c903001cc1f5f99e181ddc711122b54031bb",
+   "hash": "9ec909e7609b01c18a921fab6b827cdaef77c87b",
+   "sig": "dfd8338ad773e7eeabbe732bfc1650842817e621",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -5461,6 +5522,126 @@
   },
   "https://partners.ultimamarkets.com/pdf/Ultima_Markets_CPA_Affiliate_Agreement.pdf?v=8": {
    "url": "https://partners.ultimamarkets.com/pdf/Ultima_Markets_CPA_Affiliate_Agreement.pdf?v=8",
+   "checked": "2026-12-04",
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
+   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/affiliate-success-stories/cbfx/": {
+   "url": "https://partners.vantagemarkets.com/affiliate-success-stories/cbfx/",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "ebdda2bfd85463b6bc1df76cc374f2d6409ed80a",
+   "sig": "aa44fc4224aae8d42f8d1bf824e2b66e686bcdc3",
+   "final_url": "",
+   "changed": "2026-12-03",
+   "minor": "2026-11-14",
+   "added": [
+    "CBFX Affiliate Story: Demo Trading Contest | Vantage"
+   ],
+   "removed": [
+    "CBFX's Story: How Demo Trading Contest Boosted Their Affiliate Success | Vantage Partner"
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/affiliate-success-stories/financial-markets-online/": {
+   "url": "https://partners.vantagemarkets.com/affiliate-success-stories/financial-markets-online/",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "744217d54972e98fb45510ab6a372af378804c69",
+   "sig": "91c530711e70375270181c2128a9c1e5d1c7834d",
+   "final_url": "",
+   "changed": "2026-12-03",
+   "minor": "2026-11-14",
+   "removed": [
+    "How Financial Markets Online Achieved Success Through Our Event Partnership | Vantage Partner"
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/cpa-affiliates/": {
+   "url": "https://partners.vantagemarkets.com/cpa-affiliates/",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "a180f55acd0c1a6d3dabde6fc6297402e0e9ead2",
+   "sig": "52dc0e8b33eb2673aa6ef5cfed882c5169bcf733",
+   "final_url": "",
+   "changed": "2026-12-03",
+   "minor": "2026-11-14",
+   "added": [
+    "Forex Affiliate Program: Earn up to $1,200 CPA | Vantage"
+   ],
+   "removed": [
+    "Vantage Forex CPA Affiliate Program | Partner with a Top Referral Broker"
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/es/cpa-affiliates/": {
+   "url": "https://partners.vantagemarkets.com/es/cpa-affiliates/",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "733c1e770a36b830c4763f59df10867df3da78d7",
+   "sig": "98389f5a514548abe70813b3399283e7afe84075",
+   "final_url": "",
+   "changed": "2026-12-03",
+   "minor": "2026-11-14",
+   "added": [
+    "Forex CPA: programa de afiliados, hasta $1,200 | Vantage"
+   ],
+   "removed": [
+    "Vantage Forex CPA Affiliate Program | Únase a un CPA Affiliate Program de primer nivel"
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/es/ib-introducing-brokers/": {
+   "url": "https://partners.vantagemarkets.com/es/ib-introducing-brokers/",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "a171e370b7f2c8958790869f41d02a28002e220b",
+   "sig": "f6c28610ef6296b31d3af3060a8b55f580d21b03",
+   "final_url": "",
+   "changed": "2026-12-03",
+   "minor": "2026-11-14",
+   "added": [
+    "Introducing broker (IB): programa para socios | Vantage"
+   ],
+   "removed": [
+    "Introducing Broker (IB) Program | Broker para la IB partner | Vantage"
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/ib-introducing-brokers/": {
+   "url": "https://partners.vantagemarkets.com/ib-introducing-brokers/",
+   "checked": "2026-12-04",
+   "http": 200,
+   "hash": "0f03cc2b544fa84875f0641b9eb9375bf6270661",
+   "sig": "910f3ba1a3476b74efb4bc0c0f10df99ed08e8ce",
+   "final_url": "",
+   "changed": "2026-12-03",
+   "minor": "2026-11-14",
+   "added": [
+    "Introducing Broker (IB) Program: Earn Rebates | Vantage"
+   ],
+   "removed": [
+    "Introducing Broker (IB) Program | Broker for IB Partnership | Vantage"
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
+  },
+  "https://partners.vantagemarkets.com/pdf/The-Insider%E2%80%99s-Guide-to-CPA-Marketing-in-the-CFD-Industry.pdf": {
+   "url": "https://partners.vantagemarkets.com/pdf/The-Insider%E2%80%99s-Guide-to-CPA-Marketing-in-the-CFD-Industry.pdf",
    "checked": "2026-12-04",
    "http": 200,
    "kind": "pdf",
@@ -5473,154 +5654,57 @@
    "error": "",
    "last_ok": "2026-12-04"
   },
-  "https://partners.vantagemarkets.com/affiliate-success-stories/cbfx/": {
-   "url": "https://partners.vantagemarkets.com/affiliate-success-stories/cbfx/",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "ebdda2bfd85463b6bc1df76cc374f2d6409ed80a",
-   "sig": "aa44fc4224aae8d42f8d1bf824e2b66e686bcdc3",
-   "changed": "2026-12-03",
-   "minor": "2026-11-14",
-   "last_ok": "2026-12-03",
-   "added": [
-    "CBFX Affiliate Story: Demo Trading Contest | Vantage"
-   ],
-   "removed": [
-    "CBFX's Story: How Demo Trading Contest Boosted Their Affiliate Success | Vantage Partner"
-   ]
-  },
-  "https://partners.vantagemarkets.com/affiliate-success-stories/financial-markets-online/": {
-   "url": "https://partners.vantagemarkets.com/affiliate-success-stories/financial-markets-online/",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "744217d54972e98fb45510ab6a372af378804c69",
-   "sig": "91c530711e70375270181c2128a9c1e5d1c7834d",
-   "changed": "2026-12-03",
-   "minor": "2026-11-14",
-   "last_ok": "2026-12-03",
-   "removed": [
-    "How Financial Markets Online Achieved Success Through Our Event Partnership | Vantage Partner"
-   ]
-  },
-  "https://partners.vantagemarkets.com/cpa-affiliates/": {
-   "url": "https://partners.vantagemarkets.com/cpa-affiliates/",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "a180f55acd0c1a6d3dabde6fc6297402e0e9ead2",
-   "sig": "52dc0e8b33eb2673aa6ef5cfed882c5169bcf733",
-   "changed": "2026-12-03",
-   "minor": "2026-11-14",
-   "last_ok": "2026-12-03",
-   "added": [
-    "Forex Affiliate Program: Earn up to $1,200 CPA | Vantage"
-   ],
-   "removed": [
-    "Vantage Forex CPA Affiliate Program | Partner with a Top Referral Broker"
-   ]
-  },
-  "https://partners.vantagemarkets.com/es/cpa-affiliates/": {
-   "url": "https://partners.vantagemarkets.com/es/cpa-affiliates/",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "733c1e770a36b830c4763f59df10867df3da78d7",
-   "sig": "98389f5a514548abe70813b3399283e7afe84075",
-   "changed": "2026-12-03",
-   "minor": "2026-11-14",
-   "last_ok": "2026-12-03",
-   "added": [
-    "Forex CPA: programa de afiliados, hasta $1,200 | Vantage"
-   ],
-   "removed": [
-    "Vantage Forex CPA Affiliate Program | Únase a un CPA Affiliate Program de primer nivel"
-   ]
-  },
-  "https://partners.vantagemarkets.com/es/ib-introducing-brokers/": {
-   "url": "https://partners.vantagemarkets.com/es/ib-introducing-brokers/",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "a171e370b7f2c8958790869f41d02a28002e220b",
-   "sig": "f6c28610ef6296b31d3af3060a8b55f580d21b03",
-   "changed": "2026-12-03",
-   "minor": "2026-11-14",
-   "last_ok": "2026-12-03",
-   "added": [
-    "Introducing broker (IB): programa para socios | Vantage"
-   ],
-   "removed": [
-    "Introducing Broker (IB) Program | Broker para la IB partner | Vantage"
-   ]
-  },
-  "https://partners.vantagemarkets.com/ib-introducing-brokers/": {
-   "url": "https://partners.vantagemarkets.com/ib-introducing-brokers/",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "0f03cc2b544fa84875f0641b9eb9375bf6270661",
-   "sig": "910f3ba1a3476b74efb4bc0c0f10df99ed08e8ce",
-   "changed": "2026-12-03",
-   "minor": "2026-11-14",
-   "last_ok": "2026-12-03",
-   "added": [
-    "Introducing Broker (IB) Program: Earn Rebates | Vantage"
-   ],
-   "removed": [
-    "Introducing Broker (IB) Program | Broker for IB Partnership | Vantage"
-   ]
-  },
-  "https://partners.vantagemarkets.com/pdf/The-Insider%E2%80%99s-Guide-to-CPA-Marketing-in-the-CFD-Industry.pdf": {
-   "url": "https://partners.vantagemarkets.com/pdf/The-Insider%E2%80%99s-Guide-to-CPA-Marketing-in-the-CFD-Industry.pdf",
-   "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
-   "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "last_ok": "2026-12-03"
-  },
   "https://partners.vantagemarkets.com/pdf/Vantage_Partner_Compliance_Guidelines_2024.pdf": {
    "url": "https://partners.vantagemarkets.com/pdf/Vantage_Partner_Compliance_Guidelines_2024.pdf",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
+   "http": 200,
+   "kind": "pdf",
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "last_ok": "2026-12-03"
+   "final_url": "",
+   "changed": "",
+   "minor": "",
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
   },
   "https://partners.vantagemarkets.com/promotions/switch-bonus-tnc/": {
    "url": "https://partners.vantagemarkets.com/promotions/switch-bonus-tnc/",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
+   "http": 200,
    "hash": "f14d34aaed2038584a250a60aa1f409b8dc16cc9",
    "sig": "591317202d0e03db9eaadc51b528cd21b22ccf98",
+   "final_url": "",
    "changed": "2026-10-31",
-   "last_ok": "2026-12-03",
+   "minor": "",
    "added": [
     "This Promotion is available from 16 June 2025, and the opt-in window will close on 31 October 2026."
    ],
    "removed": [
     "This Promotion is available from 16 June 2025 and will be active until further notice."
-   ]
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
   },
   "https://partners.vantagemarkets.com/promotions/switch-bonus/": {
    "url": "https://partners.vantagemarkets.com/promotions/switch-bonus/",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）",
+   "http": 200,
    "hash": "e4a573a2eb2f2af9888e4a4b2dda461e16424bd3",
    "sig": "09e38d0d83322467f91984f2ef1ac45cc3955531",
+   "final_url": "https://partners.vantagemarkets.com/",
    "changed": "2026-11-06",
-   "last_ok": "2026-12-03",
+   "minor": "",
    "added": [
     "Vantage Partners: Award-Winning Forex Partner Programs | Vantage"
    ],
    "removed": [
     "Switch Bonus Test | Vantage | Vantage"
-   ]
+   ],
+   "ended_hint": "",
+   "error": "",
+   "last_ok": "2026-12-04"
   },
   "https://partners.xm.com/": {
    "url": "https://partners.xm.com/",
@@ -5891,14 +5975,16 @@
    "url": "https://tnfx.co/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "03b0e2945f2edd266825b2afe928ebd75cc28b68",
-   "sig": "9981750a7922b613d822614e35017a7c17bee3b1",
+   "hash": "0a1fe55470a46a8be4fe226de3072ad2e9e5ffd4",
+   "sig": "2d6f646568fdf743525cf22fc0488361018510ed",
    "final_url": "",
    "changed": "2026-12-04",
    "minor": "2026-12-03",
-   "added": [],
    "removed": [
-    "Crypto · Bitcoin Bitcoin back above $60,000 as crypto rebounds despite ETF outflows 26 November 2026"
+    "Commodities · Strait of Hormuz US military denies $2.5 million Hormuz ship fee: what it means for oil 28 November 2026"
+   ],
+   "added": [
+    "Crypto · Bitcoin Crypto market falls below $2 trillion as bitcoin extends encryption slide 4 December 2026"
    ],
    "ended_hint": "",
    "error": "",
@@ -6011,8 +6097,8 @@
    "url": "https://tradeinformer.com/broker-news/traders-can-unlock-up-to-52500-in-bonuses-with-xm",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "0f3352923d0e0436b82e07b15ac384c1fc667dc8",
-   "sig": "ca5fb0357b654315304126c876194ddacbe9541c",
+   "hash": "876868db4944d8689e38a920424a8127e940d8e2",
+   "sig": "d61a075ee63931f0ec316a4d261ac2ce54c0edb6",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -6395,11 +6481,11 @@
    "url": "https://www.atfx.com/en/about-us/company-news/atfx-officially-partners-with-argentine-football-association-as-regional-sponsor",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "008305a962436d5b4e7c9ffd1ad95fa66b6d2d25",
-   "sig": "658c5dedeaf0385b001eaa8ec5f826e6f63b2803",
+   "hash": "6956b5766bf3fc609553202457d87c9686652b41",
+   "sig": "73f272350fba0d623fa6c2775bfe29143b2a5947",
    "final_url": "",
    "changed": "",
-   "minor": "2026-12-01",
+   "minor": "2026-12-04",
    "ended_hint": "",
    "error": "",
    "last_ok": "2026-12-04"
@@ -6434,8 +6520,8 @@
    "url": "https://www.atfx.com/zh-hant/about-us/company-news/atfx-launches-world-trading-cup-bringing-regional-trading-competitions-to-a-global-stage",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "48a1337dead389113e690715750a039b53b8390f",
-   "sig": "7c76454d98017f7dd9bbbe3a6554120b71264f06",
+   "hash": "2c1deabe08cbc5d12b299aa683e6f239863afded",
+   "sig": "fce7df85397c46387d2d53af63d614193260a4ce",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -6543,8 +6629,8 @@
    "url": "https://www.businesstoday.com.tw/article/category/183008/post/202611060041/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "6742bb056e345c2238d5a20b3448c2cbdd0569f0",
-   "sig": "13511ecbc1304de7bfe6237cd75017cc33baf8a3",
+   "hash": "8789583d85886656eace07a89c11b7ccaf281106",
+   "sig": "6f2238236d5c4d2908c994d5c483d42065823827",
    "final_url": "https://www.businesstoday.com.tw/article/category/183027/post/202611060041/",
    "changed": "",
    "minor": "2026-12-04",
@@ -6954,11 +7040,11 @@
    "url": "https://www.financemagnates.com/executives/interview/cmc-funded-and-match-trader-on-the-1-million-account-behind-its-prop-challenges/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "3bd15a0cecbc29263bca68a730082d8bd97a4c5a",
-   "sig": "5dbaa5842f0a768e0c45dd24027f4a0ee72ec64d",
+   "hash": "e1890e81f4685f2fb78250ec7269aa2ff401242d",
+   "sig": "5def173d9f2d5ae8bd06d64767b5a06162335ad2",
    "final_url": "",
    "changed": "",
-   "minor": "",
+   "minor": "2026-12-04",
    "ended_hint": "",
    "error": "",
    "last_ok": "2026-12-04"
@@ -6967,8 +7053,8 @@
    "url": "https://www.financemagnates.com/fm-events/finance-magnates-summit-london-2026-the-industry-comes-together-on-24-november/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "09b269a3617bc1411f90416ad27416fc9c7f008f",
-   "sig": "5512a2a60fd9316040fdac2b03c70fa754d57703",
+   "hash": "bd3cb847ae182704a768672f1e82bc2a8651b331",
+   "sig": "3898bb672e97fb92cb1e7dadcac2d39d4b0e9c72",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -6980,8 +7066,8 @@
    "url": "https://www.financemagnates.com/forex/brokers/cmc-markets-signs-anthony-joshua-as-ambassador-before-his-fight-with-tyson-fury/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "98e1fa38ca4c8fc8857c16d8adce417f20790d35",
-   "sig": "e20657ce87fd1df3fc8560de22fb5a800740b2ad",
+   "hash": "308f28fd99959bc13ad78d3df573cd2006e9753d",
+   "sig": "edeae6dec60901d429c681ce878db61c19db1c5f",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -6993,8 +7079,8 @@
    "url": "https://www.financemagnates.com/forex/formula-1s-830-million-fans-draw-forex-and-cfd-brokers-to-global-sponsorships/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "ea78392c4446c95fbdf5ea259443c830109398ea",
-   "sig": "4db57762bf21bc91dc9ac905a7e5ef4f931a5703",
+   "hash": "527cd51215239f3beede7ed37a8af587aa1a4fc5",
+   "sig": "9ee9ea0bff7de4178f1c3ce944e67f65bafb1527",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -7006,8 +7092,8 @@
    "url": "https://www.financemagnates.com/forex/hfm-teams-up-with-arsenal-but-f1-beckons-other-brokers/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "4344211ad6de5d26a2c7cad4161e4a118c33483e",
-   "sig": "1dd8253559c7809194f88f5fb7bee13ee40a76fe",
+   "hash": "3d87f4999ad247a18ef83b90c37ecf8b5dcc6235",
+   "sig": "0a049fc51a8a0cb4de557fc1f84cda4ddd373fb9",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -7019,8 +7105,8 @@
    "url": "https://www.financemagnates.com/thought-leadership/how-exness-traded-up-the-corporate-ladder-for-mount-kilimanjaro/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "7a5182cb8106a70dc4ed5b56e6340dd2efef56e8",
-   "sig": "8a120ccd02daf0860c366f1d19820f406a9b9b9e",
+   "hash": "b2c6fc63376072d33e2cbdcf7ff0d3d14518e993",
+   "sig": "80bb6cebe260f86c66ecb2607d0f8aec85883421",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -7032,8 +7118,8 @@
    "url": "https://www.financemagnates.com/thought-leadership/meet-the-fxpro-team-at-the-trading-festival-in-mexico-city/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "6adfce0210a7c0bda24f465a3d9f1243f6a13c99",
-   "sig": "cc05a63dbf63d32807a73f8c00576b131c13a694",
+   "hash": "7b52630e5fa9043bb624dd0f72f2b2dbe840967b",
+   "sig": "f4eb045d109fff109748446d760e446252d2327d",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -7045,8 +7131,8 @@
    "url": "https://www.financemagnates.com/thought-leadership/tmgm-and-chelsea-football-club-extend-partnership-into-fourth-year-expanding-into-the-middle-east/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "4e9dd9326883d04db26ff0b59c406bffd2640be8",
-   "sig": "4ffb6ec3d910d0c130f1ad84985c43275a3449b4",
+   "hash": "05f448d2c98d79ae04fa1dce1d52569dec463df9",
+   "sig": "2726aafea46637f20b5196d7513e39a780c2b528",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -7058,8 +7144,8 @@
    "url": "https://www.financemagnates.com/thought-leadership/tmgm-launches-11th-global-trading-competition-with-record-usd-671500-prize-pool",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "2bd6feefecb3e1a0e9a10505eff7fc896f070957",
-   "sig": "d225a4f2275458726320f45c045685282b2fef0d",
+   "hash": "637a91f83c3f3b0ef2518c46f54497c1105e0906",
+   "sig": "59219e02a07bb8fbf44ac11bc20ab0eb9235ef16",
    "final_url": "https://www.financemagnates.com/thought-leadership/tmgm-launches-11th-global-trading-competition-with-record-usd-671500-prize-pool/",
    "changed": "",
    "minor": "2026-12-04",
@@ -7365,19 +7451,16 @@
   "https://www.khaleejtimes.com/kt-network/200-brands-100-speakers-confirmed-for-forex-expo-dubai-2026": {
    "url": "https://www.khaleejtimes.com/kt-network/200-brands-100-speakers-confirmed-for-forex-expo-dubai-2026",
    "checked": "2026-12-04",
-   "http": 200,
+   "http": 502,
+   "error": "访问被拒绝或出错（502）",
    "hash": "d82c0421c4962e0e14d17eca42c3956273340a80",
    "sig": "7e2e1681cca57b74cd03cc7ea6c3dfaa88c63ab1",
-   "final_url": "",
    "changed": "2026-12-04",
    "minor": "2026-12-03",
-   "removed": [],
+   "last_ok": "2026-12-04",
    "added": [
     "UAE withdraws from Sudan Quad with immediate effect"
-   ],
-   "ended_hint": "",
-   "error": "",
-   "last_ok": "2026-12-04"
+   ]
   },
   "https://www.litefinance.org/contests/partners/successful-partner/": {
    "url": "https://www.litefinance.org/contests/partners/successful-partner/",
@@ -7401,8 +7484,7 @@
   "https://www.litefinance.org/partners/programs/revenue-share/": {
    "url": "https://www.litefinance.org/partners/programs/revenue-share/",
    "checked": "2026-12-04",
-   "http": 522,
-   "error": "访问被拒绝或出错（522）",
+   "error": "无法访问：TimeoutError",
    "hash": "2ad0f4b28ae6ffa910bcb10e88faf7e5f2358461",
    "sig": "94a435d2ac633ad3be62e0e87d3ad0c974626ffb",
    "minor": "2026-12-01",
@@ -7411,8 +7493,7 @@
   "https://www.litefinance.org/promo/codes/?code=Iran100": {
    "url": "https://www.litefinance.org/promo/codes/?code=Iran100",
    "checked": "2026-12-04",
-   "http": 522,
-   "error": "访问被拒绝或出错（522）",
+   "error": "无法访问：TimeoutError",
    "hash": "9b7408635798b2905dbddb962410aca253bf73c6",
    "sig": "b4516cc837e54de39b2a805ce0977b7a0cd95e68",
    "changed": "2026-12-03",
@@ -7427,7 +7508,8 @@
   "https://www.litefinance.org/uploads/documents/pdf-litefinance/litefinance-partner-agreement-en.pdf": {
    "url": "https://www.litefinance.org/uploads/documents/pdf-litefinance/litefinance-partner-agreement-en.pdf",
    "checked": "2026-12-04",
-   "error": "无法访问：TimeoutError",
+   "http": 522,
+   "error": "访问被拒绝或出错（522）",
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "last_ok": "2026-12-03"
@@ -7542,20 +7624,20 @@
   "https://www.octafx.com/company/about/": {
    "url": "https://www.octafx.com/company/about/",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）"
+   "http": 410,
+   "error": "页面不存在（410）"
   },
   "https://www.octafx.com/promotions/deposit-bonus/": {
    "url": "https://www.octafx.com/promotions/deposit-bonus/",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）"
+   "http": 410,
+   "error": "页面不存在（410）"
   },
   "https://www.octafx.com/promotions/forex-ringgit-fixed-rate-terms/": {
    "url": "https://www.octafx.com/promotions/forex-ringgit-fixed-rate-terms/",
    "checked": "2026-12-04",
-   "http": 403,
-   "error": "访问被拒绝或出错（403）"
+   "http": 410,
+   "error": "页面不存在（410）"
   },
   "https://www.puprime.com/50-deposit-bonus/": {
    "url": "https://www.puprime.com/50-deposit-bonus/",
@@ -7846,8 +7928,8 @@
    "url": "https://www.tickmill.com/news/tickmill-introducing-brokers-compete-to-win-a-share-of-45000-tickmill-launches-ib-trading-cup-2026",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "c4389d030079d3e3daee5e5e4dd8ce0bc994eaa8",
-   "sig": "1f7a8588e5b9a7df9933704b8b8ee740554dd85e",
+   "hash": "845923cc3fbf38dfb04cdb31b0ee79b5aeae2fde",
+   "sig": "ac4bba9f3dded280b7f80a601e0c980663f185a4",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -7885,8 +7967,8 @@
    "url": "https://www.tmgm.com/en/",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "5e5013aaf7ae43e070bde09583c4fb0120516c82",
-   "sig": "425939acec387bd24bcf7c9231cecf1d5ee6e741",
+   "hash": "69872390cd6adae5112547e0f403a6532a4fa23f",
+   "sig": "5ff3e7755cc8cdb4164545b005e82d8de7e033aa",
    "final_url": "https://www.tmgm.com/en",
    "changed": "",
    "minor": "2026-12-04",
@@ -7937,8 +8019,8 @@
    "url": "https://www.tradeinformer.com/broker-news/xm-launches-unlimited-cashback-promo-rewarding-traders-in-2026",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "9f60d25d37cffa0271e55afd96631b884093cff3",
-   "sig": "fc847caa05e9bc374dbb5d0ce0ecc26274d2f6e1",
+   "hash": "c2961910237d6b634442e1504d6df10cb170ff9e",
+   "sig": "1bc34726b86e7e6ec5e67343f4037419b5ac4bb4",
    "final_url": "https://tradeinformer.com/broker-news/xm-launches-unlimited-cashback-promo-rewarding-traders-in-2026",
    "changed": "",
    "minor": "2026-12-04",
@@ -7949,75 +8031,58 @@
   "https://www.ultimamarkets.com/company-news/": {
    "url": "https://www.ultimamarkets.com/company-news/",
    "checked": "2026-12-04",
-   "http": 200,
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
    "hash": "ca292c6de5ef27f692eee4f5b83fcd034d161217",
    "sig": "b0c284511f8446da7df7ed6f38438994485e3df1",
-   "final_url": "",
-   "changed": "",
    "minor": "2026-11-28",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://www.ultimamarkets.com/company-news/ultima-markets-hosts-exclusive-networking-gathering-in-brazil/": {
    "url": "https://www.ultimamarkets.com/company-news/ultima-markets-hosts-exclusive-networking-gathering-in-brazil/",
    "checked": "2026-12-04",
-   "http": 200,
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
    "hash": "ee3348c6444d0579140dddfc77b72879c607dcbc",
    "sig": "f0ffb4564eddea281fb1cf4648f95a2c8e6c196d",
-   "final_url": "",
-   "changed": "",
    "minor": "2026-11-28",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://www.ultimamarkets.com/pdf/UM_50_credit_bonus_ENG.pdf?v=3": {
    "url": "https://www.ultimamarkets.com/pdf/UM_50_credit_bonus_ENG.pdf?v=3",
    "checked": "2026-12-04",
-   "http": 200,
-   "kind": "pdf",
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
    "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "sig": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "final_url": "",
-   "changed": "",
-   "minor": "",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://www.ultimamarkets.com/promotions/champion-journey-nextlevel-tnc/": {
    "url": "https://www.ultimamarkets.com/promotions/champion-journey-nextlevel-tnc/",
    "checked": "2026-12-04",
-   "http": 200,
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
    "hash": "66076f8d899495d1bb6caa3584d707dcba3ff51f",
    "sig": "44a8c4dfc39fbb864e56b19e145ddfd1f3a15d4a",
-   "final_url": "https://www.ultimamarkets.com/promotions/",
-   "changed": "",
    "minor": "2026-11-28",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://www.ultimamarkets.com/promotions/champion-journey-nextlevel/": {
    "url": "https://www.ultimamarkets.com/promotions/champion-journey-nextlevel/",
    "checked": "2026-12-04",
-   "http": 200,
+   "http": 403,
+   "error": "访问被拒绝或出错（403）",
    "hash": "66076f8d899495d1bb6caa3584d707dcba3ff51f",
    "sig": "44a8c4dfc39fbb864e56b19e145ddfd1f3a15d4a",
-   "final_url": "https://www.ultimamarkets.com/promotions/",
-   "changed": "",
    "minor": "2026-11-28",
-   "ended_hint": "",
-   "error": "",
    "last_ok": "2026-12-04"
   },
   "https://www.uniindia.com/prnewswire/d-prime-launches-daily-roi-pk-feature-for-dootrader-international-cup-2627-usd-1m-trading-competitio/206700": {
    "url": "https://www.uniindia.com/prnewswire/d-prime-launches-daily-roi-pk-feature-for-dootrader-international-cup-2627-usd-1m-trading-competitio/206700",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "d639bc02dbc0eff23337f7c44721c69be8631e17",
-   "sig": "d58038834f543d59eb9dc33ffa372cf1118d759d",
+   "hash": "ad410ba0cc9014479ec2ab44f1773c8dede25183",
+   "sig": "4fdafcc97c75a234b71ceabd6e9cd14b55f64e98",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -8029,14 +8094,15 @@
    "url": "https://www.utusan.com.my/?p=1360545",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "2feb98773dac01dbe446df090fe7da59f246b7af",
-   "sig": "725ab6a3d1745f70efdc6ca0beb22120f8ded4dc",
+   "hash": "8ac3090298007bc16ebbf63182ff1f95b43d4690",
+   "sig": "7373bf606c6752e8108f25d74c6ab0619efab6d1",
    "final_url": "https://www.utusan.com.my/pr-newswire-en/2026/05/as-southeast-asias-trading-community-booms-vt-markets-steps-up-at-traders-fair-thailand/",
-   "changed": "2026-11-20",
+   "changed": "2026-12-04",
    "minor": "2026-12-04",
-   "removed": [
-    "Bayar RM50 juta untuk Najib bakal undang kekalahan kedua BN",
-    "Bayar RM50 juta untuk Najib bakal undang kekalahan kedua BN"
+   "removed": [],
+   "added": [
+    "PN mahu layan permohonan dengan cermat, tertib – Ahmad Samsuri",
+    "PN mahu layan permohonan dengan cermat, tertib – Ahmad Samsuri"
    ],
    "ended_hint": "",
    "error": "",
@@ -8578,8 +8644,8 @@
    "url": "https://www.xtb.com/pt/analise-de-mercado/noticias-de-mercado/xtb-masterclass-2025-prepare-se-para-o-futuro-dos-mercados",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "6a6f560f9579eab8e805b4d7fd775df3a95cd750",
-   "sig": "f404374e7cf73a391a5f95a0ca0cb70400292c7a",
+   "hash": "5300a2aff4069a2a832fb0a260cf4138220c3066",
+   "sig": "c26f7a874a8b05a47c5ee987114b98fbb3efe892",
    "final_url": "",
    "changed": "",
    "minor": "2026-12-04",
@@ -8604,12 +8670,11 @@
    "url": "https://www.xtb.com/sk/trhove-analyzy/spravy-z-trhov/online-trading-konferencia-2026-1",
    "checked": "2026-12-04",
    "http": 200,
-   "hash": "1dfb73e5a4ab934dff4d04b5a5265ca2adec6403",
-   "sig": "4b862732134bae02431a7ea53c2d4516ab9d0c96",
+   "hash": "a7e53c9219f4e6eb0305ec7dccc58fa297431243",
+   "sig": "f6951f4b6011036b2a1f4d162c9de078146d070b",
    "final_url": "",
    "changed": "2026-12-04",
-   "minor": "2026-12-03",
-   "removed": [],
+   "minor": "2026-12-04",
    "added": [
     "Objavte naše partnerstvá v oblasti športu a živých podujatí"
    ],
@@ -8722,7 +8787,7 @@
     "https://www.litefinance.org/trading/payment-method/bank-wire-transfers",
     "https://www.litefinance.org/zh/promo/bonuses"
    ],
-   "error": "HTTPError"
+   "error": "TimeoutError"
   },
   "https://www.litefinance.org/contests/": {
    "checked": "2026-12-04",
@@ -9088,6 +9153,7 @@
     "https://www.vt-promotions.global/en/promotions/ultimate-countdown-quest",
     "https://www.vt-promotions.global/en/promotions/vps-refund",
     "https://www.vt-promotions.global/en/promotions/welcome-bonus",
+    "https://www.vt-promotions.global/en/synthetic-indices-showdown",
     "https://www.vt-promotions.global/en/trade-now",
     "https://www.vtgoldcup.com"
    ],
@@ -9537,6 +9603,14 @@
    "title": "Join",
    "url": "https://hw.online/promo/demo-contests/volmania",
    "from": "https://hw.online/promo/",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "brand": "VT Markets",
+   "region": "东南亚",
+   "title": "Synthetic Indices Showdown",
+   "url": "https://www.vt-promotions.global/en/synthetic-indices-showdown",
+   "from": "https://www.vt-promotions.global/en/promotions/",
    "first_seen": "2026-12-04"
   },
   {
