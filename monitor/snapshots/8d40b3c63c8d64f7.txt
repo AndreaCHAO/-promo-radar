@@ -5,12 +5,7 @@ Proceed
 Tickmill App
 Download
 Select Language
-English
-中文简体
-Русский
-Español
-العربية
-ภาษาไทย
+한국어
 close
 Authorized and Regulated Entities:
 Tickmill Ltd Seychelles |
