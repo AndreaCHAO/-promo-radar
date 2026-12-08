@@ -170,9 +170,9 @@ Specific Terms and Conditions
 Conditions of Eligibility
 General Terms and Conditions
 1. Promotion period: The Product Cashback Reward promotion (the “ Promotion ”) commences on 15 June 2026 and will continue until anytime terminated by PU Prime in accordance with these Terms and Conditions (the “ Promotion Period ”).
-a. The Promotion operates on consecutive fourteen (14)-calendar-day cycles (each a “ Biweekly Cycle ”). Each Biweekly Cycle shall commence and end at the times determined by reference to PU Prime’s server time.
-b. Each Eligible Client may participate in the Promotion once per Biweekly Cycle and may participate again in each subsequent Biweekly Cycle, subject to satisfying all applicable eligibility and participation requirements for that Biweekly Cycle.
-c. Each Biweekly Cycle shall be treated as a separate and independent assessment period. At the commencement of each new Biweekly Cycle, all deposit and trading-volume eligibility calculations for the preceding Biweekly Cycle shall reset to zero. Qualifying deposits, trading volume, incomplete trading-volume increments and any other unfulfilled eligibility criteria from a previous Biweekly Cycle shall not be carried forward, accumulated or applied towards the eligibility requirements of a subsequent Biweekly Cycle.
+a. The Promotion operates on a monthly basis (from day one of the month to last day of the month). Each cycle shall commence and end at the times determined by reference to PU Prime’s server time.
+b. Each Eligible Client may participate in the Promotion once per month and may participate again in each subsequent cycle, subject to satisfying all applicable eligibility and participation requirements.
+c. Each cycle shall be treated as a separate and independent assessment period. At the commencement of each new cycle, all deposit and trading-volume eligibility calculations for the preceding cycle shall reset to zero. Qualifying deposits, trading volume, incomplete trading-volume increments and any other unfulfilled eligibility criteria from a previous cycle shall not be carried forward, accumulated or applied towards the eligibility requirements of a subsequent cycle.
 d. PU Prime reserves the right to suspend, amend or terminate the Promotion in accordance with these Terms and Conditions.
 2. Promotion areas:
 a. The Promotion is available only to eligible clients in countries or regions designated by PU Prime from time to time, subject to the applicable eligibility requirements and the applicable laws or regulations.
@@ -182,17 +182,16 @@ c. PU Prime reserves the right, in its sole discretion, to restrict, suspend or 
 4. Eligible account types: Standard Account, Islamic Standard Account
 a. The Promotion is available across all trading platforms supported by PU Prime, subject to the eligible account types, eligible products and other requirements under these Terms and Condition.
 b. PU Prime reserves the right to remove or designate additional account types as eligible at any time, at its sole discretion.
-c. If an eligible client has multiple eligible accounts, the qualifying deposits and eligible trading activity of all such accounts may be aggregated for the purpose of calculating eligibility and cashback within the same Biweekly Cycle, provided that the accounts belong to the same eligible client and satisfy all applicable requirements.
-d. Aggregation of accounts does not increase the maximum cashback payable to an eligible client. The maximum cashback limit applies per eligible client as set out below, rather than per account or trading platform, for each Biweekly Cycle.
+c. If an eligible client has multiple eligible accounts, the qualifying deposits and eligible trading activity of all such accounts may be aggregated for the purpose of calculating eligibility and cashback within the same cycle, provided that the accounts belong to the same eligible client and satisfy all applicable requirements.
+d. Aggregation of accounts does not increase the maximum cashback payable to an eligible client. The maximum cashback limit applies per eligible client as set out below, rather than per account or trading platform, for each cycle.
 5. Participation and Cashback requirements:
 a. The client must first successfully opt-in this Promotion through the designated Promotion page in the client portal or APP before any deposits or trading activity may qualify for the Promotion;
-b. After successfully opt-in activation, in each cycle, for every $1,000,000 USD notional volume traded, the eligible client will earn up to USD $500 cashback depending on product type;
-c. Cashback will be credited for every USD $1,000 in notional trading volume completed; and
-d. Each eligible client is capped at USD $1,000 in cashback redemption for each cycle.
-e. Only qualifying deposits and eligible trading activity occurring after successful participation in the Promotion during the Promotion Period and within the applicable cycle will be taken into account, subject to these Terms and Conditions.
-f. Only newly opened and closed positions held for more than 5 minutes will qualify, provided that all other applicable eligibility requirements are met.
-g. PU Prime may, on its absolute discretion, update the eligible products and applicable cashback rates for each future cycle. Clients are required to log in to the Client Portal/App to view the eligible product symbols for each cycle, as the selected product symbols and cashback amount may be updated.
-h. Additional Weekend Cashback Bonus:
+b. Cashback shall be calculated for every USD 1,000 in eligible notional trading volume completed by the client; and
+c. Each eligible client is capped at USD $1,000 in cashback redemption for each cycle.
+d. Only qualifying deposits and eligible trading activity occurring after successful participation in the Promotion during the Promotion Period and within the applicable cycle will be taken into account, subject to these Terms and Conditions.
+e. Only newly opened and closed positions held for more than 5 minutes will qualify, provided that all other applicable eligibility requirements are met.
+f. PU Prime may, on its absolute discretion, update the eligible products and applicable cashback rates for each future cycle. Clients are required to log in to the Client Portal/App to view the eligible product symbols for each cycle, as the selected product symbols and cashback amount may be updated.
+g. Additional Weekend Cashback Bonus:
 i. Eligible clients will receive an additional 20% cashback bonus based on the Trading Reward earned from eligible trades executed during weekends within the Promotion Period.
 ii. Formula: Additional Weekend Cashback Bonus = Eligible Weekend Trading Reward × 20%
 iii. Total cashback rewards will be calculated based on eligible trading activity recorded during the Promotion Period using System Time.
@@ -224,7 +223,7 @@ Additional Weekend Cashback Bonus (20%)
 $480
 $1,000 (capped)
 6. For the purposes of this promotion, all amounts are denominated in U.S. Dollars (or the equivalent in local currency) and will be settled based on the end-of-day (EOD) exchange rate, as determined by PU Prime’s server time.
-7. The Client may select any of their eligible trading accounts to receive the cashback reward. Once the receiving account has been selected and confirmed, the selection shall be final and cannot be changed to another account for the relevant Biweekly Cycle. The cashback reward shall be credited to the selected eligible trading account within a reasonable period of time, subject to verification of eligibility and compliance with these Terms and Conditions.
+7. The Client may select any of their eligible trading accounts to receive the cashback reward. Once the receiving account has been selected and confirmed, the selection shall be final and cannot be changed to another account for the relevant cycle. The cashback reward shall be credited to the selected eligible trading account within a reasonable period of time, subject to verification of eligibility and compliance with these Terms and Conditions.
 8. Participation in this Promotion does not guarantee that a client will receive cashback. Cashback is payable only where the applicable minimum deposit, eligible trading-volume thresholds and all other requirements have been satisfied. PU Prime reserves the right to verify eligibility and reject claims that do not meet these requirements.
 1. Subject to, and without prejudice to, all other Terms and Conditions, the offer is available to PU Prime’s Clients who have satisfied the Eligibility Criteria for the Promotion (“Eligible Clients”) as set out in the sections following hereinafter.
 2. The Promotion may be offered by PU Prime from time to time to clients who open real trading accounts (meaning not demo) with PU Prime, in cases where such clients are referred to PU Prime via specific websites and/or social network sites in the context of certain specific promotions, and/or surveys that PU Prime may be running from time to time on such specific websites and/or social network sites. Notwithstanding the above, all clients must satisfy the eligibility criteria set out in these Terms and Conditions to participate in the Promotion.
