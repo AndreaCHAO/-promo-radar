@@ -189,12 +189,40 @@ Estás a punto de cambiar a nuestro sitio web de Sudáfrica, operado por Weltrad
 Cambiar de sitio
 Permanecer
 Información jurídica
-{{section.sectionTitle}}
-0">
-{{item.title}}
-{{section.sectionTitle}}
-1" ng-repeat="item in section.content">
-{{item.title}}
+Current versions of Weltrade legal documents. Open a document as PDF in a new tab or download it.
+Legal entity
+Weltrade Ltd.
+Legal Opinion
+Download
+Open
+Client documents
+PDF
+Client Agreement
+Terms governing your account and the use of our trading services.
+Download
+Open
+PDF
+Promotions Terms and Conditions
+Terms and conditions for participation in our promotional programs
+Download
+Open
+PDF
+Risk Disclosure Statement
+Key risks associated with CFDs and other leveraged products
+Download
+Open
+Partner documents
+PDF
+Partner Program Terms and Conditions
+Terms governing cooperation with the Company under the Partner Program
+Download
+Open
+Privacy
+PDF
+Privacy and Cookies Policy
+Rules for the handling and protection of your personal data and the use of cookies
+Download
+Open
 Trading
 Plataformas
 MetaTrader 5

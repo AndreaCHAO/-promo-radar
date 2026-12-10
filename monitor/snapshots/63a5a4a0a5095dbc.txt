@@ -125,11 +125,12 @@ Required lots to withdraw Bonus = Bonus amount / $3
 Only closed currency pair trades are counted, and trades must have a minimum 3-pip difference between opening and closing prices.
 Example:
 A client deposits $100 and receives a $100 Bonus. To withdraw the credit Bonus, they must generate a turnover of 100 / 3 = 33.3 lots in currency pairs.
-3.6 The Company reserves the right to block the client’s account(s), except where otherwise required by the relevant authority.
+3.6 When triggering a Stop Out, the MetaTrader 4 platform considers only real funds. Bonus funds are excluded because they do not participate in covering drawdowns. However, the MT4 interface displays a margin level that includes bonus funds. This means a Stop Out will occur sooner than the displayed margin level suggests. Therefore, clients using bonus funds should independently calculate their margin level based solely on their real funds.
+3.7 The Company reserves the right to block the client’s account(s), except where otherwise required by the relevant authority.
 Furthermore, the Company may take measures to transfer any unused balance amount, excluding the bonus amount, to the client.
-3.7 The Bonus is canceled in the event of a Stop Out, which occurs when open positions are forcibly closed due to the trading account reaching a specified margin level. Considering that on the MetaTrader 5 platform, when the Stop Out level is exceeded on Standard accounts, the least profitable positions are closed one by one at market price until the account balance exceeds the established Stop Out level, the Bonus is cancelled only after all Stop Out transactions have been fully executed.
-3.8 The Bonus will be canceled if the client’s account remains inactive for 30 (thirty) calendar days.
-3.9 If the Company suspects fraudulent activity, abuse of the Bonus Offer or any other company promotions, or actions taken in bad faith, it reserves the right to refuse, withhold, or deduct the Bonus funds and, if necessary, terminate the Customer Agreement.
+3.8 The Bonus is canceled in the event of a Stop Out, which occurs when open positions are forcibly closed due to the trading account reaching a specified margin level. Considering that on the MetaTrader 5 platform, when the Stop Out level is exceeded on Standard accounts, the least profitable positions are closed one by one at market price until the account balance exceeds the established Stop Out level, the Bonus is cancelled only after all Stop Out transactions have been fully executed.
+3.9 The Bonus will be canceled if the client’s account remains inactive for 30 (thirty) calendar days.
+3.10 If the Company suspects fraudulent activity, abuse of the Bonus Offer or any other company promotions, or actions taken in bad faith, it reserves the right to refuse, withhold, or deduct the Bonus funds and, if necessary, terminate the Customer Agreement.
 4. Withdrawals from an Account with Bonus Funds
 4.1 Withdrawals from a trading account that contains a trading Bonus shall be processed as follows:
 4.1.1 The withdrawal of profits earned from trading is permitted without the deduction of Bonuses, provided that, after the withdrawal, the ratio of Bonuses to own funds does not exceed 20%.
@@ -213,7 +214,7 @@ Floating P/L: -$100
 Real Client Funds = $1,600 – $1,000 = $600
 Conclusion: Since there was no drawdown on bonus funds at the time of deposit, the full $500 deposit is available as real funds and does not go to the bonus layer.
 info@amarkets.com
-Date of Last Revision 02/10/2026
+Date of Last Revision 10/12/2026
 AMarkets LLC registered in the Cook Islands with registration number LLC14486/2023
 Trading
 Open a Standard account

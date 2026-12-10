@@ -104,7 +104,7 @@ Deposit Bonus 10025 Tnc
 1. Introduction
 These Terms and Conditions (" Terms ") govern the 100% + 25% Deposit Bonus Promotion (" Promotion ") offered by Vantage Global Limited (" Vantage " or "the Company "), a company registered with the Vanuatu Financial Services Commission (VFSC) under Registration No. 700271. By participating in this Promotion, you acknowledge and agree to comply with these Terms.
 2. Promotion Period
-The Promotion is available from 4 March 2026 until further notice (" Promotion Period ").
+The Promotion is available from 4 March 2026 until 31 December 2027 (" Promotion Period ").
 3. Eligibility
 The Promotion is open to clients who meet the following criteria:
 Must have a STP, ECN, Swap Free, Cent, Perpetual, TradingView or Copy Trading account with Vantage. Accounts with leverage ratios above 500:1 are not eligible.

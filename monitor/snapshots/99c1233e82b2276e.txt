@@ -967,6 +967,8 @@ E = 17.466 Points
 If C>= E then Commission Paid
 150 >= 17.466 = Commission Paid
 According to the above calculation, the distance between the trader’s entry and exit points exceeds the specified threshold, and the rebate will be paid to the group leader.
+Download
+Customer Loyalty Club Terms
 Trade
 MetaTrader 5
 Trading Accounts Deposit Withdrawal Leverage

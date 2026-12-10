@@ -1,5 +1,8 @@
 FBS Help Center
-Contact Us
+Skip to content
+Help center
+Switch language:
+English
 English
 Arabic - العربية
 Indonesian
@@ -7,57 +10,44 @@ Spanish - español
 Thai - ไทย
 Turkish - Türkçe
 Malay - Melayu
-Help Center
-General Information
-Welcome to FBS
-How to unsubscribe from newsletters
-How to change the language
-How to contact FBS Support
-How to protect my account
-See all 6 articles →
-Trader Area
-I want to open a new account in FBS Trader Area
-I forgot my trading password
-How many accounts can I open?
-When will my Trader Area be verified?
-How do I change my country in FBS – Stocks & Forex Trading app?
-See all 17 articles →
-Deposits and Withdrawals
-How to deposit via cryptocurrency
-Why was my withdrawal request rejected?
-Why was my withdrawal amount reduced?
-Why was my deposit rejected?
-When will my deposit be accepted?
-See all 15 articles →
-Trading
-How to log in to my trading account?
-I think that my order was closed incorrectly
-Can I use an Expert Advisor (EA)?
-Holiday schedule changes
-Trading and Quoting Sessions
-See all 24 articles →
-FBS Partnership Program
-How is the IB commission calculated?
-Where can I find my Partner link?
-I want to attach a client to my Partner account
-I want to detach my account from a Partner
-I want to attach my account to a Partner
-See all 6 articles →
-Trending Articles
+How can we help?
+The answers you need. A little less searching, a little more doing.
+HELP CENTER
+Search the help center
+Ask AI:
+Get an answer written from our help articles
+No results. Try a different query.
+See all results
+Arrow keys to move, Esc to close
+Popular:
 I want to create an Investor password
-I want to delete my account
 Where can I find my Partner link?
-How can I withdraw
-Why was my withdrawal request rejected?
 How can I change my account leverage?
-How can I verify my Trader Area?
+Categories
+General Information
+Add description
+6 articles
+Trader Area
+Add description
+17 articles
+Deposits and Withdrawals
+Add description
+15 articles
+Trading
+Add description
+24 articles
+FBS Partnership Program
+Add description
+6 articles
+A good place to start
+Welcome to FBS
+Hello, welcome to FBS! We're happy to have you here. We're here to help you explore the financial markets, develop your skills, and make the most of the tools a...
 I forgot my trading password
-How to log in to my trading account?
-My account was archived
-I want to try a Demo account in the FBS Trader Area
-I want to register an account with FBS
-I want a Swap-free (Islamic) account
-I want to change my Trader Area e-mail
-FBS Help Center
-HelpCenter.io
-Back to top
+You can easily recover your trading account password in your Trader Area or in your FBS app. Before logging in, make sure you are using the correct password. Yo...
+I want to open a new account in FBS Trader Area
+You can open a new trading account in your Trader Area or in FBS - Stocks and Forex trading app. To do so, please follow these steps: PC Click on your account n...
+Still need a hand?
+Start with the topics for a few practical next steps.
+Browse topics
+FBS
+Made with Compass · by HelpCenter.io

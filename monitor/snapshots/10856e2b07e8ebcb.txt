@@ -39,6 +39,9 @@ Trading Glossary
 Educational Video
 Tools
 Currency Converter
+Pip Value Calculator
+Profit Calculator
+Margin Calculator
 Company
 About JustMarkets
 Why JustMarkets
@@ -188,6 +191,9 @@ Trading Articles
 Trading Glossary
 Educational Video
 Currency Converter
+Pip Value Calculator
+Profit Calculator
+Margin Calculator
 JustMarkets is a group of the following subsidiaries:
 Just Global Markets Ltd., registration number 8427198-1, address: Office 10, Floor 2, Vairam Building, Providence Industrial Estate, Providence, Mahe, Seychelles, a company regulated by the Seychelles Financial Services Authority (FSA) under a Securities Dealer License number SD088.
 Just Global Markets (MU) Limited, registration number 194590 GBC, address: The Cyberati Lounge, C/o Credentia International Management Ltd, Ground Floor, The Catalyst, Silicon Avenue, 40 Cybercity, 72201 Ebène, Republic of Mauritius, an Investment Dealer (Full Service Dealer, Excluding Underwriting) regulated by the Financial Services Commission (FSC) in Mauritius under a License number GB22200881.
