@@ -2,7 +2,7 @@ Forex and Gold Trading from Iran | TNFX
 EN English فارسی
 Log in Log in
 Open free account Open account
-Gold 3,755.39 ▼ −0.09% EUR/USD 1.08544 ▼ −0.08% LIVE TNFX live feed · updates every 10 s
+Gold 3,716.84 ▼ −2.87% EUR/USD 1.07851 ▼ −0.98% LIVE TNFX live feed · updates every 10 s
 Markets
 Home All instruments Currency pairs Shares Crypto Gold price Silver price Oil price Dollar price in Iraq US dollar today
 Events & analysis
@@ -51,9 +51,9 @@ MetaTrader 4 and MetaTrader 5 run on our London servers at the Equinix LD4 facil
 Check before you deposit from Iran
 The five facts to verify before sending money — every row is checkable, and the licence row links to the regulator's own register.
 Licence TNFX Ltd — Securities Dealer licence SD133 , Financial Services Authority of Seychelles. Verify on the FSA register . TNFX holds no licence from any authority in Iran.
-Deposit from Iran card (Visa/Mastercard) · USDT (TRC-20) · Ovadot wallet · Payeer · Ptop · international bank wire (from $100)
+Deposit from Iran card (Visa/Mastercard) · USDT · Ovadot wallet · Ptop · international bank wire (from $100)
 Minimum first deposit $100 on Standard, Cent and Turbo; $500 on Zero. Card and wallet deposits from $5–10.
-Withdrawal Same routes. Minimum $50. USDT and wallet payouts usually within hours; bank wire 1–3 business days.
+Withdrawal Minimum $50. A withdrawal is paid after it is approved, to a method in your own name.
 Talk to a person Live chat on this page, 24 hours a day, six days a week (closed Saturday) · Dubai office +971 4 552 6527 · [email protected]
 Common questions
 Is TNFX licensed or regulated in Iran? No. TNFX Ltd holds one financial licence, SD133 from the Financial Services Authority of Seychelles, and no Iranian authorisation of any kind — nor an FCA, ASIC or CySEC licence. You would be dealing with an offshore broker, with no Iranian supervision and no Iranian recourse, and a dispute would be heard in Seychelles. Verify SD133 on the Seychelles register yourself.
@@ -64,7 +64,7 @@ Is overnight interest charged on a position I keep open? Only on a swap-free acc
 Does the platform clock match Tehran time? No, and the gap changes with the season. Iran is three and a half hours ahead of Greenwich year-round, with no daylight saving since September 2022, while the platform follows New York's daylight saving: three hours ahead of Greenwich from the second Sunday of March to the first Sunday of November, two hours ahead otherwise. Chart timestamps therefore read thirty minutes behind your watch in summer and ninety minutes behind in winter, and the daily candle opens at 00:30 in Tehran in summer and at 01:30 in winter.
 Related pages
 TNFX, in facts → Swap-free trading, on request → Leverage and margin, with real numbers → Risk management, with the arithmetic →
-Updated 2026-11-15
+Updated 2026-12-10
 © 2026 TNFX Ltd · FSA-licensed broker · Licence SD133
 All pages
 English · فارسی

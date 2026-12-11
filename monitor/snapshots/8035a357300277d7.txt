@@ -51,6 +51,8 @@ Bond CFDs
 Cryptocurrency CFDs
 Stock CFDs
 Futures CFDs
+Shares
+NEW
 Pricing
 Trading Costs
 Trading Hours
@@ -505,7 +507,9 @@ Legal Documents
 Contact Us
 IC Markets (EU) Ltd is a limited company registered in Cyprus under company number HE 356877, and is authorized and regulated by the Cyprus Securities and Exchange Commission with License No. 362/18. The head office address is at 86 Franklinou Roosvelt, 4th floor, Office 401, 3011 Omonoia, Limassol, Cyprus.
 IC Markets is a trading name of IC Markets (EU) Ltd.
-Risk Warning: CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 73.46% of retail investor accounts lose money when trading CFDs with IC Markets (EU) Ltd . You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money. There is a possibility to lose all your initial capital. For further information please consider our Risk Disclosure Notice .
+Risk Warning: CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 73.46% of retail investor accounts lose money when trading CFDs with this provider. You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money. There is a possibility to lose all your initial capital.
+Capital at risk. The value of shares can fluctuate and you may lose part or all of your invested capital. IC Markets EU provides execution-only services and does not provide investment advice or portfolio management. Any references to specific companies, instruments, or market data are for informational purposes only and do not constitute investment advice or a recommendation. Shares are traded without leverage and are different from CFDs. Share trading is intended for investors with basic knowledge of equity markets who are able to bear investment risk.
+For further information please consider our Risk Disclosure Notice .
 The information on this site is not intended for residents of Brazil, Belgium, the United Kingdom or the United States or use by any person in any country or jurisdiction where such distribution or use would be contrary to local law or regulation.
 Legal Documents
 © 2026 IC Markets (EU) Ltd | All rights reserved.
