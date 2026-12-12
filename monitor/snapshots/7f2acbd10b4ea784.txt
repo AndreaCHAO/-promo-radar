@@ -83,8 +83,6 @@ Cuenta demo
 Empresa
 Organización
 Sobre nosotros
-¿Por qué Weltrade?
-Blog
 Soporte
 Centro de ayuda
 Contáctanos
@@ -136,8 +134,6 @@ Cuenta demo
 Empresa
 Organización
 Sobre nosotros
-¿Por qué Weltrade?
-Blog
 Soporte
 Centro de ayuda
 Contáctanos
@@ -369,8 +365,6 @@ Cuenta demo
 Empresa
 Organización
 Sobre nosotros
-¿Por qué Weltrade?
-Blog
 Soporte
 Centro de ayuda
 Contáctanos

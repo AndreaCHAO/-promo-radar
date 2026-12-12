@@ -1,33 +1,4 @@
 axiv2 | Customer Portal
-About Axi
-Getting Started
-Trading Accounts
-My Axi Account
-Deposits and Withdrawals: MetaTrader
-Markets
-Trading Platform: MetaTrader 4
-Trading Platform: MetaTrader 5
-Trading Platform: Axi Trading Platform (Mobile App)
-Trading Tools
-Axi Select
-Getting Started
-Trading Accounts
-Payments
-Markets
-Margin and Leverage
-Trading Platform: Axi Trading Platform (Mobile App)
-Trading Tools
-Partnerships
-Educational Videos
-About Axi
-My Axi Account
-Trading Platform: MetaTrader 4
-Trading Platform Troubleshooting
-Trading Platform: MetaTrader 5
-MCP Management and Claude
-MCP Management and Claude
-Deposit via Client Portal
-Axi Trading Platform Troubleshooting Guide
 Powered by
 Powered by
 Ask questions or search articles
