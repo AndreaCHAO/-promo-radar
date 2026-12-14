@@ -10,7 +10,7 @@ Portal
 $380,000
 比賽倒計時
 報名 2026.11.02 – 2027.01.17 · 比賽 2026.11.02 – 2027.01.31
-已參賽賬號： 0
+已參賽賬號： 5293
 this.syncPane(), 200);
 bootstrap.Tab.getOrCreateInstance(trigger).show();
 }" x-init="$watch('tab', () => syncPane())">
@@ -152,14 +152,14 @@ svg]:w-[100%] [&>svg]:h-auto [&>svg]:max-w-[85px] [&>svg]:md:max-w-[100px] w-[10
 交易大賽
 總獎金池
 $380,000
-fitCertificateText($el))">最高盈利率獎 : 2026.11.30-2026.12.6
+fitCertificateText($el))">最高盈利率獎 : 2026.12.7-2026.12.13
 標準賽區
-大師組（紅隊）
-4327.20%
+股指組
+1501.43%
 精英賽區
 戰神組
-goldtime
-402.58%
+Xuang521
+329.67%
 報名時間：
 2026年11月2日 - 2027年1月17日
 比賽時間：
@@ -171,15 +171,15 @@ svg]:w-[100%] [&>svg]:h-auto [&>svg]:max-w-[85px] [&>svg]:md:max-w-[100px] w-[10
 交易大賽
 總獎金池
 $380,000
-fitCertificateText($el))">最多交易量獎 : 2026.11.30-2026.12.6
+fitCertificateText($el))">最多交易量獎 : 2026.12.7-2026.12.13
 標準賽區
 大師組（紅隊）
-Zhen
-1532.79 lots
+Kenny
+2244.64 lots
 精英賽區
 戰神組
-abc123
-1786.57 lots
+superone
+825.60 lots
 報名時間：
 2026年11月2日 - 2027年1月17日
 比賽時間：

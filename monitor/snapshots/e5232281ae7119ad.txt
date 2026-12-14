@@ -10,7 +10,7 @@ Portal
 $380,000
 比赛倒计时
 报名 2026.11.02 – 2027.01.17 · 比赛 2026.11.02 – 2027.01.31
-已参赛账号: 0
+已参赛账号: 5293
 this.syncPane(), 200);
 bootstrap.Tab.getOrCreateInstance(trigger).show();
 }" x-init="$watch('tab', () => syncPane())">
@@ -152,14 +152,14 @@ svg]:w-[100%] [&>svg]:h-auto [&>svg]:max-w-[85px] [&>svg]:md:max-w-[100px] w-[10
 交易大赛
 总奖金池
 $380,000
-fitCertificateText($el))">最高盈利率奖 : 2026.11.30-2026.12.6
+fitCertificateText($el))">最高盈利率奖 : 2026.12.7-2026.12.13
 标准赛区
-大师组（红队）
-4327.20%
+股指组
+1501.43%
 精英赛区
 战神组
-goldtime
-402.58%
+Xuang521
+329.67%
 报名时间：
 2026年11月2日 - 2027年1月17日
 比赛时间：
@@ -171,15 +171,15 @@ svg]:w-[100%] [&>svg]:h-auto [&>svg]:max-w-[85px] [&>svg]:md:max-w-[100px] w-[10
 交易大赛
 总奖金池
 $380,000
-fitCertificateText($el))">最多交易量奖 : 2026.11.30-2026.12.6
+fitCertificateText($el))">最多交易量奖 : 2026.12.7-2026.12.13
 标准赛区
 大师组（红队）
-Zhen
-1532.79 lots
+Kenny
+2244.64 lots
 精英赛区
 战神组
-abc123
-1786.57 lots
+superone
+825.60 lots
 报名时间：
 2026年11月2日 - 2027年1月17日
 比赛时间：
