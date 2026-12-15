@@ -10,9 +10,8 @@ Spanish - español
 Thai - ไทย
 Turkish - Türkçe
 Malay - Melayu
-How can we help?
-The answers you need. A little less searching, a little more doing.
-HELP CENTER
+Help Center
+HOW CAN WE HELP?
 Search the help center
 Ask AI:
 Get an answer written from our help articles
@@ -40,12 +39,12 @@ FBS Partnership Program
 Add description
 6 articles
 A good place to start
-Why was my withdrawal request rejected?
-There are several reasons why a withdrawal request may be rejected. You can find the exact reason for your request in the Transaction History page in your Trade...
+Can I trade with FBS if I'm underage?
+According to the Client Agreement: 2.7. The following list predetermines but is not limited to the type of Clients who are not acceptable for establishing a bus...
+How to protect my account
+As you use your FBS account to deposit funds to use them in trading, this, unfortunately, may lead to fraudsters trying to get hold of your account to gain acce...
 Welcome to FBS
 Hello, welcome to FBS! We're happy to have you here. We're here to help you explore the financial markets, develop your skills, and make the most of the tools a...
-I want to open a new account in FBS Trader Area
-You can open a new trading account in your Trader Area or in FBS - Stocks and Forex trading app. To do so, please follow these steps: PC Click on your account n...
 Still need a hand?
 Start with the topics for a few practical next steps.
 Browse topics

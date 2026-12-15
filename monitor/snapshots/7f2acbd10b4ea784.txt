@@ -20,81 +20,13 @@ Philippines
 اردو
 বাংলা
 日本語
-Language
-English
-South Africa
-Español
-ภาษาไทย
-Français
-Bahasa Melayu
-Bahasa Indonesia
-Português
-Казахский
-O‘zbek
-ភាសាខ្មែរ
-ພາສາລາວ
-Tiếng Việt
-Philippines
-العربية
-اردو
-বাংলা
-日本語
-Trading
-Plataformas
-MetaTrader 5
-MetaTrader 4
-Aplicación móvil
-Instrumentos
-Índices sintéticos
-new
-Copy Trading
-Instrumentos de trading
-TradingView
-Trading de forex
-Trading de CFD
-Cuentas y fondos
-Tipos de cuenta
-Depósito sin comisión
-Depósito y retiro
-Herramientas
-Analíticas
-Gráficos de TradingView
-Calendario económico
-Centro de calculadoras
-Automatización
-Robots e indicadores
-Señales MQL5
-Programa de socios
-Programa de socios
-Programa de socios
-Promociones
-Lealtad
-W-Club
-Bonos
-First Deposit Bonus
-new
-Astrocards
-Spinner
-Educación
-Aprender
-Guía de MetaTrader
-Practicar
-Cuenta demo
-Empresa
-Organización
-Sobre nosotros
-Soporte
-Centro de ayuda
-Contáctanos
-Legal
-Información legal
 Iniciar Sesión
 Registrarse
 Trading
-Cuentas y fondos
-Tipos de cuenta
-Depósito sin comisión
-Depósito y retiro
+Plataformas
+MetaTrader 5
+MetaTrader 4
+Aplicación móvil
 Instrumentos
 Índices sintéticos
 new
@@ -103,10 +35,10 @@ Instrumentos de trading
 TradingView
 Trading de forex
 Trading de CFD
-Plataformas
-MetaTrader 5
-MetaTrader 4
-Aplicación móvil
+Cuentas y fondos
+Tipos de cuenta
+Depósito sin comisión
+Depósito y retiro
 Herramientas
 Analíticas
 Gráficos de TradingView
@@ -139,24 +71,6 @@ Centro de ayuda
 Contáctanos
 Legal
 Información legal
-English
-South Africa
-Español
-ภาษาไทย
-Français
-Bahasa Melayu
-Bahasa Indonesia
-Português
-Казахский
-O‘zbek
-ភាសាខ្មែរ
-ພາສາລາວ
-Tiếng Việt
-Philippines
-العربية
-اردو
-বাংলা
-日本語
 Language
 English
 South Africa

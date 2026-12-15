@@ -198,7 +198,7 @@ Accounts on which the Iran100 promo code has been activated when making a deposi
 LiteFinance reserves the right to amend the terms of this offer at any time without prior notice.
 This promotion conditions will be considered as accepted by the client from the moment of activating a promo code.
 When calculating lot size, please consider the following: If the cost of one point for a trading asset differs from that of EURUSD, the traded volume for that asset will be converted into the EURUSD-equivalent volume.
-For example, the cost of one point per 1 lot in EURUSD is $1, while in EURCHF it is $1.1557. As a result, the trading volume in EURCHF will be multiplied by 1.1557. This means that 1 lot traded in EURCHF will be considered equivalent to 1.1557 lots in EURUSD terms.
+For example, the cost of one point per 1 lot in EURUSD is $1, while in EURCHF it is $1.1533. As a result, the trading volume in EURCHF will be multiplied by 1.1533. This means that 1 lot traded in EURCHF will be considered equivalent to 1.1533 lots in EURUSD terms.
 А coefficient of 0.01 is applied to CFDs on stocks and stock indices;
 А coefficient of 0.1 is applied to oil.
 The following formula is applied to cryptocurrencies: volume × contract size / 100000 × market price.

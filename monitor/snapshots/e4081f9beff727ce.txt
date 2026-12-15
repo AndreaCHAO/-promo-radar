@@ -48,7 +48,6 @@ Sub-account differences
 Premium accounts
 Accredited investor
 Offers
-Earnings season
 a]:text-[0.805rem] md:[&>a]:text-[0.92rem] 2xl:[&>a]:text-[1.035rem] [&>a]:py-[9px] [&>a]:px-[13px] md:[&>a]:py-[11px] md:[&>a]:px-[15px] 2xl:[&>a]:px-[18px]">
 Login
 a]:text-[0.805rem] md:[&>a]:text-[0.92rem] 2xl:[&>a]:text-[1.035rem] [&>a]:py-[9px] [&>a]:px-[13px] md:[&>a]:py-[11px] md:[&>a]:px-[15px] 2xl:[&>a]:px-[18px]">
@@ -93,7 +92,6 @@ Sub-account differences
 Premium accounts
 Accredited investor
 Offers
-Earnings season
 Explore more
 Help
 Account support
