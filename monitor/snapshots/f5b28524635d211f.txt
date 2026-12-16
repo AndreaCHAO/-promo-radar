@@ -1,7 +1,13 @@
 Earn the highest monthly commission and win a prize! | LiteFinance
+Please note:
+Your country is identified as United States
+LiteFinance Global LLC does not provide brokerage services in your country.
+By continuing to use the https://www.litefinance.org website, you confirm that all programs and services are accessible to you for informational purposes only and are not an invitation to sign up.
+Stay on LiteFinance Global LLC site
 Live Chat
 EN Indonesian
 Русский
+فارسی
 မြန်မာ
 Thai
 العربية
@@ -13,6 +19,7 @@ Login
 Registration
 English Indonesian
 Русский
+فارسی
 မြန်မာ
 Thai
 العربية
@@ -134,26 +141,26 @@ Results of the previous contest
 Registered partners (on next contest)
 Current contest | 0:00, 1 December 2026
 Ranking Nickname Commission Rate Prize sum
-1 Jadarylo 10730.29 $1000
-2 suardd 9261.71 $500
-3 Phoenixman 9242.96 $250
-4 kastto89 8721 $150
-5 Hothinh 6554.92 $100
-6 zzzzzzzzzzzzzzz 4829.87 $50
-7 aurago 4467.77 $50
-8 Vanalano 2602.22 $50
-9 Rezaeagle 2511.03 $50
-10 PFOREX 2442.47 $50
-11 Dodz_Trade 2137.38 $20
-12 ehkam 2134.34 $20
-13 Azamikia 2071.43 $20
+1 Jadarylo 11033.51 $1000
+2 suardd 10295.58 $500
+3 Phoenixman 10261.93 $250
+4 kastto89 9257.66 $150
+5 Hothinh 6638.21 $100
+6 zzzzzzzzzzzzzzz 5434.1 $50
+7 aurago 4627.72 $50
+8 PFOREX 3121.32 $50
+9 Vanalano 2775.05 $50
+10 Rezaeagle 2604.81 $50
+11 ehkam 2263.45 $20
+12 Azamikia 2259.53 $20
+13 Dodz_Trade 2147.74 $20
 14 Dung49 1688.66 $20
-15 Adunis 1230.67 $20
-16 BOXTrader 1115.31 $10
-17 SamYa 943.56 $10
-18 Mohammadamin 837.65 $10
-19 Aliiiiiii2345 789.97 $10
-20 NewGold_City 695.38 $10
+15 Adunis 1326.55 $20
+16 BOXTrader 1226.1 $10
+17 SamYa 1033.27 $10
+18 Mohammadamin 988.33 $10
+19 Aliiiiiii2345 858.17 $10
+20 Hami 726.26 $10
 Terms and conditions
 1. Participation terms, contest period
 1.1. The “LiteFinance’s Successful Partner” contest runs from the first day of each month, 00:00:00, until the last day of each month, 23:59:59 (server time specified, indicated in the trading platform).

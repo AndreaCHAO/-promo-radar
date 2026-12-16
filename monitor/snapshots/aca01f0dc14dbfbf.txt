@@ -103,7 +103,7 @@ Deposit Power Up 10 Tnc
 1. Introduction
 These Terms and Conditions (" Terms ") govern the 10% Deposit Power-Up Promotion (" Promotion ") offered by Vantage Global Limited (" Vantage " or "the Company "), a company registered with the Vanuatu Financial Services Commission (VFSC) under Registration No. 700271. By participating in this Promotion, you acknowledge and agree to comply with these Terms.
 2. Promotion Period
-The Promotion is available from 1 June 2026 to 31 December 2026, based on system time (“ Promotion Period ”), both days inclusive.
+The Promotion is available from 1 June 2026 to 31 March 2027, based on system time (“ Promotion Period ”), both days inclusive.
 3. Eligibility
 The Promotion is open to clients who meet the following criteria:
 Must have an STP, ECN, TradingView or Copy Trading trading account with Vantage.

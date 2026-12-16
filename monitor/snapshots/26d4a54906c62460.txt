@@ -44,7 +44,6 @@ Ultima Markets App
 Copy Trading
 Copy Trading Pro
 UM Social
-Myfxbook
 Account
 Account Types
 Standard
@@ -149,7 +148,6 @@ Ultima Markets App
 Copy Trading
 Copy Trading Pro
 UM Social
-Myfxbook
 Account
 Account Types
 Standard
