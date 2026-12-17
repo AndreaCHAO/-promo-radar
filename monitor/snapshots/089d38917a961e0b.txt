@@ -2,9 +2,9 @@ Deposit USD100 and Spin to Win: Tickmill's Lucky Draw Is Live - Tickmill Broker 
 Broker
 Popular Brokers
 Compare
-FxPro vs Exness
-HF Markets vs Vantage Markets
-Dukascopy vs Blueberry Markets
+Exness vs FxPro
+HF Markets vs ThinkMarkets
+IC vs Axi
 Choose Brokers to Compare
 By Trading Specifications
 By Trading Features
@@ -291,34 +291,12 @@ Visit
 VS Other Brokers
 Full Comparison
 Tickmill
-Axi
+Exness
 Score
 Established
 Min Deposit
 $100
-Max Leverage
-Website
-Visit
-Visit
-VS Other Brokers
-Full Comparison
-Tickmill
-Score
-Established
-Min Deposit
-$100
-Max Leverage
-Website
-Visit
-Visit
-VS Other Brokers
-Full Comparison
-Tickmill
-Pepperstone
-Score
-Established
-Min Deposit
-$100
+$10
 Max Leverage
 Website
 Visit
@@ -338,10 +316,35 @@ Visit
 Visit
 VS Other Brokers
 Full Comparison
-Tickmill vs Vantage Markets
-Tickmill vs FxPro
-Tickmill vs JustMarkets
-Tickmill vs Exness
+Tickmill
+FP Markets
+Score
+Established
+Min Deposit
+$100
+$100
+Max Leverage
+Website
+Visit
+Visit
+VS Other Brokers
+Full Comparison
+Tickmill
+Pepperstone
+Score
+Established
+Min Deposit
+$100
+Max Leverage
+Website
+Visit
+Visit
+VS Other Brokers
+Full Comparison
+Tickmill vs Admirals
+Tickmill vs HF Markets
+Tickmill vs FBS
+Tickmill vs Axi
 Promotions & Bonus
 Compete for $30K: Tickmill Unveils Global 'Trading Cup 2026' Challenge
 Get a 20% Deposit Bonus for Trading with Tickmill
