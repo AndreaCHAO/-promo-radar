@@ -163,12 +163,12 @@ Futures Prop Firms Could Face Professional Data Fees Under CME Group Rule
 French CFD Trader Gets €100,000 Over a 2018 Switch to Professional Status
 French CFD Trader Gets €100,000 Over a 2018 Switch to Professional Status
 Latest News
-MOEX Explores Event Contracts on Inflation and Stock Levels, Mirroring Brazil’s B3 and SGX Strategy
-Wednesday, 16/12/2026 | 22:15 GMT
-Alpaca Joins Uzbekistan’s Capital Market Sandbox to Link Local Brokers With US Markets
-Wednesday, 16/12/2026 | 21:32 GMT
-Turkey Detains Prediction Market Promoters as Crackdown Moves Beyond Site Blocks
-Wednesday, 16/12/2026 | 20:07 GMT
+AI Trading Bots Could Drive Up Brokers’ Market Data Bills. CME Is Already Drawing the Line
+Thursday, 17/12/2026 | 21:15 GMT
+Binance Plans Two Platforms for Ukrainians, but Only One Could Attract Local Traders
+Thursday, 17/12/2026 | 19:49 GMT
+Dubai’s DFSA Plans 75% Cut to Dealers’ Base Capital, but Some Brokers Face 60% Fee Hike
+Thursday, 17/12/2026 | 18:01 GMT
 Education Center
 Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
 Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
@@ -178,12 +178,12 @@ Keep Reading
 iFX EXPO & The Trading Festival Call on Brokerages to Secure Exhibition and Sponsorship Opportunities for March
 Will Blockchain Technology Mark a Turning Point in Fraud Prevention?
 Trending
+Finance Magnates Predictions 2027: Five Markets the Brokerage Industry Hopes Never Resolve Yes
+Thursday, 17/12/2026 | 12:17 GMT
 Interactive Brokers Founder Says Executing Cybercriminals Is the Only ‘Really Effective’ Solution
 Wednesday, 09/12/2026 | 20:15 GMT
 “Do Not Ignore This”: AI Security Warnings Rattle Bitcoin as It Falls Below $51,000
 Thursday, 03/12/2026 | 16:31 GMT
-ETF Investors Pull $5.8 Billion, Long-Term Holders Capitulate as Bitcoin Stalls Below $60K
-Monday, 30/11/2026 | 16:39 GMT
 More from the Author
 Your Broker's Growth is Elsewhere, ahead of 2027
 Your Broker's Growth is Elsewhere, ahead of 2027
@@ -331,23 +331,131 @@ Live from The Folly: Finance Magnates Summit London Kicks Off With the Opening N
 Live from The Folly: Finance Magnates Summit London Kicks Off With the Opening Networking Blitz
 Monday, 23/11/2026 | 18:35 GMT
 Featured Videos
-Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
-Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
-Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
-Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
-How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
-In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
-#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
-How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
-In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
-#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
-How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
-In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
-#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
-How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
-In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
-#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
+Where Broker P&L Leaks: Identifying Hidden Trading Risks | Finance Magnates x iSAM Securities
+Where Broker P&L Leaks: Identifying Hidden Trading Risks | Finance Magnates x iSAM Securities
+Where Broker P&L Leaks: Identifying Hidden Trading Risks | Finance Magnates x iSAM Securities
+Where Broker P&L Leaks: Identifying Hidden Trading Risks | Finance Magnates x iSAM Securities
+Where are brokers losing money, and why do some of the biggest risks go undetected?
+In this webinar, Finance Magnates and iSAM Securities explore the less visible sources of broker P&L leakage, from negative balance protection abuse and swap exploitation to cross-broker hedging.
+The session examines why individual trading accounts can appear legitimate while revealing more complex patterns when viewed across brokers, and why single-broker monitoring may not be enough to identify these risks.
+Key topics covered:
+- How negative balance protection abuse can create unexpected broker losses.
+- How traders exploit swaps and pricing differences.
+- What cross-broker hedging looks like and why it can be difficult to detect.
+- Why account-level monitoring may miss wider trading patterns.
+- How brokers can improve visibility into hidden trading risks and protect their P&L.
+Speakers:
+Harry Lipscomb | Quantitative Analyst, iSAM Securities
+Ashwitha Bingumalla | Product Manager, iSAM Securities
+Watch the full webinar to explore where broker P&L leaks occur and how better monitoring can help identify risks that might otherwise go unnoticed.
+Organised by Finance Magnates in collaboration with iSAM Securities.
+#FinanceMagnates #iSAMSecurities #BrokerRisk #TradingRisk #RiskManagement #Forex
+Where are brokers losing money, and why do some of the biggest risks go undetected?
+In this webinar, Finance Magnates and iSAM Securities explore the less visible sources of broker P&L leakage, from negative balance protection abuse and swap exploitation to cross-broker hedging.
+The session examines why individual trading accounts can appear legitimate while revealing more complex patterns when viewed across brokers, and why single-broker monitoring may not be enough to identify these risks.
+Key topics covered:
+- How negative balance protection abuse can create unexpected broker losses.
+- How traders exploit swaps and pricing differences.
+- What cross-broker hedging looks like and why it can be difficult to detect.
+- Why account-level monitoring may miss wider trading patterns.
+- How brokers can improve visibility into hidden trading risks and protect their P&L.
+Speakers:
+Harry Lipscomb | Quantitative Analyst, iSAM Securities
+Ashwitha Bingumalla | Product Manager, iSAM Securities
+Watch the full webinar to explore where broker P&L leaks occur and how better monitoring can help identify risks that might otherwise go unnoticed.
+Organised by Finance Magnates in collaboration with iSAM Securities.
+#FinanceMagnates #iSAMSecurities #BrokerRisk #TradingRisk #RiskManagement #Forex
+Where are brokers losing money, and why do some of the biggest risks go undetected?
+In this webinar, Finance Magnates and iSAM Securities explore the less visible sources of broker P&L leakage, from negative balance protection abuse and swap exploitation to cross-broker hedging.
+The session examines why individual trading accounts can appear legitimate while revealing more complex patterns when viewed across brokers, and why single-broker monitoring may not be enough to identify these risks.
+Key topics covered:
+- How negative balance protection abuse can create unexpected broker losses.
+- How traders exploit swaps and pricing differences.
+- What cross-broker hedging looks like and why it can be difficult to detect.
+- Why account-level monitoring may miss wider trading patterns.
+- How brokers can improve visibility into hidden trading risks and protect their P&L.
+Speakers:
+Harry Lipscomb | Quantitative Analyst, iSAM Securities
+Ashwitha Bingumalla | Product Manager, iSAM Securities
+Watch the full webinar to explore where broker P&L leaks occur and how better monitoring can help identify risks that might otherwise go unnoticed.
+Organised by Finance Magnates in collaboration with iSAM Securities.
+#FinanceMagnates #iSAMSecurities #BrokerRisk #TradingRisk #RiskManagement #Forex
+Where are brokers losing money, and why do some of the biggest risks go undetected?
+In this webinar, Finance Magnates and iSAM Securities explore the less visible sources of broker P&L leakage, from negative balance protection abuse and swap exploitation to cross-broker hedging.
+The session examines why individual trading accounts can appear legitimate while revealing more complex patterns when viewed across brokers, and why single-broker monitoring may not be enough to identify these risks.
+Key topics covered:
+- How negative balance protection abuse can create unexpected broker losses.
+- How traders exploit swaps and pricing differences.
+- What cross-broker hedging looks like and why it can be difficult to detect.
+- Why account-level monitoring may miss wider trading patterns.
+- How brokers can improve visibility into hidden trading risks and protect their P&L.
+Speakers:
+Harry Lipscomb | Quantitative Analyst, iSAM Securities
+Ashwitha Bingumalla | Product Manager, iSAM Securities
+Watch the full webinar to explore where broker P&L leaks occur and how better monitoring can help identify risks that might otherwise go unnoticed.
+Organised by Finance Magnates in collaboration with iSAM Securities.
+#FinanceMagnates #iSAMSecurities #BrokerRisk #TradingRisk #RiskManagement #Forex
 More Videos
+XTB Secures Lithuanian Licence; Trade Set Go Attracts The5ers Clients
+XTB Secures Lithuanian Licence; Trade Set Go Attracts The5ers Clients
+XTB Secures Lithuanian Licence; Trade Set Go Attracts The5ers Clients
+XTB Secures Lithuanian Licence; Trade Set Go Attracts The5ers Clients
+XTB Secures Lithuanian Licence; Trade Set Go Attracts The5ers Clients
+XTB Secures Lithuanian Licence; Trade Set Go Attracts The5ers Clients
+Today’s financial news recap covers XTB secures a Lithuanian licence, Trade Set Go attracts clients from The5ers, Darwinex UK reports a loss, and GTN Europe joins the London Stock Exchange.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB secures a Lithuanian licence, Trade Set Go attracts clients from The5ers, Darwinex UK reports a loss, and GTN Europe joins the London Stock Exchange.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB secures a Lithuanian licence, Trade Set Go attracts clients from The5ers, Darwinex UK reports a loss, and GTN Europe joins the London Stock Exchange.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB secures a Lithuanian licence, Trade Set Go attracts clients from The5ers, Darwinex UK reports a loss, and GTN Europe joins the London Stock Exchange.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB secures a Lithuanian licence, Trade Set Go attracts clients from The5ers, Darwinex UK reports a loss, and GTN Europe joins the London Stock Exchange.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB secures a Lithuanian licence, Trade Set Go attracts clients from The5ers, Darwinex UK reports a loss, and GTN Europe joins the London Stock Exchange.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
+Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
+Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
+Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
+Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
+Industry Talks | Rainer Fuchsluger | AI, Trading Tech & Global Markets | FM London Summit 2026
+How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
+In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
+#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
+How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
+In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
+#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
+How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
+In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
+#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
+How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
+In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
+#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
+How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
+In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
+#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
+How is AI reshaping trading technology, and what do brokers need to navigate the next stage of industry evolution?
+In this conversation, Rainer Fuchsluger, Global Group CEO at Devexperts, shares his perspective on AI adoption in financial services, the role of trusted market data, and the evolving technology needs of brokers. He discusses how AI is improving engineering efficiency, where its applications in trading remain limited by risk and governance concerns, and how Devexperts is helping clients adopt new technologies responsibly. He also explores growth opportunities in Asia, the importance of local relationships, and what the company's next chapter of innovation could bring.
+#Devexperts #AI #TradingTechnology #Fintech #TradingPlatforms #MarketData #Brokers #FMLS #FinanceMagnates #FinancialMarkets
 Kathy Lien Plans Ranking Overhaul at Prop Firm Match; Capital.com Enters Canada
 Kathy Lien Plans Ranking Overhaul at Prop Firm Match; Capital.com Enters Canada
 Kathy Lien Plans Ranking Overhaul at Prop Firm Match; Capital.com Enters Canada
@@ -420,150 +528,6 @@ This session gathers banks, custodians, asset managers and fintechs with stablec
 - How banks, custodians and investment firms hold stablecoins, and what FCA and MiCA rules expect on safeguarding
 - Using stablecoins for client funds, collateral and treasury, from issuer selection to settlement
 - Which use cases come next across investing, payments and trading
-Global Transactions, Local Rules: Closing Fraud Detection Gaps | Finance Magnates x Shufti
-Global Transactions, Local Rules: Closing Fraud Detection Gaps | Finance Magnates x Shufti
-Global Transactions, Local Rules: Closing Fraud Detection Gaps | Finance Magnates x Shufti
-Global Transactions, Local Rules: Closing Fraud Detection Gaps | Finance Magnates x Shufti
-Global Transactions, Local Rules: Closing Fraud Detection Gaps | Finance Magnates x Shufti
-Global Transactions, Local Rules: Closing Fraud Detection Gaps | Finance Magnates x Shufti
-How can businesses maintain effective fraud detection across multiple markets while accounting for local regulatory and operational requirements?
-In this on-demand webinar, Finance Magnates and Shufti bring together industry experts to explore how businesses can close fraud detection gaps through global rule libraries, local configuration and controlled deployment.
-The session covers:
-- Why translating monitoring policies into live rules becomes challenging across markets and teams.
-- How global rule libraries can be adapted to local jurisdictions, products and payment contexts.
-- The role of sandbox testing and supporting evidence in validating rules before deployment.
-- How no-code configuration and AI-assisted rule building can streamline preparation while keeping approval and deployment decisions under human control.
-Speakers:
-Daniela Marin | Senior Product Marketing Manager, Shufti:
-Daniela brings experience spanning fraud and identity, risk intelligence, cybersecurity and B2B technology.
-Natalia Gburzyńska | Deputy MLRO, Senior Financial Crime Compliance Manager, Revolut:
-Natalia brings extensive experience in financial crime compliance, regulatory oversight and risk management, specialising in regulatory audits, financial crime typologies and strengthening risk controls.
-Watch the full webinar to explore how businesses can make fraud detection more adaptable across markets without compromising control over deployment.
-Organised by Finance Magnates in collaboration with Shufti.
-#FraudDetection #FinancialCompliance #RiskManagement
-How can businesses maintain effective fraud detection across multiple markets while accounting for local regulatory and operational requirements?
-In this on-demand webinar, Finance Magnates and Shufti bring together industry experts to explore how businesses can close fraud detection gaps through global rule libraries, local configuration and controlled deployment.
-The session covers:
-- Why translating monitoring policies into live rules becomes challenging across markets and teams.
-- How global rule libraries can be adapted to local jurisdictions, products and payment contexts.
-- The role of sandbox testing and supporting evidence in validating rules before deployment.
-- How no-code configuration and AI-assisted rule building can streamline preparation while keeping approval and deployment decisions under human control.
-Speakers:
-Daniela Marin | Senior Product Marketing Manager, Shufti:
-Daniela brings experience spanning fraud and identity, risk intelligence, cybersecurity and B2B technology.
-Natalia Gburzyńska | Deputy MLRO, Senior Financial Crime Compliance Manager, Revolut:
-Natalia brings extensive experience in financial crime compliance, regulatory oversight and risk management, specialising in regulatory audits, financial crime typologies and strengthening risk controls.
-Watch the full webinar to explore how businesses can make fraud detection more adaptable across markets without compromising control over deployment.
-Organised by Finance Magnates in collaboration with Shufti.
-#FraudDetection #FinancialCompliance #RiskManagement
-How can businesses maintain effective fraud detection across multiple markets while accounting for local regulatory and operational requirements?
-In this on-demand webinar, Finance Magnates and Shufti bring together industry experts to explore how businesses can close fraud detection gaps through global rule libraries, local configuration and controlled deployment.
-The session covers:
-- Why translating monitoring policies into live rules becomes challenging across markets and teams.
-- How global rule libraries can be adapted to local jurisdictions, products and payment contexts.
-- The role of sandbox testing and supporting evidence in validating rules before deployment.
-- How no-code configuration and AI-assisted rule building can streamline preparation while keeping approval and deployment decisions under human control.
-Speakers:
-Daniela Marin | Senior Product Marketing Manager, Shufti:
-Daniela brings experience spanning fraud and identity, risk intelligence, cybersecurity and B2B technology.
-Natalia Gburzyńska | Deputy MLRO, Senior Financial Crime Compliance Manager, Revolut:
-Natalia brings extensive experience in financial crime compliance, regulatory oversight and risk management, specialising in regulatory audits, financial crime typologies and strengthening risk controls.
-Watch the full webinar to explore how businesses can make fraud detection more adaptable across markets without compromising control over deployment.
-Organised by Finance Magnates in collaboration with Shufti.
-#FraudDetection #FinancialCompliance #RiskManagement
-How can businesses maintain effective fraud detection across multiple markets while accounting for local regulatory and operational requirements?
-In this on-demand webinar, Finance Magnates and Shufti bring together industry experts to explore how businesses can close fraud detection gaps through global rule libraries, local configuration and controlled deployment.
-The session covers:
-- Why translating monitoring policies into live rules becomes challenging across markets and teams.
-- How global rule libraries can be adapted to local jurisdictions, products and payment contexts.
-- The role of sandbox testing and supporting evidence in validating rules before deployment.
-- How no-code configuration and AI-assisted rule building can streamline preparation while keeping approval and deployment decisions under human control.
-Speakers:
-Daniela Marin | Senior Product Marketing Manager, Shufti:
-Daniela brings experience spanning fraud and identity, risk intelligence, cybersecurity and B2B technology.
-Natalia Gburzyńska | Deputy MLRO, Senior Financial Crime Compliance Manager, Revolut:
-Natalia brings extensive experience in financial crime compliance, regulatory oversight and risk management, specialising in regulatory audits, financial crime typologies and strengthening risk controls.
-Watch the full webinar to explore how businesses can make fraud detection more adaptable across markets without compromising control over deployment.
-Organised by Finance Magnates in collaboration with Shufti.
-#FraudDetection #FinancialCompliance #RiskManagement
-How can businesses maintain effective fraud detection across multiple markets while accounting for local regulatory and operational requirements?
-In this on-demand webinar, Finance Magnates and Shufti bring together industry experts to explore how businesses can close fraud detection gaps through global rule libraries, local configuration and controlled deployment.
-The session covers:
-- Why translating monitoring policies into live rules becomes challenging across markets and teams.
-- How global rule libraries can be adapted to local jurisdictions, products and payment contexts.
-- The role of sandbox testing and supporting evidence in validating rules before deployment.
-- How no-code configuration and AI-assisted rule building can streamline preparation while keeping approval and deployment decisions under human control.
-Speakers:
-Daniela Marin | Senior Product Marketing Manager, Shufti:
-Daniela brings experience spanning fraud and identity, risk intelligence, cybersecurity and B2B technology.
-Natalia Gburzyńska | Deputy MLRO, Senior Financial Crime Compliance Manager, Revolut:
-Natalia brings extensive experience in financial crime compliance, regulatory oversight and risk management, specialising in regulatory audits, financial crime typologies and strengthening risk controls.
-Watch the full webinar to explore how businesses can make fraud detection more adaptable across markets without compromising control over deployment.
-Organised by Finance Magnates in collaboration with Shufti.
-#FraudDetection #FinancialCompliance #RiskManagement
-How can businesses maintain effective fraud detection across multiple markets while accounting for local regulatory and operational requirements?
-In this on-demand webinar, Finance Magnates and Shufti bring together industry experts to explore how businesses can close fraud detection gaps through global rule libraries, local configuration and controlled deployment.
-The session covers:
-- Why translating monitoring policies into live rules becomes challenging across markets and teams.
-- How global rule libraries can be adapted to local jurisdictions, products and payment contexts.
-- The role of sandbox testing and supporting evidence in validating rules before deployment.
-- How no-code configuration and AI-assisted rule building can streamline preparation while keeping approval and deployment decisions under human control.
-Speakers:
-Daniela Marin | Senior Product Marketing Manager, Shufti:
-Daniela brings experience spanning fraud and identity, risk intelligence, cybersecurity and B2B technology.
-Natalia Gburzyńska | Deputy MLRO, Senior Financial Crime Compliance Manager, Revolut:
-Natalia brings extensive experience in financial crime compliance, regulatory oversight and risk management, specialising in regulatory audits, financial crime typologies and strengthening risk controls.
-Watch the full webinar to explore how businesses can make fraud detection more adaptable across markets without compromising control over deployment.
-Organised by Finance Magnates in collaboration with Shufti.
-#FraudDetection #FinancialCompliance #RiskManagement
-Misses The MARC? Crypto amid FCA Rules & MiCA Opportunities
-Misses The MARC? Crypto amid FCA Rules & MiCA Opportunities
-Misses The MARC? Crypto amid FCA Rules & MiCA Opportunities
-Misses The MARC? Crypto amid FCA Rules & MiCA Opportunities
-Misses The MARC? Crypto amid FCA Rules & MiCA Opportunities
-Misses The MARC? Crypto amid FCA Rules & MiCA Opportunities
-Since MiCA came into force, a steady stream of brokers and providers has relocated licenses to Cyprus, Lithuania, and beyond. At the same time, FCA Consumer Duty has raised the cost and complexity of serving UK retail clients. The result is an industry that is quietly redistributing itself across jurisdictions.
-This session gathers executives in and out of the UK for a candid reckoning with the its place in the trading industry.
-Topics in focus:
-- Where are trading, fintech, and crypto firms are setting their sights in 2027?
-- Has FCA Consumer Duty made the UK more expensive to serve than EU?
-- What firms that relocated gained and lost, beyond the tax line?
-- Where London’s gravitational pull still holds, and where it no longer does?
-Since MiCA came into force, a steady stream of brokers and providers has relocated licenses to Cyprus, Lithuania, and beyond. At the same time, FCA Consumer Duty has raised the cost and complexity of serving UK retail clients. The result is an industry that is quietly redistributing itself across jurisdictions.
-This session gathers executives in and out of the UK for a candid reckoning with the its place in the trading industry.
-Topics in focus:
-- Where are trading, fintech, and crypto firms are setting their sights in 2027?
-- Has FCA Consumer Duty made the UK more expensive to serve than EU?
-- What firms that relocated gained and lost, beyond the tax line?
-- Where London’s gravitational pull still holds, and where it no longer does?
-Since MiCA came into force, a steady stream of brokers and providers has relocated licenses to Cyprus, Lithuania, and beyond. At the same time, FCA Consumer Duty has raised the cost and complexity of serving UK retail clients. The result is an industry that is quietly redistributing itself across jurisdictions.
-This session gathers executives in and out of the UK for a candid reckoning with the its place in the trading industry.
-Topics in focus:
-- Where are trading, fintech, and crypto firms are setting their sights in 2027?
-- Has FCA Consumer Duty made the UK more expensive to serve than EU?
-- What firms that relocated gained and lost, beyond the tax line?
-- Where London’s gravitational pull still holds, and where it no longer does?
-Since MiCA came into force, a steady stream of brokers and providers has relocated licenses to Cyprus, Lithuania, and beyond. At the same time, FCA Consumer Duty has raised the cost and complexity of serving UK retail clients. The result is an industry that is quietly redistributing itself across jurisdictions.
-This session gathers executives in and out of the UK for a candid reckoning with the its place in the trading industry.
-Topics in focus:
-- Where are trading, fintech, and crypto firms are setting their sights in 2027?
-- Has FCA Consumer Duty made the UK more expensive to serve than EU?
-- What firms that relocated gained and lost, beyond the tax line?
-- Where London’s gravitational pull still holds, and where it no longer does?
-Since MiCA came into force, a steady stream of brokers and providers has relocated licenses to Cyprus, Lithuania, and beyond. At the same time, FCA Consumer Duty has raised the cost and complexity of serving UK retail clients. The result is an industry that is quietly redistributing itself across jurisdictions.
-This session gathers executives in and out of the UK for a candid reckoning with the its place in the trading industry.
-Topics in focus:
-- Where are trading, fintech, and crypto firms are setting their sights in 2027?
-- Has FCA Consumer Duty made the UK more expensive to serve than EU?
-- What firms that relocated gained and lost, beyond the tax line?
-- Where London’s gravitational pull still holds, and where it no longer does?
-Since MiCA came into force, a steady stream of brokers and providers has relocated licenses to Cyprus, Lithuania, and beyond. At the same time, FCA Consumer Duty has raised the cost and complexity of serving UK retail clients. The result is an industry that is quietly redistributing itself across jurisdictions.
-This session gathers executives in and out of the UK for a candid reckoning with the its place in the trading industry.
-Topics in focus:
-- Where are trading, fintech, and crypto firms are setting their sights in 2027?
-- Has FCA Consumer Duty made the UK more expensive to serve than EU?
-- What firms that relocated gained and lost, beyond the tax line?
-- Where London’s gravitational pull still holds, and where it no longer does?
 See all videos
 ADVERTISEMENT
 About Us

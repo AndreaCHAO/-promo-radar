@@ -2,9 +2,6 @@ Annual Interest on Free Margin | Interest Rates | IFCM
 NetTradeX for IFC Markets
 Trading App
 Download
-1 Notification
-New trading schedule for US stocks and ETF
-See News
 Global
 Russian
 Farsi
@@ -178,7 +175,7 @@ Spreads from 0.0 pip
 Stop Out Level - Only 10%
 Ready to Trade?
 Open Account
-Trade Anthropic Stocks Now
+Trade US Stocks
 Trade Now
 Company
 About us
