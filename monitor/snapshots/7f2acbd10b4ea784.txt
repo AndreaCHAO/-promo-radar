@@ -66,6 +66,7 @@ Cuenta demo
 Empresa
 Organización
 Sobre nosotros
+Blog
 Soporte
 Centro de ayuda
 Contáctanos
@@ -279,6 +280,7 @@ Cuenta demo
 Empresa
 Organización
 Sobre nosotros
+Blog
 Soporte
 Centro de ayuda
 Contáctanos
