@@ -279,7 +279,7 @@ Deals
 The buying price is used for making buy open deals and from the sell word is used for making sell open deals.
 From the sell word is used for a buy position (meaning sell). From the buy word is used for closing a sell position (meaning buy).
 Open deals commission
-2.10. All the positions that remain open till the server time 01:59:59 are subject to swap. The client must refer to the symbol’s characteristics at the MetaTrader to be aware of the swap value.
+2.10. All the positions that remain open till the server time 23:59:59 are subject to swap. The client must refer to the symbol’s characteristics at the MetaTrader to be aware of the swap value.
 Modifications before market closing
 2.11. Please remember that on holidays and in volatile market conditions, if any position closes or is modified in the micro account one hour before trades end, the company based on its exclusive options may change the leverage for all the symbols. However, before the start of the next trading period, leverage adjusts again based on the volume of all the account’s open positions.
 2.12. The company based on an exclusive option, may with previous notification to the client, extend these modifications till any time after market opening that recognizes it is essential.
