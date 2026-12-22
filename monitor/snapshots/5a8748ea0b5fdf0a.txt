@@ -79,18 +79,21 @@ Bahasa Indonesia
 हिन्दी
 O‘zbekcha
 Қазақша
-{{item.desc}}
-{{item.btn}}
 1">
-changeTab(index,e)">{{item}}
-{{ selectedLabel }}
-{{ item.label }}
-initMobileTabWrapper(index,item,e)"
-{{ item.label }}
-{{ item.activity_status_label }}
-{{ item.btnWord || 'Más información'}}
+changeTab(index,e)" v-text="item">
+initMobileTabWrapper(index,item,e)" v-text="item.label">
+Trading navideño con EBC
+0 Comisiones, 0 Swaps
+Programa de Crecimiento de Director de Fondos
+Programa de Incentivos para Creadores
+EBC se Asocia con Trading View para Conectarte con los Mercados Globales
+El Mejor Entorno de Trading
+Acceso gratuito al flujo de órdenes
+Promoción especial: deposita y gana un iPhone 17
+Opera para ganar entradas para el Barça: vive en persona un partido en casa del Barça
+Protege el Amazonas con cada operación
+Su siguiente iPhone le espera en EBC
 1">
-{{item == 0?'...':item}}
 Productos de Trading
 Commodities
 Forex

@@ -182,7 +182,6 @@ MetaTrader 4
 TradingView
 Copy Trading
 Demo Trading
-Forex VPS
 Academy
 Overview
 Courses

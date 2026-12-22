@@ -37,6 +37,7 @@ US500 6,284 ▲ 0.21%
 Market news
 What is moving the markets
 All news
+Commodities · Oil Two ships set ablaze in Hormuz, tanker hit off Iraq: what it means for oil 21 December 2026
 Stocks · Tesla Tesla shares post strong weekly gain after EU self-driving approval 20 December 2026
 Stocks · Oracle Oracle shares rally all week on cloud beat and AI funding plan 20 December 2026
 Crypto · Ether Ether leads crypto rebound as short sellers are squeezed, bitcoin follows 19 December 2026
@@ -46,7 +47,6 @@ Stocks · Nvidia Nvidia stock surges after Lutnick Senate hearing on China chip 
 Metals · Silver Silver leads metals rebound as dollar eases from 21 -month high 17 December 2026
 Commodities · Oil Oil extends gains as drones hit tankers near Hormuz, Fujairah and Basra 17 December 2026
 Central banks · Federal Reserve Fed's Williams sees more rate hikes in 2027 as AI keeps inflation high 16 December 2026
-Indices · Wall Street Dow sheds 786 points as oil slump hits energy stocks; Oracle jumps 16 December 2026
 0.0 *
 Pips — spreads from
 1:3000 †

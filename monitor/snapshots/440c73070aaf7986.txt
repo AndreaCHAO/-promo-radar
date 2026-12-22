@@ -41,7 +41,7 @@ Yes, as ordinary risk management. Clause 35.1(a) of the Terms prohibits only off
 Can I use Expert Advisors and automated trading?
 Yes, on all accounts. Clause 33.1 of the Terms states: “You may use an expert advisor or other automated trading software at your own risk.” Several review sites claim TNFX prohibits EAs. That is incorrect.
 Is there a deposit bonus?
-50% on the first $1,000 deposited and 20% above that, capped at $10,000 over the life of the account. It applies to the Standard account. There is no welcome bonus and no no-deposit bonus.
+50% on the first $1,000 deposited and 20% above that, capped at $10,000 over the life of the account. It applies to the Standard account and depends on your registered country; the deposit page shows whether it applies before you confirm. There is no welcome bonus and no no-deposit bonus.
 How do withdrawals work?
 A withdrawal is a request you make in the client portal. It is reviewed before it is paid, and it is paid to a method in your own name. Funds are returned by the method used to deposit . Where that is not possible, they are released only to an account proven to belong to the client. The destination of funds must match their origin , or be an account demonstrated to be the client's own — a withdrawal cannot be used to move value to a third party. This is clauses 5 and 6 of the Terms. Q-Card and Zain Cash accept deposits only : money that came in through either is paid out through Ovadot or Ptop, in your own name. Withdrawals and internal transfers are paused from Friday 23:45 to Monday 01:15 (Mecca time) while the market is closed; deposits stay open all weekend.
 What happens if my account balance goes negative?

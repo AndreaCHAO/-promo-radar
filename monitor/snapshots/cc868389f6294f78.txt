@@ -92,14 +92,14 @@ Pontos Principais Deste Artigo
 Análises mais recentes do mercado financeiro
 Leia mais
 Notícias do Mercado Hoje
-Perspectiva mensal da ação da Moderna: o que o pedido de registro para melanoma pode mudar
-Dec 18. 2026
-Notícias do Mercado Hoje
-Perspectiva mensal da ação da Intel: o que os resultados do 4º tri e a CES podem mudar
-Dec 18. 2026
-Notícias do Mercado Hoje
-Perspectiva mensal da ação da Dell: o que o balanço do 4º tri pode mudar
-Dec 18. 2026
+Perspectiva do preço da ação da Micron: o que o PCE de 23 de dezembro pode mudar
+Dec 21. 2026
+Forex
+Perspectiva semanal do AUD/USD: o que a ata do RBA pode mudar
+Dec 21. 2026
+Forex
+Perspectiva semanal do USD/JPY: o que os dados de inflação de Tóquio podem mudar
+Dec 21. 2026
 Tags de Análise de Mercado
 # Notícias do USD
 # Notícias do USDCAD
@@ -112,14 +112,14 @@ Tags de Análise de Mercado
 # Notícias de Trading de Moedas
 # Notícias do AUDUSD
 Artigos relacionados
+Perspectiva do preço da ação da Micron: o que o PCE de 23 de dezembro pode mudar
+Perspectiva semanal do AUD/USD: o que a ata do RBA pode mudar
+Perspectiva semanal do USD/JPY: o que os dados de inflação de Tóquio podem mudar
+Perspectiva semanal do Dow Jones: o que os dados de inflação PCE de quarta-feira podem mudar
+Perspectiva semanal do preço do ouro: o que os dados de inflação PCE dos EUA de quarta-feira podem mudar
+Perspectiva semanal do EUR/USD: o que os dados de inflação dos EUA de quarta-feira podem mudar
+Perspectiva semanal do índice do dólar: o que a semana do Natal pode mudar
 Perspectiva mensal da ação da Moderna: o que o pedido de registro para melanoma pode mudar
-Perspectiva mensal da ação da Intel: o que os resultados do 4º tri e a CES podem mudar
-Perspectiva mensal da ação da Dell: o que o balanço do 4º tri pode mudar
-Perspectiva mensal da ação do Google: o que os resultados do 4º trimestre podem mudar
-Perspectiva mensal da ação da AMD: o que os chips para a China e a CES podem mudar
-Perspectiva da bolsa para 2027: o que a reunião do Fed de janeiro pode mudar
-Haverá um rally de Papai Noel este ano após o repique de dois dias?
-Perspectiva semanal do AUD/JPY: o que a decisão do BoJ pode mudar
 +1 (345) 7691640
 [email protected]
 Trading
@@ -135,7 +135,6 @@ MetaTrader 4
 TradingView
 Copy Trading
 Trading Demo
-Forex VPS
 Mercados
 Forex
 Matérias-Primas
