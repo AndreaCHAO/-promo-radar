@@ -66,7 +66,6 @@ Educación
 Academia PU Prime
 PU Community
 Quiz
-Es Webinar
 Webinar
 Tutorial en Video
 E-books
@@ -128,7 +127,6 @@ Educación
 Academia PU Prime
 PU Community
 Quiz
-Es Webinar
 Webinar
 Tutorial en Video
 E-books

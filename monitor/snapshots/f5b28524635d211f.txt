@@ -1,13 +1,7 @@
 Earn the highest monthly commission and win a prize! | LiteFinance
-Please note:
-Your country is identified as United States
-LiteFinance Global LLC does not provide brokerage services in your country.
-By continuing to use the https://www.litefinance.org website, you confirm that all programs and services are accessible to you for informational purposes only and are not an invitation to sign up.
-Stay on LiteFinance Global LLC site
 Live Chat
 EN Indonesian
 Русский
-فارسی
 မြန်မာ
 Thai
 العربية
@@ -19,7 +13,6 @@ Login
 Registration
 English Indonesian
 Русский
-فارسی
 မြန်မာ
 Thai
 العربية
@@ -141,26 +134,26 @@ Results of the previous contest
 Registered partners (on next contest)
 Current contest | 0:00, 1 December 2026
 Ranking Nickname Commission Rate Prize sum
-1 Jadarylo 14816.29 $1000
-2 suardd 14800.01 $500
-3 Phoenixman 14778.04 $250
-4 kastto89 11817.07 $150
-5 Hothinh 7581.96 $100
-6 zzzzzzzzzzzzzzz 7168.52 $50
-7 aurago 5471.43 $50
-8 PFOREX 4116.09 $50
-9 Vanalano 3789.73 $50
-10 Rezaeagle 3392.53 $50
-11 Azamikia 2772.85 $20
-12 ehkam 2679.14 $20
-13 Dodz_Trade 2280.68 $20
+1 Jadarylo 16237.82 $1000
+2 suardd 16076.27 $500
+3 Phoenixman 16067.48 $250
+4 kastto89 12768.2 $150
+5 zzzzzzzzzzzzzzz 8072.63 $100
+6 Hothinh 7756.95 $50
+7 aurago 5542.47 $50
+8 PFOREX 4292.1 $50
+9 Vanalano 3916.73 $50
+10 Rezaeagle 3546.71 $50
+11 Azamikia 2891.33 $20
+12 ehkam 2779.54 $20
+13 Dodz_Trade 2282.9 $20
 14 Dung49 1688.66 $20
-15 Adunis 1550.61 $20
-16 BOXTrader 1467.63 $10
-17 institutional_data 1458.13 $10
-18 Mohammadamin 1366.54 $10
-19 SamYa 1286.37 $10
-20 Aliiiiiii2345 1137.35 $10
+15 institutional_data 1628.65 $20
+16 Adunis 1582.51 $10
+17 BOXTrader 1504.13 $10
+18 Mohammadamin 1446.29 $10
+19 SamYa 1319.05 $10
+20 Aliiiiiii2345 1181.21 $10
 Terms and conditions
 1. Participation terms, contest period
 1.1. The “LiteFinance’s Successful Partner” contest runs from the first day of each month, 00:00:00, until the last day of each month, 23:59:59 (server time specified, indicated in the trading platform).

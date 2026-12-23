@@ -33,7 +33,7 @@ Yes, and it is available on request on every account type — Standard, Cent, Tu
 Which trading platforms are available?
 MetaTrader 4 and MetaTrader 5 , both full versions, on desktop, mobile and web. There is no proprietary platform.
 How many instruments can I trade?
-Over 1,000 tradable instruments across MetaTrader 4 and MetaTrader 5 — forex, metals, indices, energy, cryptocurrencies and share CFDs.
+Over 150 tradable instruments across MetaTrader 4 and MetaTrader 5 — forex, metals, indices, energy, cryptocurrencies and share CFDs.
 Is scalping allowed?
 Yes. No minimum holding time is imposed. Some review sites state otherwise.
 Is hedging allowed?

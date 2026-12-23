@@ -37,6 +37,8 @@ US500 6,284 ▲ 0.21%
 Market news
 What is moving the markets
 All news
+Metals · Silver Silver falls for a third day as US yields top 5% and the dollar stays firm 22 December 2026
+Commodities · Oil Oil holds gains as Iran says more tankers hit mines in Hormuz 22 December 2026
 Commodities · Oil Two ships set ablaze in Hormuz, tanker hit off Iraq: what it means for oil 21 December 2026
 Stocks · Tesla Tesla shares post strong weekly gain after EU self-driving approval 20 December 2026
 Stocks · Oracle Oracle shares rally all week on cloud beat and AI funding plan 20 December 2026
@@ -45,8 +47,6 @@ Indices · Wall Street US stocks rise for third day, end week higher as tech and
 Stocks · Qualcomm Qualcomm confirms global job cuts, about 5% of Alphawave staff to go 18 December 2026
 Stocks · Nvidia Nvidia stock surges after Lutnick Senate hearing on China chip sales 18 December 2026
 Metals · Silver Silver leads metals rebound as dollar eases from 21 -month high 17 December 2026
-Commodities · Oil Oil extends gains as drones hit tankers near Hormuz, Fujairah and Basra 17 December 2026
-Central banks · Federal Reserve Fed's Williams sees more rate hikes in 2027 as AI keeps inflation high 16 December 2026
 0.0 *
 Pips — spreads from
 1:3000 †
@@ -75,7 +75,7 @@ Award-winning broker
 Seven international awards since 2020, from Dubai to Cairo — including Best ECN Broker in the Middle East.
 Markets
 Trade the assets this region moves
-Gold in the Asian session, majors at the London open, indices and oil around the clock — 100+ CFDs across six asset classes, with swap-free available on request.
+Gold in the Asian session, majors at the London open, indices and oil around the clock — 150+ CFDs across six asset classes, with swap-free available on request.
 All markets
 Metals
 Forex
@@ -266,7 +266,7 @@ Create your Traders Room profile in minutes — the process is as uncomplicated 
 Verify & fund
 Deposit with one of the methods listed for your country in the Traders Room, and upload your ID. Verification is needed before your first withdrawal.
 Trade
-Log in to MT4 or MT5 and access 100+ instruments — gold, forex, indices, oil and crypto CFDs.
+Log in to MT4 or MT5 and access 150+ instruments — gold, forex, indices, oil and crypto CFDs.
 Recognition
 Awarded across the region, year after year
 Best ECN Broker in the Middle East Dubai · won twice, 2020 & 2022
@@ -384,7 +384,7 @@ Vietnam
 Brazil
 Nigeria
 South Africa
-An award-winning forex and CFD broker built for traders in the Middle East and beyond — 100+ instruments on MT4 & MT5, with swap-free available on request.
+An award-winning forex and CFD broker built for traders in the Middle East and beyond — 150+ instruments on MT4 & MT5, with swap-free available on request.
 Trading
 Markets
 Account Types

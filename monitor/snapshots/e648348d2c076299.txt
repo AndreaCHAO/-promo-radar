@@ -188,7 +188,7 @@ c. Non-exchangeable, non-transferable, no cash alternative.
 d. To withdraw the rebate, clients must complete 10 standard lots for the USD 40 Cash Rebate Coupon or 20 standard lots for the USD 100 Cash Rebate Coupon through self-directed trades. There are no withdrawal restrictions on clients’ own deposits.
 *Self-directed trade excludes copy trade (copier).
 *Eligible trading volume: Only newly opened and closed positions after receiving the coupon qualify.
-Positions must be held for at least 5 minutes. For hedged positions, the trading volume of only one side will count towards the trading requirement. Trading products limited to Forex, Gold, Silver, Oil, and/or other trading products as determined by the company.
+Positions must be held for at least 5 minutes. For hedged positions, the trading volume of only one side will count towards the trading requirement. Trading products limited to Forex, Gold (excluding 247 gold) , Silver, Crude Oil, and/or other trading products as determined by the company.
 *The USD 40 and USD 100 Cash Rebate Coupons cannot be used together. Activating one will automatically forfeit the other.
 e. Cash rebate Coupon(s) are non-stackable. Clients may not combine previously acquired coupon(s) with those awarded through this promotion, regardless of their account balance
 f. For the purposes of this promotion, all amounts are denominated in U.S. dollars (or the equivalent in local currency) and will be settled based on the end-of-day (EOD) exchange rate
