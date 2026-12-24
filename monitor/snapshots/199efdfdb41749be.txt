@@ -27,6 +27,15 @@ Materias primas blandas
 ETF
 Bonos CFD
 Índices Sintéticos
+PRINCIPIANTE
+Cuenta demo
+PRUEBA AHORA
+STP estándar
+Cuenta Centavo
+Intercambio gratuito
+PROFESIONAL
+ECN SIN PROCESAR
+Premium Unlimited
 Herramientas
 Descripción general
 Nuestro conjunto de herramientas comerciales potentes e intuitivas
@@ -148,12 +157,15 @@ Meta Trader 4
 Web Trading
 comerciante web
 Cuentas comerciales
-Cuentas comerciales
-STP estándar
-ECN SIN PROCESAR
-Intercambio gratis
-Cuenta Centavo
+PRINCIPIANTE
 Cuenta demo
+PRUEBA AHORA
+STP estándar
+Cuenta Centavo
+Intercambio gratuito
+PROFESIONAL
+ECN SIN PROCESAR
+Premium Unlimited
 Comercio de copias
 Herramientas
 Descripción general

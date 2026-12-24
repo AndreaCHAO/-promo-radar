@@ -134,26 +134,26 @@ Results of the previous contest
 Registered partners (on next contest)
 Current contest | 0:00, 1 December 2026
 Ranking Nickname Commission Rate Prize sum
-1 Jadarylo 16237.82 $1000
-2 suardd 16076.27 $500
-3 Phoenixman 16067.48 $250
-4 kastto89 12768.2 $150
-5 zzzzzzzzzzzzzzz 8072.63 $100
-6 Hothinh 7756.95 $50
-7 aurago 5542.47 $50
-8 PFOREX 4292.1 $50
-9 Vanalano 3916.73 $50
-10 Rezaeagle 3546.71 $50
-11 Azamikia 2891.33 $20
-12 ehkam 2779.54 $20
-13 Dodz_Trade 2282.9 $20
-14 Dung49 1688.66 $20
-15 institutional_data 1628.65 $20
-16 Adunis 1582.51 $10
-17 BOXTrader 1504.13 $10
-18 Mohammadamin 1446.29 $10
-19 SamYa 1319.05 $10
-20 Aliiiiiii2345 1181.21 $10
+1 Jadarylo 17223.93 $1000
+2 suardd 17213.53 $500
+3 Phoenixman 17189.68 $250
+4 kastto89 13026.02 $150
+5 zzzzzzzzzzzzzzz 8124.27 $100
+6 Hothinh 7915.98 $50
+7 aurago 5603.04 $50
+8 PFOREX 4437.94 $50
+9 Vanalano 4264.74 $50
+10 Rezaeagle 3662.26 $50
+11 Azamikia 3027.57 $20
+12 ehkam 2880.8 $20
+13 Dodz_Trade 2467.66 $20
+14 institutional_data 1712.65 $20
+15 Dung49 1688.66 $20
+16 Adunis 1609.4 $10
+17 BOXTrader 1553.13 $10
+18 Mohammadamin 1527.96 $10
+19 SamYa 1358.03 $10
+20 Aliiiiiii2345 1262.94 $10
 Terms and conditions
 1. Participation terms, contest period
 1.1. The “LiteFinance’s Successful Partner” contest runs from the first day of each month, 00:00:00, until the last day of each month, 23:59:59 (server time specified, indicated in the trading platform).

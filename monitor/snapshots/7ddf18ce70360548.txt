@@ -27,6 +27,16 @@ Metais preciosos
 Commodities leves
 ETFs
 Títulos CFD
+INICIANTE
+Conta de
+demonstração
+EXPERIMENTE AGORA
+STP padrão
+Conta Cent
+Troca grátis
+PROFISSIONAL
+ECN BRUTO
+PRO ECN
 Ferramentas
 Visão geral
 Nosso conjunto de ferramentas de negociação poderosas e intuitivas
@@ -139,12 +149,16 @@ MetaTrader4
 Web Trading
 Webtrader
 Contas de negociação
-Contas de negociação
+INICIANTE
+Conta de
+demonstração
+EXPERIMENTE AGORA
 STP padrão
-ECN BRUTO
-Troca grátis
 Conta Cent
-Conta de demonstração
+Troca grátis
+PROFISSIONAL
+ECN BRUTO
+PRO ECN
 Negociação de cópias
 Ferramentas
 Visão geral

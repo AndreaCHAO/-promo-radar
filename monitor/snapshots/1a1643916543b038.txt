@@ -1,0 +1,944 @@
+“Cryptocurrencies as a Standalone Product Are Pure Speculation”: CMC Markets' CEO Peter Cruddas Says
+ADVERTISEMENT
+News
+Retail FX
+Institutional FX
+Fintech
+Payments
+Cryptocurrency
+Executives
+Thought Leadership
+Webinars
+Trending
+Education
+Academy
+Forex Education
+Cryptocurrency Education
+Fintech Education
+Industry Terms
+Directory
+Events
+Intelligence
+Intelligence Portal
+Quarterly Intelligence Reports
+Buy Latest Report
+Custom Reports
+Market
+Live Market Prices
+Economic Calendar
+What are you looking for?
+What are you looking for?
+Subscribe to our News & Services
+All News
+Retail FX
+Institutional FX
+Fintech
+Payments
+Cryptocurrency
+Executives
+Thought Leadership
+Webinars
+Trending
+Education
+Academy
+Forex Education
+Cryptocurrency Education
+Fintech Education
+Industry Terms
+Directory
+Events
+Intelligence
+Intelligence Portal
+Quarterly Intelligence Reports
+Buy Latest Report
+Custom Reports
+About Us
+Contact us
+Terms of Use
+Privacy
+Market
+Live Market Prices
+Economic Calendar
+Market News by
+Subscribe to our News & Services
+FM ALL News
+FM Crypto
+Follow us on Twitter
+Follow us on Linkedin
+FM Home
+Retail FX
+“Cryptocurrencies as a Standalone Product Are Pure Speculation”: CMC Markets' CEO Peter Cruddas Says
+“Cryptocurrencies as a Standalone Product Are Pure Speculation”: CMC Markets' CEO Peter Cruddas Says
+2026-12-23T20:28:00.000+02:00
+W e d n e s d a y , 2 3 / 1 2 / 2 0 2 6 | 1 8 : 2 8 G M T by
+Tareq Sikder
+“You won't need charts. It'll do it all for you,” Cruddas said at FM Summit London 2026, referring to AI's future role in market analysis.
+He predicted that stablecoins and multi-asset wallets will let people trade directly, bypassing exchanges.
+Retail FX
+retail
+CMC Markets Founder and CEO Peter Cruddas believes
+stablecoins could fundamentally change how financial markets operate, allowing
+investors to trade directly with one another through multi-asset wallets while
+bypassing traditional exchanges. He remains sceptical of cryptocurrencies as
+standalone investments but sees a more significant role for the technology
+behind them.
+Speaking with Jonathan Fine during Finance Magnates Summit London 2026, Cruddas outlined
+his expectations for the future of trading, the importance of technology
+investment and the challenges facing new brokerage businesses.
+"I'm a very, very big fan of stablecoin," Cruddas
+said. "I think cryptocurrencies as a standalone product are pure
+speculation."
+He expects financial markets to move towards a system in
+which buyers and sellers transact directly, using stablecoins to settle
+payments and receive assets through multi-asset wallets.
+"If you ask me in the next 10 years what's going to
+happen in the financial markets, I think we'll all be trading with each other
+directly using a multi-asset wallet using a stablecoin to buy and sell from
+each other," he said.
+Cruddas believes this could connect tens of millions of
+people worldwide, with transactions executed in real time and assets delivered
+directly to users' accounts.
+"That's, I think, the
+power of cryptos to be able to circumvent exchanges , real-time execution,
+instant settlement on your account," he said.
+His comments point to a distinction between his views on
+cryptocurrencies as speculative assets and his expectations for stablecoins as
+a potential payment and settlement mechanism.
+AI Could Change How Investors Trade
+Cruddas also expects artificial intelligence to speed up
+financial services operations and change how investors analyse markets.
+Asked about agentic trading and whether AI could increase
+trading volumes, he said the technology would help companies deliver products
+and services more quickly.
+"I've often said to people in the company, you know, if
+I had one wish, it would be to deliver what we deliver today, but doing it in a
+third of the time. And I think that's what AI is going to do," he said.
+Peter Cruddas (right) and Jonathan Fine (left)
+He also suggested that AI could reduce investors' reliance
+on traditional chart analysis.
+"Clearly, you
+can use AI to assess markets . You won't need charts. It'll do it all for
+you," he said.
+Rather than viewing AI as a replacement for existing trading
+infrastructure alone, Cruddas expects it to contribute to a wider shift towards
+direct transactions through multi-asset wallets.
+He did not disclose specific AI products or development
+plans at CMC.
+Technology Investment Over Marketing
+Reflecting on CMC's development, Cruddas said his
+willingness to invest in technology, even when it meant sacrificing short-term
+profits, had helped shape the business.
+He recalled disagreements with senior management when the
+company was developing its internet-based trading platform. Its finance
+director and company secretary had questioned the amount of money being spent
+on the project and suggested abandoning it.
+"They're spending all our profits on this internet
+business. Why not just carry on and have a great business?" he recalled
+them saying.
+Cruddas
+rejected the proposal and continued investing .
+"I said no, this internet thing will work. And I
+thought it's not a question of if it's going to work, it's a question of I'm
+going to make it work. I'm not going to let it fail," he said.
+He also recalled that some traders at the company opposed
+the project because they feared online trading would replace their roles.
+CMC has since grown from a business with around 40 employees
+to approximately 1,500 staff, with 14 to 15 offices worldwide, according to
+Cruddas. It also supplies technology to other financial services firms,
+including banks and brokers.
+Who Else Pays Brokers' Employees and Clients? Blockchain Makes It Visible
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+AI Plays Favourites: Just 10 Brokers Take 70% of Recommendations
+He said competitors had spent heavily on marketing to
+attract clients while CMC prioritised technology development.
+"I will sacrifice and have sacrificed profits over the
+last 10 years to develop our technology when competitors all they've done is
+gone out and done a thousand marketing jobs," he said.
+Cruddas added that CMC's business-to-business (B2B )
+operations were now its fastest-growing area. The company is also working with
+around 300 partners, according to his remarks.
+He said he had deliberately retained cash within the
+business rather than extracting it through dividends, allowing CMC to continue
+expanding its technology and operations.
+B2B Expansion Brings Different Risks
+Despite the growth opportunities, Cruddas described B2B as
+the most difficult part of his business to develop.
+Unlike direct retail trading, where a broker can observe the
+opening and closing of a client's positions, B2B technology providers receive
+flows from partner firms without necessarily knowing the underlying clients.
+"If you have a CFD or spread bet client that opens an
+account with you directly, that's closed-loop trading," he explained.
+"With B2B, the flows are coming in blind. It becomes
+various because you don't know who the clients are the other side."
+He said managing those flows creates additional challenges
+for brokers and technology providers.
+Cruddas also warned that the regulatory requirements facing
+new brokerage businesses have increased considerably since he founded CMC in
+At the time, he said, the company did not need a dedicated
+compliance department or the capital requirements imposed on financial services
+firms today.
+Starting
+a brokerage has consequently become more difficult , particularly for
+businesses without sufficient scale.
+"You need scale. We have scale. You need a lot of
+clients turning over a lot of business so you can aggregate and then manage
+it," he said.
+He suggested that new entrants would find it difficult to
+justify launching a brokerage under current regulatory conditions unless they
+operated in jurisdictions with lighter requirements.
+In a separate exchange, Cruddas was asked whether the online
+trading industry needed more or less regulation. His answer was brief:
+"Less."
+JUST IN: The Wall Street Journal gave four AI trading agents powered by Anthropic’s Claude $1,000 to try to beat the stock market, with the agents losing roughly a third of the initial investment. Despite representing just 20% of all trades, options accounted for 87% of total losses, in part due to wider bid-ask spreads and aggressive short-term trading strategies.
+— Liquid (@liquidtrading) December 20, 2026 CMC Looks Beyond CFDs and Spread Betting
+Cruddas also pushed back against the perception that CMC
+remains primarily a spread betting and CFD broker.
+He said the company was expanding into new products,
+including access to pre-IPO and post-IPO markets, warrants, certificates,
+24-hour trading and wealth management.
+"We are not a spread bet CFD broker. There's nothing
+wrong with being a spread bet CFD broker. That's where we started. But that's
+not who we are today," he said.
+He also argued that CMC's technology alone should be worth a
+substantial part of its current market capitalisation, which he considers
+undervalued.
+Cruddas said he had bought £5 million worth of CMC shares
+about a month before the discussion. He added that he had not sold shares since
+the company's 2016 IPO, apart from the minimum amount sold at the time of
+listing.
+He said the IPO had not been driven by a need to raise money
+for himself. Instead, it was intended to make it easier for CMC to develop
+relationships with banks and brokers internationally.
+Looking ahead, he expects higher profits and a larger market
+capitalisation, citing the company's expansion plans, new products and
+partnerships.
+A Business Built Around Disruption
+Cruddas attributed much of CMC's development to his
+willingness to challenge established practices and pursue ideas that
+competitors had not adopted.
+He recalled introducing commission-free share trading and
+developing the rolling cash spread bet, which he said addressed concerns about
+the wider spreads offered by some providers.
+He also said he did not spend much time monitoring
+competitors.
+"I don't care. You don't necessarily need to be first
+in the market to be the best. You just need to keep, you know, stick to your
+own agenda. I never worry about competitors. I never monitor competitors,"
+he said.
+For Cruddas, the ability to keep developing the business
+remains more important than maintaining its position in any single market.
+He said he had no plans to retire and continued to enjoy
+building CMC, adding that the company's evolution had been impossible to
+predict when he founded it in 1989, before the internet, smartphones and
+cryptocurrencies became part of everyday life.
+The discussion also touched on his political career.
+Cruddas, who co-founded the Vote Leave campaign, said his appointment to the
+House of Lords followed the Brexit referendum. He described his role there as
+an opportunity to contribute to financial services legislation.
+He said he continued to attend CMC's offices each morning,
+meeting the executive team before dividing his time between the business and
+parliamentary duties.
+Towards the end of the session, Cruddas shared a more
+personal account of his career. He revealed that he had written his
+autobiography himself, producing 90,000 words in 90 days after becoming
+dissatisfied with another businessman's autobiography.
+He has since completed a second book, The Other Side of
+the Trade , but said CMC colleagues had advised against publishing it
+because it contained too many trade secrets.
+The closing moments also brought a tribute from his wife,
+Fiona, who had written a poem for the company's IPO. Cruddas became visibly
+emotional when the poem was read aloud, describing his wife's support over more
+than four decades as one of the secrets of his success.
+For an industry that has undergone several waves of
+technological change since CMC's founding, Cruddas' central message was
+consistent: businesses must keep investing, adapt to new technology and avoid
+becoming too comfortable with their existing models. His expectations for
+stablecoins and AI suggest that he sees another significant shift in how
+financial markets operate ahead.
+CMC Markets Founder and CEO Peter Cruddas believes
+stablecoins could fundamentally change how financial markets operate, allowing
+investors to trade directly with one another through multi-asset wallets while
+bypassing traditional exchanges. He remains sceptical of cryptocurrencies as
+standalone investments but sees a more significant role for the technology
+behind them.
+Speaking with Jonathan Fine during Finance Magnates Summit London 2026, Cruddas outlined
+his expectations for the future of trading, the importance of technology
+investment and the challenges facing new brokerage businesses.
+"I'm a very, very big fan of stablecoin," Cruddas
+said. "I think cryptocurrencies as a standalone product are pure
+speculation."
+He expects financial markets to move towards a system in
+which buyers and sellers transact directly, using stablecoins to settle
+payments and receive assets through multi-asset wallets.
+"If you ask me in the next 10 years what's going to
+happen in the financial markets, I think we'll all be trading with each other
+directly using a multi-asset wallet using a stablecoin to buy and sell from
+each other," he said.
+Cruddas believes this could connect tens of millions of
+people worldwide, with transactions executed in real time and assets delivered
+directly to users' accounts.
+"That's, I think, the
+power of cryptos to be able to circumvent exchanges , real-time execution,
+instant settlement on your account," he said.
+His comments point to a distinction between his views on
+cryptocurrencies as speculative assets and his expectations for stablecoins as
+a potential payment and settlement mechanism.
+AI Could Change How Investors Trade
+Cruddas also expects artificial intelligence to speed up
+financial services operations and change how investors analyse markets.
+Asked about agentic trading and whether AI could increase
+trading volumes, he said the technology would help companies deliver products
+and services more quickly.
+"I've often said to people in the company, you know, if
+I had one wish, it would be to deliver what we deliver today, but doing it in a
+third of the time. And I think that's what AI is going to do," he said.
+Peter Cruddas (right) and Jonathan Fine (left)
+He also suggested that AI could reduce investors' reliance
+on traditional chart analysis.
+"Clearly, you
+can use AI to assess markets . You won't need charts. It'll do it all for
+you," he said.
+Rather than viewing AI as a replacement for existing trading
+infrastructure alone, Cruddas expects it to contribute to a wider shift towards
+direct transactions through multi-asset wallets.
+He did not disclose specific AI products or development
+plans at CMC.
+Technology Investment Over Marketing
+Reflecting on CMC's development, Cruddas said his
+willingness to invest in technology, even when it meant sacrificing short-term
+profits, had helped shape the business.
+He recalled disagreements with senior management when the
+company was developing its internet-based trading platform. Its finance
+director and company secretary had questioned the amount of money being spent
+on the project and suggested abandoning it.
+"They're spending all our profits on this internet
+business. Why not just carry on and have a great business?" he recalled
+them saying.
+Cruddas
+rejected the proposal and continued investing .
+"I said no, this internet thing will work. And I
+thought it's not a question of if it's going to work, it's a question of I'm
+going to make it work. I'm not going to let it fail," he said.
+He also recalled that some traders at the company opposed
+the project because they feared online trading would replace their roles.
+CMC has since grown from a business with around 40 employees
+to approximately 1,500 staff, with 14 to 15 offices worldwide, according to
+Cruddas. It also supplies technology to other financial services firms,
+including banks and brokers.
+Who Else Pays Brokers' Employees and Clients? Blockchain Makes It Visible
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+AI Plays Favourites: Just 10 Brokers Take 70% of Recommendations
+He said competitors had spent heavily on marketing to
+attract clients while CMC prioritised technology development.
+"I will sacrifice and have sacrificed profits over the
+last 10 years to develop our technology when competitors all they've done is
+gone out and done a thousand marketing jobs," he said.
+Cruddas added that CMC's business-to-business (B2B )
+operations were now its fastest-growing area. The company is also working with
+around 300 partners, according to his remarks.
+He said he had deliberately retained cash within the
+business rather than extracting it through dividends, allowing CMC to continue
+expanding its technology and operations.
+B2B Expansion Brings Different Risks
+Despite the growth opportunities, Cruddas described B2B as
+the most difficult part of his business to develop.
+Unlike direct retail trading, where a broker can observe the
+opening and closing of a client's positions, B2B technology providers receive
+flows from partner firms without necessarily knowing the underlying clients.
+"If you have a CFD or spread bet client that opens an
+account with you directly, that's closed-loop trading," he explained.
+"With B2B, the flows are coming in blind. It becomes
+various because you don't know who the clients are the other side."
+He said managing those flows creates additional challenges
+for brokers and technology providers.
+Cruddas also warned that the regulatory requirements facing
+new brokerage businesses have increased considerably since he founded CMC in
+At the time, he said, the company did not need a dedicated
+compliance department or the capital requirements imposed on financial services
+firms today.
+Starting
+a brokerage has consequently become more difficult , particularly for
+businesses without sufficient scale.
+"You need scale. We have scale. You need a lot of
+clients turning over a lot of business so you can aggregate and then manage
+it," he said.
+He suggested that new entrants would find it difficult to
+justify launching a brokerage under current regulatory conditions unless they
+operated in jurisdictions with lighter requirements.
+In a separate exchange, Cruddas was asked whether the online
+trading industry needed more or less regulation. His answer was brief:
+"Less."
+JUST IN: The Wall Street Journal gave four AI trading agents powered by Anthropic’s Claude $1,000 to try to beat the stock market, with the agents losing roughly a third of the initial investment. Despite representing just 20% of all trades, options accounted for 87% of total losses, in part due to wider bid-ask spreads and aggressive short-term trading strategies.
+— Liquid (@liquidtrading) December 20, 2026 CMC Looks Beyond CFDs and Spread Betting
+Cruddas also pushed back against the perception that CMC
+remains primarily a spread betting and CFD broker.
+He said the company was expanding into new products,
+including access to pre-IPO and post-IPO markets, warrants, certificates,
+24-hour trading and wealth management.
+"We are not a spread bet CFD broker. There's nothing
+wrong with being a spread bet CFD broker. That's where we started. But that's
+not who we are today," he said.
+He also argued that CMC's technology alone should be worth a
+substantial part of its current market capitalisation, which he considers
+undervalued.
+Cruddas said he had bought £5 million worth of CMC shares
+about a month before the discussion. He added that he had not sold shares since
+the company's 2016 IPO, apart from the minimum amount sold at the time of
+listing.
+He said the IPO had not been driven by a need to raise money
+for himself. Instead, it was intended to make it easier for CMC to develop
+relationships with banks and brokers internationally.
+Looking ahead, he expects higher profits and a larger market
+capitalisation, citing the company's expansion plans, new products and
+partnerships.
+A Business Built Around Disruption
+Cruddas attributed much of CMC's development to his
+willingness to challenge established practices and pursue ideas that
+competitors had not adopted.
+He recalled introducing commission-free share trading and
+developing the rolling cash spread bet, which he said addressed concerns about
+the wider spreads offered by some providers.
+He also said he did not spend much time monitoring
+competitors.
+"I don't care. You don't necessarily need to be first
+in the market to be the best. You just need to keep, you know, stick to your
+own agenda. I never worry about competitors. I never monitor competitors,"
+he said.
+For Cruddas, the ability to keep developing the business
+remains more important than maintaining its position in any single market.
+He said he had no plans to retire and continued to enjoy
+building CMC, adding that the company's evolution had been impossible to
+predict when he founded it in 1989, before the internet, smartphones and
+cryptocurrencies became part of everyday life.
+The discussion also touched on his political career.
+Cruddas, who co-founded the Vote Leave campaign, said his appointment to the
+House of Lords followed the Brexit referendum. He described his role there as
+an opportunity to contribute to financial services legislation.
+He said he continued to attend CMC's offices each morning,
+meeting the executive team before dividing his time between the business and
+parliamentary duties.
+Towards the end of the session, Cruddas shared a more
+personal account of his career. He revealed that he had written his
+autobiography himself, producing 90,000 words in 90 days after becoming
+dissatisfied with another businessman's autobiography.
+He has since completed a second book, The Other Side of
+the Trade , but said CMC colleagues had advised against publishing it
+because it contained too many trade secrets.
+The closing moments also brought a tribute from his wife,
+Fiona, who had written a poem for the company's IPO. Cruddas became visibly
+emotional when the poem was read aloud, describing his wife's support over more
+than four decades as one of the secrets of his success.
+For an industry that has undergone several waves of
+technological change since CMC's founding, Cruddas' central message was
+consistent: businesses must keep investing, adapt to new technology and avoid
+becoming too comfortable with their existing models. His expectations for
+stablecoins and AI suggest that he sees another significant shift in how
+financial markets operate ahead.
+Topics
+retail
+crypto
+stablecoin
+CMC Markets
+FMLS 2026
+Share this article
+Add as a preferred source on Google
+About the Author:
+Tareq Sikder
+2617 Articles
+50 Followers
+About the Author:
+Tareq Sikder
+Tareq is a financial writer with 15 years of experience covering global markets. His work spans technical analysis, forex broker reviews, and market sentiment, with a focus on topics relevant to retail traders. He joined Finance Magnates in 2023.
+At Finance Magnates, he serves as News Editor, covering retail forex and CFD brokers, cryptocurrency exchanges, fintech firms, and regulatory developments shaping the trading industry. He holds an Honours degree in Information Technology from Anfell College, London.
+Education:
+Honours degree Information Technology, Anfell College, London
+2617 Articles
+50 Followers
+Follow
+Finance Magnates Daily Update
+Get all the top financial news delivered straight to your inbox. Stay informed, stay ahead.
+Email
+By subscribing, you agree to our Terms of Use and Privacy Policy . You may unsubscribe at any time.
+This site is protected by reCAPTCHA and the Google
+Privacy Policy
+and
+Terms of Service
+apply.
+SIGN UP
+Most Viewed
+Prop Trading Is "Completely Unsustainable," Says Drew Niv
+Prop Trading Is "Completely Unsustainable," Says Drew Niv
+2027 Outlook: Could Gold Capture 85% of the CFD Market?
+2027 Outlook: Could Gold Capture 85% of the CFD Market?
+Latest News
+tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets
+Wednesday, 23/12/2026 | 20:49 GMT
+Short-Selling Broker TradeZero Launches 23/5 Trading, but Overnight Shorts Must Wait
+Wednesday, 23/12/2026 | 20:08 GMT
+CME’s $557 Data Fee May Spare Traders on Simulated Prop Accounts
+Wednesday, 23/12/2026 | 16:59 GMT
+Education Center
+Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
+Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
+Decarbonization and Climate Realities: Shaping the Future Investment Landscape
+Decarbonization and Climate Realities: Shaping the Future Investment Landscape
+Keep Reading
+4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
+7 Things We Wish Someone Had Told Us Before We Started Trading
+Trending
+AI Attacks and Quantum Threats Set Up Cybersecurity as the Next Nvidia Trade, XTB Says
+Wednesday, 23/12/2026 | 16:07 GMT
+RedStone Tracked 14 Equity Markets Open 24/7. Just 6.5% of Volume Came on Weekends
+Tuesday, 22/12/2026 | 21:51 GMT
+Finance Magnates Predictions 2027: Five Markets the Brokerage Industry Hopes Never Resolve Yes
+Thursday, 17/12/2026 | 12:17 GMT
+More from the Author
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
+Tuesday, 22/12/2026 | 17:43 GMT
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
+Monday, 21/12/2026 | 17:09 GMT
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+eToro and Bybit Become First Licensed Crypto Firms in Seychelles
+Monday, 21/12/2026 | 12:11 GMT
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
+Saturday, 19/12/2026 | 07:00 GMT
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
+Friday, 18/12/2026 | 17:43 GMT
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+KuCoin "Rejects" Russia Sanctions Allegations, Plans EU Legal Challenge
+Thursday, 17/12/2026 | 14:32 GMT
+Retail FX
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+Wednesday, 23/12/2026 | 12:59 GMT
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+Wednesday, 23/12/2026 | 12:00 GMT
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+Wednesday, 23/12/2026 | 11:17 GMT
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Wednesday, 23/12/2026 | 07:48 GMT
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+FINRA to Update Overnight Trading Warning as US Exchanges Open 23 Hours a Day
+Wednesday, 23/12/2026 | 07:23 GMT
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+ASIC Takes Its License Register Offline Until January 4 Over Cyber Risk
+Wednesday, 23/12/2026 | 06:58 GMT
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+Wednesday, 23/12/2026 | 12:59 GMT
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+No Expiry, No Weekends: Can CFD Brokers Keep Up with Perpetuals?
+Wednesday, 23/12/2026 | 12:00 GMT
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+Wednesday, 23/12/2026 | 11:17 GMT
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Wednesday, 23/12/2026 | 07:48 GMT
+Featured Videos
+XTB Rating Supports Possible 2026 Dividend; ASIC Takes Registers Offline
+XTB Rating Supports Possible 2026 Dividend; ASIC Takes Registers Offline
+XTB Rating Supports Possible 2026 Dividend; ASIC Takes Registers Offline
+XTB Rating Supports Possible 2026 Dividend; ASIC Takes Registers Offline
+Today’s financial news recap covers XTB's dividend outlook for 2026, ASIC takes its licensing register offline over cyber risks, and FINRA fines Futu Clearing ten million dollars over surveillance failures.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB's dividend outlook for 2026, ASIC takes its licensing register offline over cyber risks, and FINRA fines Futu Clearing ten million dollars over surveillance failures.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB's dividend outlook for 2026, ASIC takes its licensing register offline over cyber risks, and FINRA fines Futu Clearing ten million dollars over surveillance failures.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers XTB's dividend outlook for 2026, ASIC takes its licensing register offline over cyber risks, and FINRA fines Futu Clearing ten million dollars over surveillance failures.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+More Videos
+eToro Probes Extortion Claim; Seychelles Grants First Crypto Licences
+eToro Probes Extortion Claim; Seychelles Grants First Crypto Licences
+eToro Probes Extortion Claim; Seychelles Grants First Crypto Licences
+eToro Probes Extortion Claim; Seychelles Grants First Crypto Licences
+eToro Probes Extortion Claim; Seychelles Grants First Crypto Licences
+eToro Probes Extortion Claim; Seychelles Grants First Crypto Licences
+Today’s financial news recap covers eToro investigates a $450,000 extortion claim, Seychelles grants its first crypto licences, Tiger Brokers joins weekend trading, and Marex moves to acquire Nova Futura in Brazil.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers eToro investigates a $450,000 extortion claim, Seychelles grants its first crypto licences, Tiger Brokers joins weekend trading, and Marex moves to acquire Nova Futura in Brazil.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers eToro investigates a $450,000 extortion claim, Seychelles grants its first crypto licences, Tiger Brokers joins weekend trading, and Marex moves to acquire Nova Futura in Brazil.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers eToro investigates a $450,000 extortion claim, Seychelles grants its first crypto licences, Tiger Brokers joins weekend trading, and Marex moves to acquire Nova Futura in Brazil.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers eToro investigates a $450,000 extortion claim, Seychelles grants its first crypto licences, Tiger Brokers joins weekend trading, and Marex moves to acquire Nova Futura in Brazil.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers eToro investigates a $450,000 extortion claim, Seychelles grants its first crypto licences, Tiger Brokers joins weekend trading, and Marex moves to acquire Nova Futura in Brazil.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+FM Academy | AI in Your Organisation: Opportunities, Obligations and How to Get Started
+FM Academy | AI in Your Organisation: Opportunities, Obligations and How to Get Started
+FM Academy | AI in Your Organisation: Opportunities, Obligations and How to Get Started
+FM Academy | AI in Your Organisation: Opportunities, Obligations and How to Get Started
+FM Academy | AI in Your Organisation: Opportunities, Obligations and How to Get Started
+FM Academy | AI in Your Organisation: Opportunities, Obligations and How to Get Started
+How can organisations adopt artificial intelligence while managing the risks and regulatory responsibilities that come with it?
+In this FM Academy session, AI Business Specialist Gionata Ponti explores the opportunities, challenges and practical considerations of integrating AI into business operations, with a focus on the EU AI Act and responsible AI governance.
+The session covers:
+- AI capabilities, including machine learning, generative AI and agentic workflows
+- Practical AI applications across business functions
+- EU AI Act requirements and regulatory obligations
+- AI risks, including algorithmic bias, inaccurate outputs and data protection
+- AI governance frameworks, including ISO/IEC 42001 and the NIST AI Risk Management Framework
+- Practical steps for responsible AI adoption and building AI literacy
+About the Trainer:
+Gionata Ponti is an AI Business Specialist with nine years of international experience leading technology projects across industrial automation, life sciences IT/OT and software development. He specialises in AI governance, business applications and executive training on AI risk and the EU AI Act.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #AITraining #EUAIAct #AIGovernance #ArtificialIntelligence
+How can organisations adopt artificial intelligence while managing the risks and regulatory responsibilities that come with it?
+In this FM Academy session, AI Business Specialist Gionata Ponti explores the opportunities, challenges and practical considerations of integrating AI into business operations, with a focus on the EU AI Act and responsible AI governance.
+The session covers:
+- AI capabilities, including machine learning, generative AI and agentic workflows
+- Practical AI applications across business functions
+- EU AI Act requirements and regulatory obligations
+- AI risks, including algorithmic bias, inaccurate outputs and data protection
+- AI governance frameworks, including ISO/IEC 42001 and the NIST AI Risk Management Framework
+- Practical steps for responsible AI adoption and building AI literacy
+About the Trainer:
+Gionata Ponti is an AI Business Specialist with nine years of international experience leading technology projects across industrial automation, life sciences IT/OT and software development. He specialises in AI governance, business applications and executive training on AI risk and the EU AI Act.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #AITraining #EUAIAct #AIGovernance #ArtificialIntelligence
+How can organisations adopt artificial intelligence while managing the risks and regulatory responsibilities that come with it?
+In this FM Academy session, AI Business Specialist Gionata Ponti explores the opportunities, challenges and practical considerations of integrating AI into business operations, with a focus on the EU AI Act and responsible AI governance.
+The session covers:
+- AI capabilities, including machine learning, generative AI and agentic workflows
+- Practical AI applications across business functions
+- EU AI Act requirements and regulatory obligations
+- AI risks, including algorithmic bias, inaccurate outputs and data protection
+- AI governance frameworks, including ISO/IEC 42001 and the NIST AI Risk Management Framework
+- Practical steps for responsible AI adoption and building AI literacy
+About the Trainer:
+Gionata Ponti is an AI Business Specialist with nine years of international experience leading technology projects across industrial automation, life sciences IT/OT and software development. He specialises in AI governance, business applications and executive training on AI risk and the EU AI Act.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #AITraining #EUAIAct #AIGovernance #ArtificialIntelligence
+How can organisations adopt artificial intelligence while managing the risks and regulatory responsibilities that come with it?
+In this FM Academy session, AI Business Specialist Gionata Ponti explores the opportunities, challenges and practical considerations of integrating AI into business operations, with a focus on the EU AI Act and responsible AI governance.
+The session covers:
+- AI capabilities, including machine learning, generative AI and agentic workflows
+- Practical AI applications across business functions
+- EU AI Act requirements and regulatory obligations
+- AI risks, including algorithmic bias, inaccurate outputs and data protection
+- AI governance frameworks, including ISO/IEC 42001 and the NIST AI Risk Management Framework
+- Practical steps for responsible AI adoption and building AI literacy
+About the Trainer:
+Gionata Ponti is an AI Business Specialist with nine years of international experience leading technology projects across industrial automation, life sciences IT/OT and software development. He specialises in AI governance, business applications and executive training on AI risk and the EU AI Act.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #AITraining #EUAIAct #AIGovernance #ArtificialIntelligence
+How can organisations adopt artificial intelligence while managing the risks and regulatory responsibilities that come with it?
+In this FM Academy session, AI Business Specialist Gionata Ponti explores the opportunities, challenges and practical considerations of integrating AI into business operations, with a focus on the EU AI Act and responsible AI governance.
+The session covers:
+- AI capabilities, including machine learning, generative AI and agentic workflows
+- Practical AI applications across business functions
+- EU AI Act requirements and regulatory obligations
+- AI risks, including algorithmic bias, inaccurate outputs and data protection
+- AI governance frameworks, including ISO/IEC 42001 and the NIST AI Risk Management Framework
+- Practical steps for responsible AI adoption and building AI literacy
+About the Trainer:
+Gionata Ponti is an AI Business Specialist with nine years of international experience leading technology projects across industrial automation, life sciences IT/OT and software development. He specialises in AI governance, business applications and executive training on AI risk and the EU AI Act.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #AITraining #EUAIAct #AIGovernance #ArtificialIntelligence
+How can organisations adopt artificial intelligence while managing the risks and regulatory responsibilities that come with it?
+In this FM Academy session, AI Business Specialist Gionata Ponti explores the opportunities, challenges and practical considerations of integrating AI into business operations, with a focus on the EU AI Act and responsible AI governance.
+The session covers:
+- AI capabilities, including machine learning, generative AI and agentic workflows
+- Practical AI applications across business functions
+- EU AI Act requirements and regulatory obligations
+- AI risks, including algorithmic bias, inaccurate outputs and data protection
+- AI governance frameworks, including ISO/IEC 42001 and the NIST AI Risk Management Framework
+- Practical steps for responsible AI adoption and building AI literacy
+About the Trainer:
+Gionata Ponti is an AI Business Specialist with nine years of international experience leading technology projects across industrial automation, life sciences IT/OT and software development. He specialises in AI governance, business applications and executive training on AI risk and the EU AI Act.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #AITraining #EUAIAct #AIGovernance #ArtificialIntelligence
+FM Academy | The Future of Betting in Cyprus: Regulatory Perspectives
+FM Academy | The Future of Betting in Cyprus: Regulatory Perspectives
+FM Academy | The Future of Betting in Cyprus: Regulatory Perspectives
+FM Academy | The Future of Betting in Cyprus: Regulatory Perspectives
+FM Academy | The Future of Betting in Cyprus: Regulatory Perspectives
+FM Academy | The Future of Betting in Cyprus: Regulatory Perspectives
+What are the key regulatory and compliance considerations shaping Cyprus's betting industry?
+In this FM Academy session, lawyer and regulatory consultant Chrysothemi Valanidou explores the regulatory framework governing betting activities in Cyprus, covering key obligations and practical compliance considerations for industry professionals.
+The session covers:
+- Cyprus betting law and the role of the National Betting Authority
+- Anti-money laundering (AML) obligations and compliance challenges
+- Betting advertising, sponsorship and influencer marketing rules
+- Responsible betting and player protection
+- Regulatory developments and industry trends
+About the Trainer:
+Chrysothemi Valanidou is a lawyer and regulatory consultant with over 10 years of experience in the betting and gaming industry. She previously served as CEO of a licensed betting operator in Cyprus and is the founder and director of Startwise Ltd.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #CyprusBettingRegulation #BettingCompliance #AML
+What are the key regulatory and compliance considerations shaping Cyprus's betting industry?
+In this FM Academy session, lawyer and regulatory consultant Chrysothemi Valanidou explores the regulatory framework governing betting activities in Cyprus, covering key obligations and practical compliance considerations for industry professionals.
+The session covers:
+- Cyprus betting law and the role of the National Betting Authority
+- Anti-money laundering (AML) obligations and compliance challenges
+- Betting advertising, sponsorship and influencer marketing rules
+- Responsible betting and player protection
+- Regulatory developments and industry trends
+About the Trainer:
+Chrysothemi Valanidou is a lawyer and regulatory consultant with over 10 years of experience in the betting and gaming industry. She previously served as CEO of a licensed betting operator in Cyprus and is the founder and director of Startwise Ltd.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #CyprusBettingRegulation #BettingCompliance #AML
+What are the key regulatory and compliance considerations shaping Cyprus's betting industry?
+In this FM Academy session, lawyer and regulatory consultant Chrysothemi Valanidou explores the regulatory framework governing betting activities in Cyprus, covering key obligations and practical compliance considerations for industry professionals.
+The session covers:
+- Cyprus betting law and the role of the National Betting Authority
+- Anti-money laundering (AML) obligations and compliance challenges
+- Betting advertising, sponsorship and influencer marketing rules
+- Responsible betting and player protection
+- Regulatory developments and industry trends
+About the Trainer:
+Chrysothemi Valanidou is a lawyer and regulatory consultant with over 10 years of experience in the betting and gaming industry. She previously served as CEO of a licensed betting operator in Cyprus and is the founder and director of Startwise Ltd.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #CyprusBettingRegulation #BettingCompliance #AML
+What are the key regulatory and compliance considerations shaping Cyprus's betting industry?
+In this FM Academy session, lawyer and regulatory consultant Chrysothemi Valanidou explores the regulatory framework governing betting activities in Cyprus, covering key obligations and practical compliance considerations for industry professionals.
+The session covers:
+- Cyprus betting law and the role of the National Betting Authority
+- Anti-money laundering (AML) obligations and compliance challenges
+- Betting advertising, sponsorship and influencer marketing rules
+- Responsible betting and player protection
+- Regulatory developments and industry trends
+About the Trainer:
+Chrysothemi Valanidou is a lawyer and regulatory consultant with over 10 years of experience in the betting and gaming industry. She previously served as CEO of a licensed betting operator in Cyprus and is the founder and director of Startwise Ltd.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #CyprusBettingRegulation #BettingCompliance #AML
+What are the key regulatory and compliance considerations shaping Cyprus's betting industry?
+In this FM Academy session, lawyer and regulatory consultant Chrysothemi Valanidou explores the regulatory framework governing betting activities in Cyprus, covering key obligations and practical compliance considerations for industry professionals.
+The session covers:
+- Cyprus betting law and the role of the National Betting Authority
+- Anti-money laundering (AML) obligations and compliance challenges
+- Betting advertising, sponsorship and influencer marketing rules
+- Responsible betting and player protection
+- Regulatory developments and industry trends
+About the Trainer:
+Chrysothemi Valanidou is a lawyer and regulatory consultant with over 10 years of experience in the betting and gaming industry. She previously served as CEO of a licensed betting operator in Cyprus and is the founder and director of Startwise Ltd.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #CyprusBettingRegulation #BettingCompliance #AML
+What are the key regulatory and compliance considerations shaping Cyprus's betting industry?
+In this FM Academy session, lawyer and regulatory consultant Chrysothemi Valanidou explores the regulatory framework governing betting activities in Cyprus, covering key obligations and practical compliance considerations for industry professionals.
+The session covers:
+- Cyprus betting law and the role of the National Betting Authority
+- Anti-money laundering (AML) obligations and compliance challenges
+- Betting advertising, sponsorship and influencer marketing rules
+- Responsible betting and player protection
+- Regulatory developments and industry trends
+About the Trainer:
+Chrysothemi Valanidou is a lawyer and regulatory consultant with over 10 years of experience in the betting and gaming industry. She previously served as CEO of a licensed betting operator in Cyprus and is the founder and director of Startwise Ltd.
+Explore more professional training:
+https://academy.financemagnates.com/
+#FinanceMagnatesAcademy #CyprusBettingRegulation #BettingCompliance #AML
+CySEC Raises Broker Fees; tastyfx Tops Schwab in US Forex Deposits
+CySEC Raises Broker Fees; tastyfx Tops Schwab in US Forex Deposits
+CySEC Raises Broker Fees; tastyfx Tops Schwab in US Forex Deposits
+CySEC Raises Broker Fees; tastyfx Tops Schwab in US Forex Deposits
+CySEC Raises Broker Fees; tastyfx Tops Schwab in US Forex Deposits
+CySEC Raises Broker Fees; tastyfx Tops Schwab in US Forex Deposits
+Today’s financial news recap covers CySEC raises broker fees, tastyfx overtakes Charles Schwab, Bitget secures an Austrian crypto licence, and blockchain makes broker payments more visible.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CySEC raises broker fees, tastyfx overtakes Charles Schwab, Bitget secures an Austrian crypto licence, and blockchain makes broker payments more visible.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CySEC raises broker fees, tastyfx overtakes Charles Schwab, Bitget secures an Austrian crypto licence, and blockchain makes broker payments more visible.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CySEC raises broker fees, tastyfx overtakes Charles Schwab, Bitget secures an Austrian crypto licence, and blockchain makes broker payments more visible.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CySEC raises broker fees, tastyfx overtakes Charles Schwab, Bitget secures an Austrian crypto licence, and blockchain makes broker payments more visible.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+Today’s financial news recap covers CySEC raises broker fees, tastyfx overtakes Charles Schwab, Bitget secures an Austrian crypto licence, and blockchain makes broker payments more visible.
+Finance Magnates Daily Recap brings you the latest news from forex and CFD brokers, fintech, payments, cryptocurrency, digital assets, trading platforms, financial regulation and global markets.
+Get the key company news, executive moves, deals, regulatory updates and market developments of the day, in just a few minutes. New episodes published every weekday.
+Read more: https://www.financemagnates.com
+#FinanceMagnates #ForexNews #FintechNews
+See all videos
+ADVERTISEMENT
+About Us
+Advertise with Us
+Write for Us
+Daily Brief on Spotify
+RSS
+Contact Us
+Latest News
+Directory
+Academy
+Events
+Free Fintech Webinars
+Market News by investingLive.com
+Follow Us
+Looking for a Service?
+We can help
+Get our newsletter
+Looking for a Service?
+We can help
+Finance Magnates is a global B2B provider of multi-asset trading news,
+research and events with special focus on electronic trading, banking, and
+investing. Copyright © 2026 FINANCE MAGNATES CY LIMITED,
+registration number HE 433362, Apostolou Andrea 11, Hyper Tower, 3rd
+Floor, 4007 Mesa Geitonia, Limassol, Cyprus. All rights
+reserved.
+For more information, read our
+Terms, Cookies
+and
+Privacy Notice
+Manage Cookies
+! " # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 7 8 9 : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | } ! " # $ % & ' ( ) * + , - . / 0 1 2 3 4 5 6 7 8 9 : ; < = > ? @ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z [ \ ] ^ _ ` a b c d e f g h i j k l m n o p q r s t u v w x y z { | }

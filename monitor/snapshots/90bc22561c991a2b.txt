@@ -10,7 +10,8 @@ Rynki
 Platformy
 Handluj z najnowocześniejszą technologią
 Konta handlowe
-Stworzony dla każdego poziomu specjalizacji
+Stworzony dla każdego poziomu
+specjalizacji
 Kopiuj handel
 Handluj mądrzej z najskuteczniejszymi traderami
 POPULAR PRODUCTS
@@ -26,6 +27,16 @@ Metale szlachetne
 Miękkie towary
 fundusze ETF
 Obligacje CFD
+POCZĄTKUJĄCY
+Konto
+demonstracyjne
+WYPRÓBUJ TERAZ
+Standardowy STP
+Konto Centa
+Zamień za darmo
+PROFESJONALNY
+SUROWY ECN
+PRO ECN
 Narzędzia
 Przegląd
 Nasz pakiet potężnych, intuicyjnych narzędzi handlowych
@@ -140,12 +151,16 @@ MetaTrader 4
 Web Trading
 Sprzedawca internetowy
 Konta handlowe
-Konta handlowe
+POCZĄTKUJĄCY
+Konto
+demonstracyjne
+WYPRÓBUJ TERAZ
 Standardowy STP
-SUROWY ECN
-Zamień za darmo
 Konto Centa
-Konto demonstracyjne
+Zamień za darmo
+PROFESJONALNY
+SUROWY ECN
+PRO ECN
 Kopiuj handel
 Narzędzia
 Przegląd

@@ -26,6 +26,15 @@ Precious Metals
 Soft Commodities
 ETFs
 Bonds
+BEGINNER
+Demo Account
+TRY NOW
+Standard STP
+Cent Account
+Swap Free
+PROFESSIONAL
+RAW ECN
+PRO ECN
 Tools
 Overview
 Our suite of powerful, intuitive trading tools
@@ -140,12 +149,15 @@ MetaTrader 4
 Web Trading
 Webtrader
 Trading Accounts
-Trading Accounts
-Standard STP
-RAW ECN
-Swap free
-Cent Account
+BEGINNER
 Demo Account
+TRY NOW
+Standard STP
+Cent Account
+Swap Free
+PROFESSIONAL
+RAW ECN
+PRO ECN
 Copy Trading
 Tools
 Overview

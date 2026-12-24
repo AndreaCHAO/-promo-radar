@@ -43,8 +43,11 @@ Trading strategies Trend trading and entry playbooks
 Technical analysis EMA, RSI, support & resistance
 Trading psychology Biases, fallacies and discipline
 Education
-Education Fresh articles from the IUX education desk
+Education All our articles, courses and podcasts
+Articles Fresh articles from the IUX education desk
 Academy Structured video courses, lesson by lesson
+Podcast Trading talks, episode by episode
+Glossary Trading terms in plain words
 Company blog News, awards and product updates
 Research
 Research Execution data and market studies
@@ -104,7 +107,10 @@ Technical analysis
 Trading psychology
 Education
 Education
+Articles
 Academy
+Podcast
+Glossary
 Company blog
 Research
 Research
@@ -128,13 +134,10 @@ Help
 Help center
 Contact us
 Log in Open account
-Regional settings
-Choose your country or region and preferred language. Products and services can differ by region.
-Country / Region
-Global Indonesia Việt Nam Philippines India MENA South Africa Brasil Latinoamérica
 Language
-English (MENA) العربية Español (Latam) Bahasa Indonesia Tiếng Việt Filipino हिन्दी Português 简体中文
-Cancel Save settings
+Choose your preferred language.
+English العربية Español Bahasa Indonesia Tiếng Việt Filipino हिन्दी Português 简体中文
+Cancel Save
 Home >
 Terms and Policies >
 Terms and Conditions LotBack
@@ -292,7 +295,7 @@ VRTX (CFD)
 VZ (CFD)
 WMT (CFD)
 XOM (CFD)
-Contact us: [email protected] • Country / Region: Global • Language: English
+Contact us: [email protected] • Language: English
 Trading + Trade CFDs
 Get demo account
 Get Raw Account
@@ -301,19 +304,20 @@ IUX App
 Web terminal
 MT5
 API access
-Learn + Trading strategies
-Technical analysis
-Trading psychology
-All resources
+Learn + All resources
 Education
+Articles
 Academy
+Podcast
+Glossary
+Company blog
 Our markets + Markets overview
-Forex
-Gold & metals
-Indices
-Stocks
-Crypto
-Energies
+Forex CFDs
+Gold & metals CFDs
+Indices CFDs
+Stocks CFDs
+Crypto CFDs
+Energies CFDs
 Market info + Market analysis
 Finance news
 Who we are + Company
@@ -334,12 +338,13 @@ Trade CFDs
 Get demo account
 Get Raw Account
 Learn
-Trading strategies
-Technical analysis
-Trading psychology
 All resources
 Education
+Articles
 Academy
+Podcast
+Glossary
+Company blog
 Platforms
 IUX Terminal
 IUX App
@@ -351,12 +356,12 @@ Market analysis
 Finance news
 Our markets
 Markets overview
-Forex
-Gold & metals
-Indices
-Stocks
-Crypto
-Energies
+Forex CFDs
+Gold & metals CFDs
+Indices CFDs
+Stocks CFDs
+Crypto CFDs
+Energies CFDs
 Who we are
 Company
 Our offices
