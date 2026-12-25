@@ -72,6 +72,7 @@ Português
 Türkçe
 O'zbekcha
 සිංහල
+Монгол
 Русский
 ไทย
 বাংলা
@@ -187,6 +188,7 @@ Market Overview
 Daily Forecast
 Economic Calendar
 World Currencies
+Help Center
 Trading Articles
 Trading Glossary
 Educational Video

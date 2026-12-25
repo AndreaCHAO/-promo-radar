@@ -150,7 +150,7 @@ Formula: Notional Volume (USD) = Trading lot X Contract size X Closing price of 
 7. Opt-in Date refers solely to the date on which an affiliate submits the Opt-in Form for participation in the Promotion and does not determine the start of the eligibility period.
 GENERAL TERMS AND CONDITIONS
 1. The Promotion applies only to valid STP and ECN, Swap Fee, Copy Trading , Trading View, Perpetual accounts. Cent accounts, USDT, BTC, and ETH currency accounts are not eligible unless specifically stated.
-2. Clients referred by a PAMM/MAM or money manager are ineligible to participate in any Vantage offers unless otherwise specified.
+2. Clients referred by a PAMM or money manager are ineligible to participate in any Vantage offers unless otherwise specified.
 3. Clients are prohibited from using trading credits for hedging positions. Vantage may revoke any trading credit or profits generated through hedging if violations are detected.
 4. New accounts are subject to Vantage's standard approval processes. Clients are responsible for understanding their local laws and regulations prior to application.
 5. Clients should ensure that their trading activities align with their individual risk preferences, as this Promotion is not intended to alter the client's risk appetite or trading strategy.

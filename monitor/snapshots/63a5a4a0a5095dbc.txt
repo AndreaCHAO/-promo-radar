@@ -113,19 +113,16 @@ These Terms form an integral part of the public offer published on the Company�
 3.1.4 The maximum trading Bonus accrued on a deposit per client is $5,000 USD (depending on the account currency). When combined with cashback from the loyalty program, the total maximum bonus amount per account can reach $7,500 USD.
 3.1.5 The maximum credit Bonus available to any one client is $10,000 USD.
 3.2 Bonus funds cannot be withdrawn and may only be used for trading.
-3.3 When Bonus funds are present in a trading account, the client’s total funds are categorized as:
-Client’s own funds: The client’s deposits (excluding Bonus funds), withdrawals, and trading profits.
-Bonus funds: The total amount of active Bonuses displayed in the “Credit” field in MetaTrader 4 and MetaTrader 5.
-Equity: The sum of the client’s own funds and Bonus funds.
+3.3 When Bonus funds are present in a trading account, the total funds in the account are divided into the Client’s own funds and Bonuses. The Client’s own funds consist of deposits (minus any withdrawals and excluding Bonuses), as well as profits generated from trading on the account. Bonuses are defined as the sum of all active bonuses (trading bonuses and credit bonuses) held in the Client’s account, which are displayed in the “Credit” field in the MetaTrader 4 and MetaTrader 5 trading platforms. The sum of the Client’s own funds and the Bonuses equals the total Equity in the account.
 3.4 The trading Bonus can be used during a drawdown. However, if there are no open positions and the account’s Equity falls below the Credit level, the Bonus will be deducted.
 Example:
 A client deposits $1,000 and receives a $150 Bonus (credited in the “Credit” field). If, after closing the last trade, the client’s Equity drops below $150, the Bonus is fully deducted.
-3.5 The credit Bonus, including those awarded under the “Trade on Demo, Earn Real Cash” and “Double Your Starting Capital” promotions, does not participate in drawdown and is available exclusively on USD-denominated accounts opened on the MetaTrader 4 platform. This Bonus cannot be combined with any other promotional offers provided by the Company. Bonus funds become eligible for withdrawal only upon fulfillment of the required trading turnover, calculated as follows:
+3.5 A credit bonus does not participate in covering drawdowns and is available exclusively for trading accounts opened on the MetaTrader 4 platform. This bonus cannot be combined with other bonus offers provided by the Company. Bonus funds become available for withdrawal once a required trading volume has been reached. The trading volume is calculated according to the following formula:
 Required lots to withdraw Bonus = Bonus amount / $3
 Only closed currency pair trades are counted, and trades must have a minimum 3-pip difference between opening and closing prices.
 Example:
 A client deposits $100 and receives a $100 Bonus. To withdraw the credit Bonus, they must generate a turnover of 100 / 3 = 33.3 lots in currency pairs.
-3.6 When triggering a Stop Out, the MetaTrader 4 platform considers only real funds. Bonus funds are excluded because they do not participate in covering drawdowns. However, the MT4 interface displays a margin level that includes bonus funds. This means a Stop Out will occur sooner than the displayed margin level suggests. Therefore, clients using bonus funds should independently calculate their margin level based solely on their real funds.
+3.6 When a Stop Out is triggered on an account with a credit bonus, the MetaTrader 4 platform considers only real funds. Bonus funds are excluded because they do not participate in covering drawdowns. However, the MT4 interface displays a margin level that includes the bonus funds. As a result, a Stop Out will occur sooner than the displayed margin level suggests. Therefore, clients using a credit bonus should independently calculate their margin level based solely on their real funds.
 3.7 The Company reserves the right to block the client’s account(s), except where otherwise required by the relevant authority.
 Furthermore, the Company may take measures to transfer any unused balance amount, excluding the bonus amount, to the client.
 3.8 The Bonus is canceled in the event of a Stop Out, which occurs when open positions are forcibly closed due to the trading account reaching a specified margin level. Considering that on the MetaTrader 5 platform, when the Stop Out level is exceeded on Standard accounts, the least profitable positions are closed one by one at market price until the account balance exceeds the established Stop Out level, the Bonus is cancelled only after all Stop Out transactions have been fully executed.
@@ -214,7 +211,7 @@ Floating P/L: -$100
 Real Client Funds = $1,600 – $1,000 = $600
 Conclusion: Since there was no drawdown on bonus funds at the time of deposit, the full $500 deposit is available as real funds and does not go to the bonus layer.
 info@amarkets.com
-Date of Last Revision 10/12/2026
+Date of Last Revision 24/12/2026
 AMarkets LLC registered in the Cook Islands with registration number LLC14486/2023
 Trading
 Open a Standard Account

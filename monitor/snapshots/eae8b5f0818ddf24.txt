@@ -121,20 +121,20 @@ CPL
 CPA
 Beginner
 2.0%
-7.5%
+10%
 $0.5
 $250
 Silver
 4.0%
-10.0%
+15%
 $500
 Gold
 6.0%
-12.5%
+20%
 $750
 Platinum
 8.0%
-15.0%
+25%
 $1000
 How much I’ll make?
 How do I start?
