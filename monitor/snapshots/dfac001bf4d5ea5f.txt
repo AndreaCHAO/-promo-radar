@@ -1,5 +1,4 @@
-Affiliate Agreement - Investizo
-en العربية
+Affiliate Agreement - Investizo en العربية
 Español
 فارسی
 한국어
@@ -9,7 +8,10 @@ Português
 ไทย
 Tiếng Việt
 Try free demo Open account Login
-Login Try free demo Open account Trading & Accounts
+Go to cabinet Logout
+Login Try free demo Open account
+Go to cabinet Deposit Logout
+Trading & Accounts
 Main MetaTrader Account Types Markets Leverage Financial Services
 Deposit & withdrawal
 Investments
@@ -187,7 +189,7 @@ The Affiliate and/or introduced Client uses the threat to blacken the Company’
 Start
 making money
 Investments forever at your fingertips
-Registration
+Registration Go to cabinet
 Award history
 Best Copy Trading Platform South East Asia
 Best Innovative Partnership Program in the MENA

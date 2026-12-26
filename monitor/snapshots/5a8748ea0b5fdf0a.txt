@@ -82,13 +82,13 @@ O‘zbekcha
 1">
 changeTab(index,e)" v-text="item">
 initMobileTabWrapper(index,item,e)" v-text="item.label">
-Trading navideño con EBC
 0 Comisiones, 0 Swaps
 Programa de Crecimiento de Director de Fondos
 Programa de Incentivos para Creadores
 EBC se Asocia con Trading View para Conectarte con los Mercados Globales
 El Mejor Entorno de Trading
 Acceso gratuito al flujo de órdenes
+Trading navideño con EBC
 Promoción especial: deposita y gana un iPhone 17
 Opera para ganar entradas para el Barça: vive en persona un partido en casa del Barça
 Protege el Amazonas con cada operación

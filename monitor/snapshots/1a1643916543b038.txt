@@ -1,4 +1,4 @@
-“Cryptocurrencies as a Standalone Product Are Pure Speculation”: CMC Markets' CEO Peter Cruddas Says
+CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
 ADVERTISEMENT
 News
 Retail FX
@@ -67,393 +67,84 @@ Follow us on Twitter
 Follow us on Linkedin
 FM Home
 Retail FX
-“Cryptocurrencies as a Standalone Product Are Pure Speculation”: CMC Markets' CEO Peter Cruddas Says
-“Cryptocurrencies as a Standalone Product Are Pure Speculation”: CMC Markets' CEO Peter Cruddas Says
-2026-12-23T20:28:00.000+02:00
-W e d n e s d a y , 2 3 / 1 2 / 2 0 2 6 | 1 8 : 2 8 G M T by
-Tareq Sikder
-“You won't need charts. It'll do it all for you,” Cruddas said at FM Summit London 2026, referring to AI's future role in market analysis.
-He predicted that stablecoins and multi-asset wallets will let people trade directly, bypassing exchanges.
-Retail FX
-retail
-CMC Markets Founder and CEO Peter Cruddas believes
-stablecoins could fundamentally change how financial markets operate, allowing
-investors to trade directly with one another through multi-asset wallets while
-bypassing traditional exchanges. He remains sceptical of cryptocurrencies as
-standalone investments but sees a more significant role for the technology
-behind them.
-Speaking with Jonathan Fine during Finance Magnates Summit London 2026, Cruddas outlined
-his expectations for the future of trading, the importance of technology
-investment and the challenges facing new brokerage businesses.
-"I'm a very, very big fan of stablecoin," Cruddas
-said. "I think cryptocurrencies as a standalone product are pure
-speculation."
-He expects financial markets to move towards a system in
-which buyers and sellers transact directly, using stablecoins to settle
-payments and receive assets through multi-asset wallets.
-"If you ask me in the next 10 years what's going to
-happen in the financial markets, I think we'll all be trading with each other
-directly using a multi-asset wallet using a stablecoin to buy and sell from
-each other," he said.
-Cruddas believes this could connect tens of millions of
-people worldwide, with transactions executed in real time and assets delivered
-directly to users' accounts.
-"That's, I think, the
-power of cryptos to be able to circumvent exchanges , real-time execution,
-instant settlement on your account," he said.
-His comments point to a distinction between his views on
-cryptocurrencies as speculative assets and his expectations for stablecoins as
-a potential payment and settlement mechanism.
-AI Could Change How Investors Trade
-Cruddas also expects artificial intelligence to speed up
-financial services operations and change how investors analyse markets.
-Asked about agentic trading and whether AI could increase
-trading volumes, he said the technology would help companies deliver products
-and services more quickly.
-"I've often said to people in the company, you know, if
-I had one wish, it would be to deliver what we deliver today, but doing it in a
-third of the time. And I think that's what AI is going to do," he said.
-Peter Cruddas (right) and Jonathan Fine (left)
-He also suggested that AI could reduce investors' reliance
-on traditional chart analysis.
-"Clearly, you
-can use AI to assess markets . You won't need charts. It'll do it all for
-you," he said.
-Rather than viewing AI as a replacement for existing trading
-infrastructure alone, Cruddas expects it to contribute to a wider shift towards
-direct transactions through multi-asset wallets.
-He did not disclose specific AI products or development
-plans at CMC.
-Technology Investment Over Marketing
-Reflecting on CMC's development, Cruddas said his
-willingness to invest in technology, even when it meant sacrificing short-term
-profits, had helped shape the business.
-He recalled disagreements with senior management when the
-company was developing its internet-based trading platform. Its finance
-director and company secretary had questioned the amount of money being spent
-on the project and suggested abandoning it.
-"They're spending all our profits on this internet
-business. Why not just carry on and have a great business?" he recalled
-them saying.
-Cruddas
-rejected the proposal and continued investing .
-"I said no, this internet thing will work. And I
-thought it's not a question of if it's going to work, it's a question of I'm
-going to make it work. I'm not going to let it fail," he said.
-He also recalled that some traders at the company opposed
-the project because they feared online trading would replace their roles.
-CMC has since grown from a business with around 40 employees
-to approximately 1,500 staff, with 14 to 15 offices worldwide, according to
-Cruddas. It also supplies technology to other financial services firms,
-including banks and brokers.
-Who Else Pays Brokers' Employees and Clients? Blockchain Makes It Visible
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-AI Plays Favourites: Just 10 Brokers Take 70% of Recommendations
-He said competitors had spent heavily on marketing to
-attract clients while CMC prioritised technology development.
-"I will sacrifice and have sacrificed profits over the
-last 10 years to develop our technology when competitors all they've done is
-gone out and done a thousand marketing jobs," he said.
-Cruddas added that CMC's business-to-business (B2B )
-operations were now its fastest-growing area. The company is also working with
-around 300 partners, according to his remarks.
-He said he had deliberately retained cash within the
-business rather than extracting it through dividends, allowing CMC to continue
-expanding its technology and operations.
-B2B Expansion Brings Different Risks
-Despite the growth opportunities, Cruddas described B2B as
-the most difficult part of his business to develop.
-Unlike direct retail trading, where a broker can observe the
-opening and closing of a client's positions, B2B technology providers receive
-flows from partner firms without necessarily knowing the underlying clients.
-"If you have a CFD or spread bet client that opens an
-account with you directly, that's closed-loop trading," he explained.
-"With B2B, the flows are coming in blind. It becomes
-various because you don't know who the clients are the other side."
-He said managing those flows creates additional challenges
-for brokers and technology providers.
-Cruddas also warned that the regulatory requirements facing
-new brokerage businesses have increased considerably since he founded CMC in
-At the time, he said, the company did not need a dedicated
-compliance department or the capital requirements imposed on financial services
-firms today.
-Starting
-a brokerage has consequently become more difficult , particularly for
-businesses without sufficient scale.
-"You need scale. We have scale. You need a lot of
-clients turning over a lot of business so you can aggregate and then manage
-it," he said.
-He suggested that new entrants would find it difficult to
-justify launching a brokerage under current regulatory conditions unless they
-operated in jurisdictions with lighter requirements.
-In a separate exchange, Cruddas was asked whether the online
-trading industry needed more or less regulation. His answer was brief:
-"Less."
-JUST IN: The Wall Street Journal gave four AI trading agents powered by Anthropic’s Claude $1,000 to try to beat the stock market, with the agents losing roughly a third of the initial investment. Despite representing just 20% of all trades, options accounted for 87% of total losses, in part due to wider bid-ask spreads and aggressive short-term trading strategies.
-— Liquid (@liquidtrading) December 20, 2026 CMC Looks Beyond CFDs and Spread Betting
-Cruddas also pushed back against the perception that CMC
-remains primarily a spread betting and CFD broker.
-He said the company was expanding into new products,
-including access to pre-IPO and post-IPO markets, warrants, certificates,
-24-hour trading and wealth management.
-"We are not a spread bet CFD broker. There's nothing
-wrong with being a spread bet CFD broker. That's where we started. But that's
-not who we are today," he said.
-He also argued that CMC's technology alone should be worth a
-substantial part of its current market capitalisation, which he considers
-undervalued.
-Cruddas said he had bought £5 million worth of CMC shares
-about a month before the discussion. He added that he had not sold shares since
-the company's 2016 IPO, apart from the minimum amount sold at the time of
-listing.
-He said the IPO had not been driven by a need to raise money
-for himself. Instead, it was intended to make it easier for CMC to develop
-relationships with banks and brokers internationally.
-Looking ahead, he expects higher profits and a larger market
-capitalisation, citing the company's expansion plans, new products and
-partnerships.
-A Business Built Around Disruption
-Cruddas attributed much of CMC's development to his
-willingness to challenge established practices and pursue ideas that
-competitors had not adopted.
-He recalled introducing commission-free share trading and
-developing the rolling cash spread bet, which he said addressed concerns about
-the wider spreads offered by some providers.
-He also said he did not spend much time monitoring
-competitors.
-"I don't care. You don't necessarily need to be first
-in the market to be the best. You just need to keep, you know, stick to your
-own agenda. I never worry about competitors. I never monitor competitors,"
-he said.
-For Cruddas, the ability to keep developing the business
-remains more important than maintaining its position in any single market.
-He said he had no plans to retire and continued to enjoy
-building CMC, adding that the company's evolution had been impossible to
-predict when he founded it in 1989, before the internet, smartphones and
-cryptocurrencies became part of everyday life.
-The discussion also touched on his political career.
-Cruddas, who co-founded the Vote Leave campaign, said his appointment to the
-House of Lords followed the Brexit referendum. He described his role there as
-an opportunity to contribute to financial services legislation.
-He said he continued to attend CMC's offices each morning,
-meeting the executive team before dividing his time between the business and
-parliamentary duties.
-Towards the end of the session, Cruddas shared a more
-personal account of his career. He revealed that he had written his
-autobiography himself, producing 90,000 words in 90 days after becoming
-dissatisfied with another businessman's autobiography.
-He has since completed a second book, The Other Side of
-the Trade , but said CMC colleagues had advised against publishing it
-because it contained too many trade secrets.
-The closing moments also brought a tribute from his wife,
-Fiona, who had written a poem for the company's IPO. Cruddas became visibly
-emotional when the poem was read aloud, describing his wife's support over more
-than four decades as one of the secrets of his success.
-For an industry that has undergone several waves of
-technological change since CMC's founding, Cruddas' central message was
-consistent: businesses must keep investing, adapt to new technology and avoid
-becoming too comfortable with their existing models. His expectations for
-stablecoins and AI suggest that he sees another significant shift in how
-financial markets operate ahead.
-CMC Markets Founder and CEO Peter Cruddas believes
-stablecoins could fundamentally change how financial markets operate, allowing
-investors to trade directly with one another through multi-asset wallets while
-bypassing traditional exchanges. He remains sceptical of cryptocurrencies as
-standalone investments but sees a more significant role for the technology
-behind them.
-Speaking with Jonathan Fine during Finance Magnates Summit London 2026, Cruddas outlined
-his expectations for the future of trading, the importance of technology
-investment and the challenges facing new brokerage businesses.
-"I'm a very, very big fan of stablecoin," Cruddas
-said. "I think cryptocurrencies as a standalone product are pure
-speculation."
-He expects financial markets to move towards a system in
-which buyers and sellers transact directly, using stablecoins to settle
-payments and receive assets through multi-asset wallets.
-"If you ask me in the next 10 years what's going to
-happen in the financial markets, I think we'll all be trading with each other
-directly using a multi-asset wallet using a stablecoin to buy and sell from
-each other," he said.
-Cruddas believes this could connect tens of millions of
-people worldwide, with transactions executed in real time and assets delivered
-directly to users' accounts.
-"That's, I think, the
-power of cryptos to be able to circumvent exchanges , real-time execution,
-instant settlement on your account," he said.
-His comments point to a distinction between his views on
-cryptocurrencies as speculative assets and his expectations for stablecoins as
-a potential payment and settlement mechanism.
-AI Could Change How Investors Trade
-Cruddas also expects artificial intelligence to speed up
-financial services operations and change how investors analyse markets.
-Asked about agentic trading and whether AI could increase
-trading volumes, he said the technology would help companies deliver products
-and services more quickly.
-"I've often said to people in the company, you know, if
-I had one wish, it would be to deliver what we deliver today, but doing it in a
-third of the time. And I think that's what AI is going to do," he said.
-Peter Cruddas (right) and Jonathan Fine (left)
-He also suggested that AI could reduce investors' reliance
-on traditional chart analysis.
-"Clearly, you
-can use AI to assess markets . You won't need charts. It'll do it all for
-you," he said.
-Rather than viewing AI as a replacement for existing trading
-infrastructure alone, Cruddas expects it to contribute to a wider shift towards
-direct transactions through multi-asset wallets.
-He did not disclose specific AI products or development
-plans at CMC.
-Technology Investment Over Marketing
-Reflecting on CMC's development, Cruddas said his
-willingness to invest in technology, even when it meant sacrificing short-term
-profits, had helped shape the business.
-He recalled disagreements with senior management when the
-company was developing its internet-based trading platform. Its finance
-director and company secretary had questioned the amount of money being spent
-on the project and suggested abandoning it.
-"They're spending all our profits on this internet
-business. Why not just carry on and have a great business?" he recalled
-them saying.
-Cruddas
-rejected the proposal and continued investing .
-"I said no, this internet thing will work. And I
-thought it's not a question of if it's going to work, it's a question of I'm
-going to make it work. I'm not going to let it fail," he said.
-He also recalled that some traders at the company opposed
-the project because they feared online trading would replace their roles.
-CMC has since grown from a business with around 40 employees
-to approximately 1,500 staff, with 14 to 15 offices worldwide, according to
-Cruddas. It also supplies technology to other financial services firms,
-including banks and brokers.
-Who Else Pays Brokers' Employees and Clients? Blockchain Makes It Visible
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-AI Plays Favourites: Just 10 Brokers Take 70% of Recommendations
-He said competitors had spent heavily on marketing to
-attract clients while CMC prioritised technology development.
-"I will sacrifice and have sacrificed profits over the
-last 10 years to develop our technology when competitors all they've done is
-gone out and done a thousand marketing jobs," he said.
-Cruddas added that CMC's business-to-business (B2B )
-operations were now its fastest-growing area. The company is also working with
-around 300 partners, according to his remarks.
-He said he had deliberately retained cash within the
-business rather than extracting it through dividends, allowing CMC to continue
-expanding its technology and operations.
-B2B Expansion Brings Different Risks
-Despite the growth opportunities, Cruddas described B2B as
-the most difficult part of his business to develop.
-Unlike direct retail trading, where a broker can observe the
-opening and closing of a client's positions, B2B technology providers receive
-flows from partner firms without necessarily knowing the underlying clients.
-"If you have a CFD or spread bet client that opens an
-account with you directly, that's closed-loop trading," he explained.
-"With B2B, the flows are coming in blind. It becomes
-various because you don't know who the clients are the other side."
-He said managing those flows creates additional challenges
-for brokers and technology providers.
-Cruddas also warned that the regulatory requirements facing
-new brokerage businesses have increased considerably since he founded CMC in
-At the time, he said, the company did not need a dedicated
-compliance department or the capital requirements imposed on financial services
-firms today.
-Starting
-a brokerage has consequently become more difficult , particularly for
-businesses without sufficient scale.
-"You need scale. We have scale. You need a lot of
-clients turning over a lot of business so you can aggregate and then manage
-it," he said.
-He suggested that new entrants would find it difficult to
-justify launching a brokerage under current regulatory conditions unless they
-operated in jurisdictions with lighter requirements.
-In a separate exchange, Cruddas was asked whether the online
-trading industry needed more or less regulation. His answer was brief:
-"Less."
-JUST IN: The Wall Street Journal gave four AI trading agents powered by Anthropic’s Claude $1,000 to try to beat the stock market, with the agents losing roughly a third of the initial investment. Despite representing just 20% of all trades, options accounted for 87% of total losses, in part due to wider bid-ask spreads and aggressive short-term trading strategies.
-— Liquid (@liquidtrading) December 20, 2026 CMC Looks Beyond CFDs and Spread Betting
-Cruddas also pushed back against the perception that CMC
-remains primarily a spread betting and CFD broker.
-He said the company was expanding into new products,
-including access to pre-IPO and post-IPO markets, warrants, certificates,
-24-hour trading and wealth management.
-"We are not a spread bet CFD broker. There's nothing
-wrong with being a spread bet CFD broker. That's where we started. But that's
-not who we are today," he said.
-He also argued that CMC's technology alone should be worth a
-substantial part of its current market capitalisation, which he considers
-undervalued.
-Cruddas said he had bought £5 million worth of CMC shares
-about a month before the discussion. He added that he had not sold shares since
-the company's 2016 IPO, apart from the minimum amount sold at the time of
-listing.
-He said the IPO had not been driven by a need to raise money
-for himself. Instead, it was intended to make it easier for CMC to develop
-relationships with banks and brokers internationally.
-Looking ahead, he expects higher profits and a larger market
-capitalisation, citing the company's expansion plans, new products and
-partnerships.
-A Business Built Around Disruption
-Cruddas attributed much of CMC's development to his
-willingness to challenge established practices and pursue ideas that
-competitors had not adopted.
-He recalled introducing commission-free share trading and
-developing the rolling cash spread bet, which he said addressed concerns about
-the wider spreads offered by some providers.
-He also said he did not spend much time monitoring
-competitors.
-"I don't care. You don't necessarily need to be first
-in the market to be the best. You just need to keep, you know, stick to your
-own agenda. I never worry about competitors. I never monitor competitors,"
-he said.
-For Cruddas, the ability to keep developing the business
-remains more important than maintaining its position in any single market.
-He said he had no plans to retire and continued to enjoy
-building CMC, adding that the company's evolution had been impossible to
-predict when he founded it in 1989, before the internet, smartphones and
-cryptocurrencies became part of everyday life.
-The discussion also touched on his political career.
-Cruddas, who co-founded the Vote Leave campaign, said his appointment to the
-House of Lords followed the Brexit referendum. He described his role there as
-an opportunity to contribute to financial services legislation.
-He said he continued to attend CMC's offices each morning,
-meeting the executive team before dividing his time between the business and
-parliamentary duties.
-Towards the end of the session, Cruddas shared a more
-personal account of his career. He revealed that he had written his
-autobiography himself, producing 90,000 words in 90 days after becoming
-dissatisfied with another businessman's autobiography.
-He has since completed a second book, The Other Side of
-the Trade , but said CMC colleagues had advised against publishing it
-because it contained too many trade secrets.
-The closing moments also brought a tribute from his wife,
-Fiona, who had written a poem for the company's IPO. Cruddas became visibly
-emotional when the poem was read aloud, describing his wife's support over more
-than four decades as one of the secrets of his success.
-For an industry that has undergone several waves of
-technological change since CMC's founding, Cruddas' central message was
-consistent: businesses must keep investing, adapt to new technology and avoid
-becoming too comfortable with their existing models. His expectations for
-stablecoins and AI suggest that he sees another significant shift in how
-financial markets operate ahead.
-Topics
-retail
-crypto
-stablecoin
+Brokers
+CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
+CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
+2026-12-24T09:47:33.818+02:00
+T h u r s d a y , 2 4 / 1 2 / 2 0 2 6 | 0 7 : 4 7 G M T by
+Damian Chmiel
+The deal covers three brokerage services with about 106,000 funded accounts at roughly 1.4 times annual revenue.
+Majority owner FNZ bought the original app in 2021 for about NZ$40 million, before the other two were added.
+Brokers
 CMC Markets
-FMLS 2026
+CMC Markets agreed to buy New Zealand share-trading platform Hatch Invest NZ for NZ$28.6 million (about $15.4 million), the London-listed broker said today (Thursday). Hatch and two sister services have about 106,000 funded accounts between them.
+The price is about 1.4 times Hatch's estimated annual revenue of NZ$20 million, according to CMC. It is also below the roughly NZ$40 million that financial technology group FNZ paid for the original Hatch app in 2021, a figure InvestmentNews NZ took from FNZ's accounts.
+FNZ now owns 75% of Hatch Invest NZ and Jarden Investments holds the rest. CMC, which more than doubled its pre-tax profit in the half-year to September , will pay from existing cash. It expects to complete at the end of February 2027.
+Hatch Comes With Two Other Services
+The Hatch app gives New Zealanders access to US shares. Its sister services are Invest Direct, a retail share-dealing service once called ANZ Securities NZ, and Broker Direct, which executes trades for intermediaries. Together they have 25 intermediary partners.
+In September, some Hatch customers' data was exposed in a security incident at US brokerage provider DriveWealth . Hatch said its own app and systems were not affected.
+CMC will place Hatch in its partner business. Lord Peter Cruddas, its chief executive, said in October that CMC powered more than 300 partnerships with other firms .
+CMC said it plans to offer Hatch clients more products and markets. It will also look for cost savings by combining technology and operations over the next 12 months.
+Two Earlier Platform Deals Were Priced Higher Against Revenue
+Lord Peter Cruddas, CMC Markets Chief Executive and Founder
+Cruddas said CMC is highly selective about deals and wants targets that "can be acquired at attractive valuation multiples."
+CMC Markets Names Former ETX Capital Director to Chair Risk Committee
+Apex Financial Doubles Its CMC Markers Since Initial Investment in 2025
+CMC Markets Canada Removes a Recurring Cost from Leveraged Share Trading
+Two other share-trading platforms sold for more relative to their revenue. Singapore's Syfe won Australia's Selfwealth with a A$65 million (about $42 million) offer in 2025 . That was about 2.4 times revenue for the year to June 2024.
+IG Group agreed to pay £160 million (about $195 million) for UK app Freetrade in January 2025, or 5.8 times its 2024 revenue. Freetrade was growing fast, with revenue up 32% that year.
+At Selfwealth's multiple, Hatch's estimated revenue would translate into a price of about NZ$47 million, by FinanceMagnates.com's calculation.
+CMC called the Hatch price a significant discount to its own revenue multiple. In its half-year report in November, it said it was looking for complementary businesses priced below its own trading multiple.
+ASB Bank Is the Other Part of the New Zealand Plan
+CMC expects to become New Zealand's largest execution-only retail stockbroker, measured by the value of trading on the NZX exchange. That depends on closing the Hatch deal and on moving ASB Bank's share-trading business onto its systems.
+The broker signed ASB in November 2024 and planned 12 to 18 months of integration work . Last month's report said staff accounts were live for testing and a launch was expected imminently.
+Andy Rogers, Managing Director and Head of Stockbroking, CMC Markets, Source: LinkedIn
+Over the past 18 months, CMC has "laid the foundations for our ambition to become New Zealand's leading retail stockbroker," said Andy Rogers, its managing director and head of stockbroking.
+The model is Australia, where CMC's stockbroking arm earned A$69.2 million in net operating income in the six months to September, up 5% from a year earlier. CMC is better known for contracts for difference (CFDs), a market where FM Intelligence tracks brokers' quarterly trading volumes .
+A larger bank project comes next. CMC said last year that adding Westpac's two share-trading services would lift its Australian customer base by about 40% . It now plans to launch in the half-year that starts in April 2027.
+In New Zealand, CMC also intends to work with Jarden to sell new debt issues to more investors. It sees Hatch as a way into retirement savings, including the government-established KiwiSaver scheme.
+CMC Markets agreed to buy New Zealand share-trading platform Hatch Invest NZ for NZ$28.6 million (about $15.4 million), the London-listed broker said today (Thursday). Hatch and two sister services have about 106,000 funded accounts between them.
+The price is about 1.4 times Hatch's estimated annual revenue of NZ$20 million, according to CMC. It is also below the roughly NZ$40 million that financial technology group FNZ paid for the original Hatch app in 2021, a figure InvestmentNews NZ took from FNZ's accounts.
+FNZ now owns 75% of Hatch Invest NZ and Jarden Investments holds the rest. CMC, which more than doubled its pre-tax profit in the half-year to September , will pay from existing cash. It expects to complete at the end of February 2027.
+Hatch Comes With Two Other Services
+The Hatch app gives New Zealanders access to US shares. Its sister services are Invest Direct, a retail share-dealing service once called ANZ Securities NZ, and Broker Direct, which executes trades for intermediaries. Together they have 25 intermediary partners.
+In September, some Hatch customers' data was exposed in a security incident at US brokerage provider DriveWealth . Hatch said its own app and systems were not affected.
+CMC will place Hatch in its partner business. Lord Peter Cruddas, its chief executive, said in October that CMC powered more than 300 partnerships with other firms .
+CMC said it plans to offer Hatch clients more products and markets. It will also look for cost savings by combining technology and operations over the next 12 months.
+Two Earlier Platform Deals Were Priced Higher Against Revenue
+Lord Peter Cruddas, CMC Markets Chief Executive and Founder
+Cruddas said CMC is highly selective about deals and wants targets that "can be acquired at attractive valuation multiples."
+CMC Markets Names Former ETX Capital Director to Chair Risk Committee
+Apex Financial Doubles Its CMC Markers Since Initial Investment in 2025
+CMC Markets Canada Removes a Recurring Cost from Leveraged Share Trading
+Two other share-trading platforms sold for more relative to their revenue. Singapore's Syfe won Australia's Selfwealth with a A$65 million (about $42 million) offer in 2025 . That was about 2.4 times revenue for the year to June 2024.
+IG Group agreed to pay £160 million (about $195 million) for UK app Freetrade in January 2025, or 5.8 times its 2024 revenue. Freetrade was growing fast, with revenue up 32% that year.
+At Selfwealth's multiple, Hatch's estimated revenue would translate into a price of about NZ$47 million, by FinanceMagnates.com's calculation.
+CMC called the Hatch price a significant discount to its own revenue multiple. In its half-year report in November, it said it was looking for complementary businesses priced below its own trading multiple.
+ASB Bank Is the Other Part of the New Zealand Plan
+CMC expects to become New Zealand's largest execution-only retail stockbroker, measured by the value of trading on the NZX exchange. That depends on closing the Hatch deal and on moving ASB Bank's share-trading business onto its systems.
+The broker signed ASB in November 2024 and planned 12 to 18 months of integration work . Last month's report said staff accounts were live for testing and a launch was expected imminently.
+Andy Rogers, Managing Director and Head of Stockbroking, CMC Markets, Source: LinkedIn
+Over the past 18 months, CMC has "laid the foundations for our ambition to become New Zealand's leading retail stockbroker," said Andy Rogers, its managing director and head of stockbroking.
+The model is Australia, where CMC's stockbroking arm earned A$69.2 million in net operating income in the six months to September, up 5% from a year earlier. CMC is better known for contracts for difference (CFDs), a market where FM Intelligence tracks brokers' quarterly trading volumes .
+A larger bank project comes next. CMC said last year that adding Westpac's two share-trading services would lift its Australian customer base by about 40% . It now plans to launch in the half-year that starts in April 2027.
+In New Zealand, CMC also intends to work with Jarden to sell new debt issues to more investors. It sees Hatch as a way into retirement savings, including the government-established KiwiSaver scheme.
+Topics
+CMC Markets
 Share this article
 Add as a preferred source on Google
 About the Author:
-Tareq Sikder
-2618 Articles
-50 Followers
+Damian Chmiel
+4339 Articles
+122 Followers
 About the Author:
-Tareq Sikder
-Tareq is a financial writer with 15 years of experience covering global markets. His work spans technical analysis, forex broker reviews, and market sentiment, with a focus on topics relevant to retail traders. He joined Finance Magnates in 2023.
-At Finance Magnates, he serves as News Editor, covering retail forex and CFD brokers, cryptocurrency exchanges, fintech firms, and regulatory developments shaping the trading industry. He holds an Honours degree in Information Technology from Anfell College, London.
+Damian Chmiel
+Damian Chmiel is a Senior Analyst & Editor at Finance Magnates with more than 15 years of experience in the CFD and online trading industry. Active as both a trader and journalist since 2010, he focuses on broker coverage, fintech innovation, and regulatory developments across Europe, the Middle East, and Asia.
+His work includes interviews with C-level leaders at major brokerages and fintech platforms, as well as co-authoring Finance Magnates’ quarterly industry benchmarking reports. Damian’s reporting is data-driven, market-aware, and grounded in direct industry engagement. His analysis and commentary have also been cited by external media outlets, including Investing.com, Binance, The Asset, Stockhead, and Dispatch.
 Education:
-Honours degree Information Technology, Anfell College, London
-2618 Articles
-50 Followers
+MA in Finance and Accounting, Cracow University of Economics
+4339 Articles
+122 Followers
 Follow
 Finance Magnates Daily Update
 Get all the top financial news delivered straight to your inbox. Stay informed, stay ahead.
@@ -471,12 +162,12 @@ Prop Trading Is "Completely Unsustainable," Says Drew Niv
 CFD Broker Born2trade in Talks to Buy Companies After Reorganization
 CFD Broker Born2trade in Talks to Buy Companies After Reorganization
 Latest News
-The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026
-Thursday, 24/12/2026 | 18:22 GMT
-Russia’s Largest Bank Widens Access to Bitcoin and Ether Trading in Its Banking App
-Thursday, 24/12/2026 | 16:05 GMT
-“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
-Thursday, 24/12/2026 | 14:21 GMT
+SBI to Open Its Yen Stablecoin to External Wallet Transfers
+Friday, 25/12/2026 | 17:28 GMT
+Coinbase Confirms Theft of Corporate Funds After Analysts Flag $80 Million in Withdrawals
+Friday, 25/12/2026 | 13:31 GMT
+A New UAE Law Could Give CFD Brokers a Cheaper Way Into the Mainland
+Friday, 25/12/2026 | 12:00 GMT
 Education Center
 Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
 Europe's Economic Crossroads: Recession Fears and S&P Global's Contrasting Outlook
@@ -486,80 +177,91 @@ Keep Reading
 Brokers' AI Users Trade More Often, but They Are Only 6% of Clients
 7 Things We Wish Someone Had Told Us Before We Started Trading
 Trending
+The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026
+Thursday, 24/12/2026 | 18:22 GMT
 AI Attacks and Quantum Threats Set Up Cybersecurity as the Next Nvidia Trade, XTB Says
 Wednesday, 23/12/2026 | 16:07 GMT
 RedStone Tracked 14 Equity Markets Open 24/7. Just 6.5% of Volume Came on Weekends
 Tuesday, 22/12/2026 | 21:51 GMT
-Finance Magnates Predictions 2027: Five Markets the Brokerage Industry Hopes Never Resolve Yes
-Thursday, 17/12/2026 | 12:17 GMT
 More from the Author
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-4T Markets UK Gross Profit Rises 33% as Costs Eat into Earnings
-Wednesday, 23/12/2026 | 14:08 GMT
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Coinbase, BitGo and Kraken Join Bitmine in Preparing Ethereum Against Quantum Computing Attacks
-Tuesday, 22/12/2026 | 17:43 GMT
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Tiger Brokers Joins Bruce ATS Weekend Trading as Moomoo, Interactive Brokers Expand Access
-Monday, 21/12/2026 | 17:09 GMT
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-eToro and Bybit Become First Licensed Crypto Firms in Seychelles
-Monday, 21/12/2026 | 12:11 GMT
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Weekly Review: Freedom Holding CEO Expects Early 2027 SEC Settlement; XTB Secures Lithuanian Licence
-Saturday, 19/12/2026 | 07:00 GMT
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-FBI Warns of North Korean Hackers Turning Job Interviews into Crypto Theft Traps
-Friday, 18/12/2026 | 17:43 GMT
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+US Gives State-Licensed Stablecoin Issuers Up to a Year but Caps New Tokens
+Thursday, 24/12/2026 | 07:01 GMT
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Kraken Owner and Citi Will Let US Users Get Paid Into the Krak App
+Thursday, 24/12/2026 | 06:36 GMT
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+CFTC Awarded Whistleblowers $204 Million in 2026, More Than It Secured From Wrongdoers
+Wednesday, 23/12/2026 | 12:59 GMT
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+UK Regulator Investigates Gold Firm Over Loan Notes Offered to Investors
+Wednesday, 23/12/2026 | 11:17 GMT
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Finseta CEO James Hickman to Leave in February With No Successor Named
+Wednesday, 23/12/2026 | 09:39 GMT
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Firstrade to Add Recurring Stock Purchases in January, Six Years After Robinhood
+Wednesday, 23/12/2026 | 07:48 GMT
 Retail FX
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+Thursday, 24/12/2026 | 14:21 GMT
 As Holidays Approach, Multiple Broker Outages Put Trading Infrastructure to the Test
 As Holidays Approach, Multiple Broker Outages Put Trading Infrastructure to the Test
 As Holidays Approach, Multiple Broker Outages Put Trading Infrastructure to the Test
@@ -582,17 +284,6 @@ Funded Traders or Just Trading Simulations? The Gap Between Challenges and Real 
 Funded Traders or Just Trading Simulations? The Gap Between Challenges and Real Capital
 Funded Traders or Just Trading Simulations? The Gap Between Challenges and Real Capital
 Thursday, 24/12/2026 | 09:33 GMT
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-Thursday, 24/12/2026 | 07:47 GMT
 tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets
 tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets
 tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets
@@ -626,15 +317,15 @@ CME’s $557 Data Fee May Spare Traders on Simulated Prop Accounts
 CME’s $557 Data Fee May Spare Traders on Simulated Prop Accounts
 CME’s $557 Data Fee May Spare Traders on Simulated Prop Accounts
 Wednesday, 23/12/2026 | 16:59 GMT
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+“The Wisdom of the Crowds” or “Rebranding of Gambling”? Prediction Markets Debated at FM Summit
+Thursday, 24/12/2026 | 14:21 GMT
 As Holidays Approach, Multiple Broker Outages Put Trading Infrastructure to the Test
 As Holidays Approach, Multiple Broker Outages Put Trading Infrastructure to the Test
 Thursday, 24/12/2026 | 11:54 GMT
 Funded Traders or Just Trading Simulations? The Gap Between Challenges and Real Capital
 Funded Traders or Just Trading Simulations? The Gap Between Challenges and Real Capital
 Thursday, 24/12/2026 | 09:33 GMT
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-CMC Markets to Buy New Zealand Share Platform Hatch for NZ$28.6 Million
-Thursday, 24/12/2026 | 07:47 GMT
 tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets
 tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets
 Wednesday, 23/12/2026 | 20:49 GMT

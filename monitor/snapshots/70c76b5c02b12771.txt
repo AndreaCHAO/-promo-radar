@@ -1,5 +1,4 @@
-Affiliate Program | Introducing Broker - Investizo
-en العربية
+Affiliate Program | Introducing Broker - Investizo en العربية
 Español
 فارسی
 한국어
@@ -9,7 +8,10 @@ Português
 ไทย
 Tiếng Việt
 Try free demo Open account Login
-Login Try free demo Open account Trading & Accounts
+Go to cabinet Logout
+Login Try free demo Open account
+Go to cabinet Deposit Logout
+Trading & Accounts
 Main MetaTrader Account Types Markets Leverage Financial Services
 Deposit & withdrawal
 Investments
@@ -60,7 +62,7 @@ Track effectiveness of your campaigns with the help of detailed reports and cont
 Personal manager
 We are interested in success of every client. That’s why we’ll provide with you a personal manager who will find an answer to any of your questions.
 Start making money
-Become a partner
+Become a partner Go to cabinet
 Partnership Marketing
 Banners
 Choose the best suitable banners for your website. Materials are available for any type of device.
