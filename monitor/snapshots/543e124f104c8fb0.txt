@@ -1,11 +1,11 @@
 MTrading Kembali ke Filipina: Era Baharu Dagangan Maksimum! - MTrading
-Scan & Get our app!
-Get our app!
-Download our app and stay connected on the go.
-Scan & Download
-Download app
-Scan & Get our app!
-Scan QR-code to download our app and stay connected on the go.
+Imbas untuk mendapatkan aplikasi kami!
+Dapatkan aplikasi kami!
+Muat turun aplikasi dan terus berhubung di mana-mana sahaja.
+Imbas & Muat Turun
+Muat turun aplikasi
+Imbas untuk mendapatkan aplikasi kami!
+Imbas kod QR untuk memuat turun aplikasi kami dan terus berhubung di mana-mana sahaja.
 Daftar
 Produk
 Dapatkan Nilai Maksimum
@@ -20,7 +20,7 @@ Dagangan Logam Berharga
 Dagangan Saham CFD
 Indeks Sintetik
 Copy Trading
-Master
+Induk
 Pelanggan
 Untuk Traders
 Mula Berdagang
@@ -54,8 +54,8 @@ Polisi Peribadi
 Terma dan Syarat
 Polisi AML
 Pendedahan Risiko
-Traders Room
-Dashboard
+Trader's Room
+Papan pemuka
 Deposit
 Pengeluaran
 Pemindahan

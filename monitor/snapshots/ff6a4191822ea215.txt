@@ -1,11 +1,11 @@
 Syarat & Ketentuan "Bonus Deposit" - MTrading
-Scan & Get our app!
-Get our app!
-Download our app and stay connected on the go.
-Scan & Download
-Download app
-Scan & Get our app!
-Scan QR-code to download our app and stay connected on the go.
+Pindai untuk mendapatkan aplikasi kami!
+Dapatkan aplikasi kami!
+Unduh aplikasi kami dan tetap terhubung saat bepergian.
+Pindai & Unduh
+Unduh aplikasi
+Pindai untuk mendapatkan aplikasi kami!
+Pindai kode QR untuk mengunduh aplikasi kami dan tetap terhubung saat bepergian.
 Daftar
 Produk
 Dapatkan Nilai Maksimal
@@ -20,7 +20,7 @@ Perdagangan Logam Mulia
 Trading Saham CFD
 Indeks Sintetis
 Copy Trading
-Master
+Utama
 Pelanggan
 Untuk Trader
 Mulai Trading
@@ -54,10 +54,10 @@ Kebijakan Privasi
 Syarat dan Ketentuan
 Kebijakan AML
 Pengungkapan Risiko
-Traders Room
-Dashboard
+Ruang Trader
+Dasbor
 Deposit
-Withdraw
+Tarik dana
 Transfer
 Mitra
 Copy Trading
@@ -90,7 +90,7 @@ Filipino
 हिन्दी
 ລາວ
 বাংলা
-Logout
+Keluar
 Apakah anda yakin mau keluar?
 Tidak
 Syarat & Ketentuan "Bonus Deposit"
