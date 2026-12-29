@@ -6,7 +6,7 @@ You will not be protected by FCA’s leverage restrictions
 You will not have the right to settle disputes via the Financial Ombudsman Service (FOS)
 You will not be protected by Financial Services Compensation Scheme (FSCS)
 Any monies deposited will not be afforded the protection required under the FCA Client Assets Sourcebook. The level of protection for your funds will be determined by the regulations of the relevant local regulator.
-Note: UK clients are kindly invited to visit https://www.ultima-markets.co.uk/ . Ultima Markets UK expects to begin onboarding UK clients in accordance with FCA regulatory requirements in 2026.
+Note: UK clients are kindly invited to visit our website . Ultima Markets UK expects to begin onboarding UK clients in accordance with FCA regulatory requirements in 2026.
 If you would like to proceed and visit this website, you acknowledge and confirm the following:
 1. The website is owned by Ultima Markets’ international entities and not by Ultima Markets UK Ltd, which is regulated by the FCA.
 2. Ultima Markets Limited, or any of the Ultima Markets international entities, are neither based in the UK nor licensed by the FCA.
@@ -82,7 +82,6 @@ Help Centre
 Contact Us
 Promotions
 Promotions
-Christmas Surprises
 Ultimate Winter Rewards
 Get your Trade Ticket
 Champion's Journey: Next Level
@@ -181,7 +180,6 @@ Help Centre
 Contact Us
 Promotions
 Promotions
-Christmas Surprises
 Ultimate Winter Rewards
 Get your Trade Ticket
 Champion's Journey: Next Level

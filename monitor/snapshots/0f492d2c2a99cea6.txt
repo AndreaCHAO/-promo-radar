@@ -87,6 +87,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 Start trading
 Company
 Story
@@ -163,6 +164,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 Register
 Login
 Introducing brokers
@@ -235,6 +237,8 @@ If you would like to talk to one of our seasoned experts about our partnership p
 Global Awards
 Discover the recognition XS.com has
 achieved through numerous global awards.
+Best Multi-asset Broker In Latam
+Top Leader In Financial Markets (latam)
 Best Client Protection Broker
 Most Popular Broker In Mena
 Most Preferred Broker In Asia
@@ -341,6 +345,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 Traders
 Markets
 Markets
@@ -434,6 +439,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 XS and XS.com are trademarks of XS Group.
 XS Group is a multinational
 Fintech and financial services provider with group and strategic alliance entities regulated and authorized

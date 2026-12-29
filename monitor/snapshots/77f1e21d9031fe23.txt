@@ -78,6 +78,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 Start trading
 Company
 Story
@@ -154,6 +155,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 Register
 Login
 Kuwait Year-End Demo Contest – Limited Time Only
@@ -328,6 +330,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 Traders
 Markets
 Markets
@@ -421,6 +424,7 @@ Resources
 Courses
 eBooks
 Glossary
+Guides
 XS and XS.com are trademarks of XS Group.
 XS Group is a multinational
 Fintech and financial services provider with group and strategic alliance entities regulated and authorized

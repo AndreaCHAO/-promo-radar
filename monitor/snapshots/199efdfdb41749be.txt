@@ -27,6 +27,7 @@ Materias primas blandas
 ETF
 Bonos CFD
 Índices Sintéticos
+Synthetic Pairs
 PRINCIPIANTE
 Cuenta demo
 PRUEBA AHORA
@@ -149,6 +150,7 @@ Materias primas blandas
 ETF
 Bonos CFD
 Índices Sintéticos
+Synthetic Pairs
 Plataformas
 Descripción general de las plataformas
 Aplicación VT Markets
