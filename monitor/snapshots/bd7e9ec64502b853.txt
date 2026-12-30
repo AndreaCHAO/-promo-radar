@@ -14,6 +14,8 @@ Español
 党团文告
 大马统一译名
 Microsite
+Election Portal
+Budget 2027
 CPI
 MAPO
 Fokus BERNAMA
@@ -85,11 +87,11 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 --BERNAMA
 KEYWORDS
 推荐阅读
-砂拉越新内阁今正式组成·11部长33副部长宣誓就职
-19m ago
-APM加强备灾应对东北季风 · 必要时调动各县州人力资产
-52m ago
-赛夫丁走马上任掌管乡村部·延续部门政策与计划以惠民
+涉嫌策划推动党最高领导层 ·沙巴立新党署理主席遭开除
+9m ago
+7万3500名6岁儿童报读小一·助教育部筹备2029年强制入学
+48m ago
+拉西迪撤回辞呈续任槟州行政议员·曹观友：任期至第15届州议会届满
 1h ago
 BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
@@ -130,10 +132,10 @@ helpdesk[at]bernama.com
 • 党团文告
 • 大马统一译名
 Microsite
+• Election Portal
+• Budget 2027
 • CPI
 • MAPO
-• MCMC
-• JPA
 • Fokus BERNAMA
 • Thoughts
 • MyCheck

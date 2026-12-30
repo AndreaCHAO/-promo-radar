@@ -46,7 +46,7 @@ points / lot
 Top
 Platinum
 points / lot
-Rise a tier with 30 consecutive trading days (60 for Platinum). Weekends don't break your streak.
+Rise a tier with 30 consecutive trading days (40 for Platinum). Weekends and a single missed day don't break your streak; two missed days in a row do.
 Earn calculator
 See what your trading is worth
 Set your monthly volume and watch your points — and their cash value — add up.

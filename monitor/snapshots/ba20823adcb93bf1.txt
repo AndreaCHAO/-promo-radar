@@ -8,7 +8,6 @@ Arabic - العربية
 Indonesian
 Spanish - español
 Thai - ไทย
-Turkish - Türkçe
 Malay - Melayu
 Help Center
 HOW CAN WE HELP?
@@ -24,10 +23,10 @@ Where can I find my Partner link?
 How can I change my account leverage?
 Categories
 General Information
+What is the difference between a Trader Area and a trading account?
+Getting started with FBS
 How to unsubscribe from newsletters
-How to change the language
-How to contact FBS Support
-See all 6 articles →
+See all 8 articles →
 Trader Area
 I forgot my Trader Area password
 How can I verify my Trader Area?
@@ -39,18 +38,18 @@ What is Quick Access Wallet Verification?
 Why was my deposit rejected?
 See all 12 articles →
 Trading
+How to start trading
 Can I use an Expert Advisor (EA)?
 Holiday schedule changes
-Margin Requirement and Free Margin
-See all 22 articles →
+See all 23 articles →
 FBS Partnership Program
 How is the IB commission calculated?
 Where can I find my Partner link?
 I want to detach my account from a Partner
 See all 6 articles →
 A good place to start
+When will my Trader Area be verified?
 I want a Swap-free (Islamic) account
-I want to delete my account
-How can I change my phone number in FBS Trader Area?
+I want to change my Trader Area e-mail
 FBS
 Made with Compass · by HelpCenter.io
