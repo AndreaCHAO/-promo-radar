@@ -30,7 +30,6 @@ Aplicación móvil
 Instrumentos
 Índices sintéticos
 new
-Copy Trading
 Instrumentos de trading
 TradingView
 Trading de forex
@@ -245,7 +244,6 @@ MetaTrader 4
 Aplicación móvil
 Instrumentos
 Índices sintéticos
-Copy Trading
 Instrumentos de trading
 TradingView
 Trading de forex
