@@ -69,7 +69,7 @@ Company news Latest important updates from LiteFinance
 Contact details Contact details for LiteFinance customer support and other departments
 Recruitment Work at LiteFinance
 Regulatory documents Legal information
-LiteFinance awards Achievements and awards of LiteFinance from 2005 to 2026
+LiteFinance awards Achievements and awards of LiteFinance from 2005 to 2027
 Press centre LiteFinance's media contact details and materials
 Leicester City Sponsorship Our partnership story: 2024–2026
 For beginners LiteFinance webinars Forex webinars
@@ -205,7 +205,7 @@ Accounts on which the Iran100 promo code has been activated when making a deposi
 LiteFinance reserves the right to amend the terms of this offer at any time without prior notice.
 This promotion conditions will be considered as accepted by the client from the moment of activating a promo code.
 When calculating lot size, please consider the following: If the cost of one point for a trading asset differs from that of EURUSD, the traded volume for that asset will be converted into the EURUSD-equivalent volume.
-For example, the cost of one point per 1 lot in EURUSD is $1, while in EURCHF it is $1.1496. As a result, the trading volume in EURCHF will be multiplied by 1.1496. This means that 1 lot traded in EURCHF will be considered equivalent to 1.1496 lots in EURUSD terms.
+For example, the cost of one point per 1 lot in EURUSD is $1, while in EURCHF it is $1.1438. As a result, the trading volume in EURCHF will be multiplied by 1.1438. This means that 1 lot traded in EURCHF will be considered equivalent to 1.1438 lots in EURUSD terms.
 А coefficient of 0.01 is applied to CFDs on stocks and stock indices;
 А coefficient of 0.1 is applied to oil.
 The following formula is applied to cryptocurrencies: volume × contract size / 100000 × market price.
@@ -242,5 +242,5 @@ Sitemap
 New Year Promo 2027
 20th Anniversary Challenge
 Forex Trading
-Copyright © 2005-2026 LiteFinance.org
+Copyright © 2005-2027 LiteFinance.org
 Live Chat

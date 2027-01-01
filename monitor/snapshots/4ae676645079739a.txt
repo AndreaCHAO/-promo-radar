@@ -163,37 +163,66 @@ Nederlands
 日本語
 中文简体
 中文繁體
-SUPERSIZED CASHBACK
-GET 20 %
-EXTRA CASHBACK ON WEEKEND TRADE
-Promotion Period
-1 - 31 December
-Unwrap Your
-Seasonal Surprises
-No Deposit Required
-Simply opt-in, trade and
-earn cashback.
-More Cashback Opportunities!
-Explore more eligible products
-this festive season!
-How to enter
-the promotion
+Unlock monthly cashback of up to USD 1,000,
+starting from USD1,000 in notional volume.
+Join & Earn Now
+MU.24H
+NVIDIA.24H
+TSLA.24H
+COIN.24H
+AAPL.24H
+GOOG.24H
+NFLX.24H
+SUGAR
+COTTON
+AMD.24H
+JNJ.24H
+MSFT.24H
+QCOM.24H
+XOM.24H
+SNAP.24H
+CSCO.24H
+LLY.24H
+ADBE.24H
+Coffee
+Cocoa
+MU.24H
+NVIDIA.24H
+TSLA.24H
+COIN.24H
+AAPL.24H
+GOOG.24H
+NFLX.24H
+SUGAR
+COTTON
+AMD.24H
+JNJ.24H
+MSFT.24H
+QCOM.24H
+XOM.24H
+SNAP.24H
+CSCO.24H
+LLY.24H
+ADBE.24H
+Coffee
+Cocoa
+How to Enter
+the Promotion?
 New Client
 Existing Client
 Open Live Account
 Create a PU Prime live trading account and opt in to the promotion via the Client Portal or PU Prime App.
 Open Live Account
 Opt In
-Opt in today via Client Portal or App and unlock your cashback in a few taps.
-Trade. Earn. Repeat.
-Your Cashback Journey Starts at Just USD 1,000 in Monthly Notional Trading Volume!
+Log into your Client Portal or PU Prime App and opt in to the promotion.
+Deposit & Trade
+Turn every trade into cashback rewards with a minimum of USD $200 deposit and USD $1,000 notional trading volume monthly!
 Earn Cashback
 The more you trade, the more you earn.
-*Each client is capped at USD $1,000 cashback per cycle.
+*Each client can earn up to USD 1,000 in cashback every month.
 Earn Now
-Terms and Conditions apply. Read More
+Terms and Conditions Apply. Read More
 Popular Products
-XAUUSD247
 XPTUSD
 XPDUSD
 ROBUSTAft
@@ -204,15 +233,17 @@ MUUSD
 ANTHUSD
 METAUSD
 *The pricing is for indicative purposes only.
-HAVE QUESTIONS? We've got answer
+FAQ
 How does the cashback rebate work?
-Simply opt in to the promotion and start trading to earn monthly cashback on every USD 1,000 in eligible closed notional trading volume. Cashback is calculated based on the product traded, at rates of up to USD 500 per USD 1 million in closed notional trading volume.
-Do all products qualify for rebates?
-A: Eligible product symbols and cashback amounts are updated each biweekly cycle. Log in to the Client Portal/App to view the current list for this cycle.
+Simply opt in to the promotion, meet the minimum deposit requirement of USD 200 and turn your qualifying trades into monthly cashback rewards! Cashback is calculated for every USD 1,000 in eligible closed notional trading volume, with applicable cashback rates varying by product type. Please note that cashback is available on selected trading products only.
+Do I need to deposit USD 200 in a single transaction?
+No. You may make multiple deposits to fulfil the minimum cumulative deposit requirement of USD 200, subject to the applicable Terms & Conditions.
+How much cashback can I earn each month?
+You can earn up to USD 1,000 in cashback per month, depending on your qualifying trading volume and the applicable product-specific cashback rates. Cashback is capped at USD 1,000 per client per month.
 Can I enjoy both the Deposit Bonus and Cashback Rewards at the same time?
-A: Yes, you can! Simply opt in to both promotions through your Client Portal to enjoy the respective promotional benefits.
+Yes, you can! Simply opt in to both promotions through your Client Portal or App to enjoy the respective promotional benefits.
 How do I check my rebate amount?
-A: Log in to the Client Portal/App to view your cashback details, including amount earned and eligible products.
+Log in to the Client Portal/App to view your cashback details, including amount earned and eligible products.
 Product
 Forex
 Metals
@@ -305,8 +336,8 @@ PU Prime LLC is a company registered in St. Vincent and the Grenadines, whose re
 PU Prime Ltd, incorporated in the Republic of Seychelles, is a securities dealer authorised and regulated by the Financial Services Authority of Seychelles under License No. SD050, with its registered address at CT House, Office 9A, Providence, Mahe, Seychelles.
 PU Prime Limited, incorporated in the Republic of Seychelles, is a securities dealer authorised and regulated by the Financial Services Authority of Seychelles under License No. SD050, with its registered address at CT House, Office 9A, Providence, Mahe, Seychelles.
 PU Prime (CY) Limited is registered in the Republic of Cyprus under registration number HE414308. Its registered office is located at Archiepiskopou Makariou III, 160-1st floor, 3026, Limassol, Cyprus. PU Prime (CY) Limited facilitates services for the licensed and regulated entities within the PU Prime Organizational Structure, including but not limited to payment services. These services do not involve the use of any trading terminals.
-© 2026 PU Prime LLC. All rights reserved.
-© 2026 PU Prime LLC. All rights reserved.
+© 2027 PU Prime LLC. All rights reserved.
+© 2027 PU Prime LLC. All rights reserved.
 Privacy Policy
 Data Protection Policy
 Important Notice to Visitors

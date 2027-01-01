@@ -106,5 +106,5 @@ For Brokers
 Contacts
 Subscribe and be the first to hear about our product updates
 MetaQuotes is a software development company and does not provide investment or brokerage services
-Copyright 2000-2026, MetaQuotes Ltd .
+Copyright 2000-2027, MetaQuotes Ltd .
 Legal Information
