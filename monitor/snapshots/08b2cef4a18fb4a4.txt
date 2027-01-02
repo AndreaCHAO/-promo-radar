@@ -3,7 +3,7 @@ Skip to content
 EN English العربية فارسی کوردی Türkçe 简体中文 Español
 Log in Log in
 Open free account Open account
-Gold 3,707.87 ▼ −3.11% EUR/USD 1.07845 ▼ −0.98% LIVE TNFX live feed · updates every 10 s
+Gold — EUR/USD — LIVE TNFX live feed · updates every 10 s
 Markets
 Home All instruments Currency pairs Shares Crypto Gold price Silver price Oil price Dollar price in Iraq US dollar today
 Events & analysis
@@ -24,29 +24,29 @@ Open Live Account
 Become an IB
 Try Free Demo
 FSA-licensed broker · Licence SD133
-XAUUSD 3,342.68 ▲ 1.24%
-EURUSD 1.16692 ▲ 0.04%
-GBPUSD 1.32584 ▲ 0.19%
-USDJPY 147.82 ▼ 0.11%
-US30 44,128 ▲ 0.32%
-USOIL 67.84 ▼ 0.45%
-BTCUSD 118,420 ▲ 2.10%
-ETHUSD 3,728 ▲ 1.62%
-XAGUSD 38.14 ▲ 0.88%
-US500 6,284 ▲ 0.21%
+XAUUSD —
+EURUSD —
+GBPUSD —
+USDJPY —
+US30 —
+USOIL —
+BTCUSD —
+ETHUSD —
+XAGUSD —
+US500 —
 Market news
 What is moving the markets
 All news
+Oil · Strait of Hormuz Hormuz tanker attacks: 22 ships hit in December, new blast off Oman 2 January 2027
+Energy · Natural gas Natural gas slumps over the week as warm January forecasts cut demand 1 January 2027
+Metals · Silver Silver price forecast 2027 : UBS sees $90 , other banks $49 to $62 1 January 2027
+Oil · Iran Oil jumps as US weighs new Iran strikes, ends best year since 2021 1 January 2027
 Metals · Palladium Palladium jumps on 2026 's last trading day after US copper tariff news 31 December 2026
 Metals · Silver Silver jumps on last day of 2026 but ends its worst year since 1981 31 December 2026
 Commodities · Oil Oil jumps as Iran says 13 ships hit Hormuz mines, Trump weighs strikes 31 December 2026
 Commodities · Platinum Platinum jumps on last trading day of 2026 on 2027 deficit outlook 31 December 2026
 Commodities · Natural gas Natural gas slumps on the week as mild US January forecasts cut demand 31 December 2026
 Crypto · Bitcoin North Korea stole a record $7 bn in crypto in 2026 , Seoul says 31 December 2026
-Stocks · Wall Street Wall Street falls for third day as Fed minutes point to more rate hikes 31 December 2026
-Commodities · Silver Silver slides for a second day as dollar and 5% US yields weigh on metals 30 December 2026
-Commodities · Oil Iran says 4 tankers ablaze near Hormuz, but oil falls on US stock build 30 December 2026
-Metals · Platinum Platinum extends year-end rally as precious metals rebound in thin trade 29 December 2026
 0.0 *
 Pips — spreads from
 1:3000 †
@@ -91,27 +91,22 @@ Trend
 Swap-free
 Au XAUUSD Gold vs US Dollar
 Metals
-+1.24%
 ✓ Yes
 Trade
 €$ EURUSD Euro vs US Dollar
 Forex
-+0.04%
 ✓ Yes
 Trade
 30 US30 Wall Street 30 Index
 Indices
-+0.32%
 ✓ Yes
 Trade
 Oil USOIL Crude Oil WTI
 Energies
-−0.45%
 ✓ Yes
 Trade
 ₿ BTCUSD Bitcoin vs US Dollar
 Crypto
-+2.10%
 ✓ Yes
 Trade
 ‡ Indicative prices from TNFX's MT5 feed, refreshed about every 10 seconds — tradable prices stream in MT4/MT5 and the Web Terminal. † Maximum leverage of 1:3000 applies to the Turbo account on forex, and 1:1000 on gold; 1:500 on Standard, Zero and Cent; 1:100 on VIP.

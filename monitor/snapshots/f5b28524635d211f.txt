@@ -141,26 +141,26 @@ Results of the previous contest
 Registered partners (on next contest)
 Current contest | 0:00, 1 January 2027
 Ranking Nickname Commission Rate Prize sum
-1 Sajjadkhan 0 $1000
-2 Nyle777 0 $500
-3 Lordanskey777 0 $250
-4 Support_01 0 $150
-5 Rezaeagle 0 $100
-6 Sasan1213 0 $50
-7 RasoolF 0 $50
-8 Drigzman 0 $50
-9 Gildod 0 $50
-10 Dodz_Trade 0 $50
-11 Sabermerchand 0 $20
-12 Triniti 0 $20
-13 Fakey 0 $20
-14 Adunis 0 $20
-15 star999 0 $20
-16 VIHA 0 $10
-17 babakahne 0 $10
-18 rezo 0 $10
-19 PhuongThao95 0 $10
-20 Rahisa0 0 $10
+1 Phoenixman 520.14 $1000
+2 arthur1 386.81 $500
+3 Hothinh 193.14 $250
+4 zzzzzzzzzzzzzzz 55.57 $150
+5 Dung49 50.01 $100
+6 Adunis 42.95 $50
+7 Fayevn 14.68 $50
+8 NguyenMinhTam 6.03 $50
+9 PFOREX 5.26 $50
+10 Mohammadamin 4.64 $50
+11 Rezaeagle 4.32 $20
+12 Hami 4.11 $20
+13 HoangTrading_com 1.65 $20
+14 PhuongThao95 1.65 $20
+15 VIHA 0.96 $20
+16 Azamikia 0.66 $10
+17 KeyMan_Cent 0.22 $10
+18 Alexngo 0.18 $10
+19 NewGold_City 0.1 $10
+20 Sajjadkhan 0 $10
 Terms and conditions
 1. Participation terms, contest period
 1.1. The “LiteFinance’s Successful Partner” contest runs from the first day of each month, 00:00:00, until the last day of each month, 23:59:59 (server time specified, indicated in the trading platform).
@@ -220,6 +220,14 @@ Shidbeb
 Ni9
 Support_01
 Hoa2910fx
+Sajadbosman
+PhDr
+Brm222
+PFOREX
+Gildod
+Delasa_49
+kas
+suardd
 Follow us on social media Facebook
 Instagram
 LinkedIn

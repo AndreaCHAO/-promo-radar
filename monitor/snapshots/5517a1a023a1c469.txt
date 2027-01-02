@@ -224,7 +224,7 @@ Download on the App Store
 Get it on Google Play
 Trade on TradingView
 *]:font-sofia [&>*]:text-sm">
-© 1996 - 2026 OANDA Corporation. All rights reserved. "OANDA", "fxTrade" and OANDA's "fx" family of trademarks are owned by OANDA Corporation. All other trademarks appearing on this website are the property of their respective owners.
+© 1996 - 2027 OANDA Corporation. All rights reserved. "OANDA", "fxTrade" and OANDA's "fx" family of trademarks are owned by OANDA Corporation. All other trademarks appearing on this website are the property of their respective owners.
 Contracts for Difference (CFDs) are leveraged products and carry a high level of risk. It may not be suitable for everyone. We advise you to carefully consider whether trading is appropriate for you in light of your personal circumstances. You may lose more than you deposit. Information on this website is general in nature. It should not be construed as investment or financial advice. We recommend that you seek independent financial advice and ensure you fully understand the risks involved before trading. Trading through an online platform carries additional risks. Refer to our legal section here .
 OANDA Asia Pacific Pte Ltd (Co. Reg. No 200704926K) holds a Capital Markets Services Licence issued by the Monetary Authority of Singapore.
 OANDA Asia Pacific Pte Ltd has its office at 1 Raffles Place #26-02, One Raffles Place Tower 1 Singapore 048616.
